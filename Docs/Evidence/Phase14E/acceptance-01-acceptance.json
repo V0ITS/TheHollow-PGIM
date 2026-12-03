@@ -1,0 +1,949 @@
+{
+  "status": "awaiting_human_verify",
+  "automated": "PASS",
+  "runs": {
+    "five-region": {
+      "label": "acceptance-01-five-region",
+      "method": "FiveRegionChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:38:10.6350779+07:00",
+      "finished": "2026-11-07T10:39:27.6228689+07:00",
+      "durationSeconds": 76.987791,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.FiveRegionChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-five-region.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-five-region",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "54c109d2d833a5a134d82612e323848fca9e3481f5d347e6f0365c1270aa67b4",
+      "marker": "HOLLOW_14E_RUNTIME_GATES_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "lifecycle": {
+      "label": "acceptance-01-lifecycle",
+      "method": "FiveRegionChecks.RunLifecycle",
+      "exit": 0,
+      "started": "2026-11-07T10:39:33.2982779+07:00",
+      "finished": "2026-11-07T10:40:00.7177149+07:00",
+      "durationSeconds": 27.419437,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.FiveRegionChecks.RunLifecycle",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-lifecycle.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-lifecycle",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "1be9f2d9c98f8c4bb238b00af689d8b1482a9ab7cc1446eb8e0e4834df640a54",
+      "marker": "HOLLOW_14E_LIFECYCLE_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "four-region": {
+      "label": "acceptance-01-four-region",
+      "method": "FourRegionChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:40:06.6689252+07:00",
+      "finished": "2026-11-07T10:41:14.5214651+07:00",
+      "durationSeconds": 67.8525399,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.FourRegionChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-four-region.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-four-region",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "a5cad988d8e5f5214822dab9000c96860d63e9da9d7a9e2c5f43abb80d90d671",
+      "marker": "HOLLOW_14D_RUNTIME_GATES_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "foundation": {
+      "label": "acceptance-01-foundation",
+      "method": "WorldFoundationChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:41:20.2229048+07:00",
+      "finished": "2026-11-07T10:41:46.6790388+07:00",
+      "durationSeconds": 26.456134,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.WorldFoundationChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-foundation.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-foundation",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "dd105a08e6184b09e984312f71bdcc713e2323a6a7bedaa8a14b422796c94084",
+      "marker": "HOLLOW_ONE_WORLD_14A_POSITIVE_GATES_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "connection": {
+      "label": "acceptance-01-connection",
+      "method": "FirstConnectionChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:41:52.2492595+07:00",
+      "finished": "2026-11-07T10:42:27.7867627+07:00",
+      "durationSeconds": 35.537503199999996,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.FirstConnectionChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-connection.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-connection",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "982fc8fa54eaf25a787dca668336ad8f8105acc675b6142b20e6fca1574ba629",
+      "marker": "HOLLOW_14B_RUNTIME_GATES_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "three-region": {
+      "label": "acceptance-01-three-region",
+      "method": "ThreeRegionChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:42:33.3000399+07:00",
+      "finished": "2026-11-07T10:43:30.9786226+07:00",
+      "durationSeconds": 57.6785827,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.ThreeRegionChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-three-region.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-three-region",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "2ba964b5e60c6da456cc100d2499c9511aee2f5a922968db2a243ceb42fd9a33",
+      "marker": "HOLLOW_14C_RUNTIME_GATES_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "dark-ui": {
+      "label": "acceptance-01-dark-ui",
+      "method": "DarkUIChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:43:36.8144470+07:00",
+      "finished": "2026-11-07T10:44:20.4849334+07:00",
+      "durationSeconds": 43.6704864,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.DarkUIChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-dark-ui.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-dark-ui",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "965784c9de7b070ec5647e317f7ab7d99c0c62d7765a0f7dd8f3bd79f924c505",
+      "marker": "HOLLOW_UI15A_RUNTIME_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "focused": {
+      "label": "acceptance-01-focused",
+      "method": "AttackParryChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:44:26.0130046+07:00",
+      "finished": "2026-11-07T10:44:57.4869832+07:00",
+      "durationSeconds": 31.4739786,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.AttackParryChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-focused.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-focused",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "33ef5f5211836914878bf06a76f56c902bd10f73c624c88438543941aeae468e",
+      "marker": "HOLLOW_15B_FOCUSED_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "combat": {
+      "label": "acceptance-01-combat",
+      "method": "CombatChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:45:03.5317024+07:00",
+      "finished": "2026-11-07T10:45:29.9831065+07:00",
+      "durationSeconds": 26.451404099999998,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.CombatChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-combat.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-combat",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "c871332c7f3697c4fabbb91d66c55c4f30368cbc45113b304b5c635f89cd9a3b",
+      "marker": "HOLLOW_COMBAT_CHECKS_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "enemy-parry": {
+      "label": "acceptance-01-enemy-parry",
+      "method": "EnemyParryChecks.Run",
+      "exit": 0,
+      "started": "2026-11-07T10:45:35.6343952+07:00",
+      "finished": "2026-11-07T10:46:03.0287002+07:00",
+      "durationSeconds": 27.394305,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.EnemyParryChecks.Run",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-enemy-parry.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-enemy-parry",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "58c1c0cab0580c06b867315b48949cd978520ed54feb3236c8d188861c863e70",
+      "marker": "HOLLOW_ENEMY_PARRY_CHECKS_OK",
+      "generation": false,
+      "launchError": null
+    },
+    "integrated-legacy": {
+      "label": "acceptance-01-integrated-legacy",
+      "method": "ParryAnimationChecks.RunIntegrated",
+      "exit": 0,
+      "started": "2026-11-07T10:46:08.7056074+07:00",
+      "finished": "2026-11-07T10:47:59.8708090+07:00",
+      "durationSeconds": 111.16520159999999,
+      "command": [
+        "-batchmode",
+        "-projectPath",
+        "\"D:/the hollow\"",
+        "-executeMethod",
+        "TheHollowBelow.Editor.ParryAnimationChecks.RunIntegrated",
+        "-logFile",
+        "\"D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-integrated-legacy.log\"",
+        "-hollow14E",
+        "-hollow14D",
+        "-hollow15B",
+        "-hollowRun",
+        "acceptance-01-integrated-legacy",
+        "-hollowParry13A1",
+        "-hollow15BNoCapture"
+      ],
+      "editor": "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+      "sourceFingerprint": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "sourceFingerprintAfter": "40b77f761ce74e5401e59b632b8cc48c7ea2dc318c84125c1590e6df6d2623f6",
+      "logSHA256": "31c75d206ff319f174426526ccc5d7fc67c5659e18b7d3d34415f3208febfc9e",
+      "marker": "HOLLOW_PARRY_ANIMATION_13A1_CHECKS_OK",
+      "generation": false,
+      "launchError": null
+    }
+  },
+  "scenarios": [
+    "initialization-single-authority-preload",
+    "geometry-floor-clearance-navigation",
+    "five-region-forward-traversal",
+    "five-region-reverse-no-teleport-no-duplicate-reward",
+    "Unremembered-balance-gates-target",
+    "Unremembered-pattern-damage-HUD-pause",
+    "Unremembered-parry-Pulse-dodge-Echo",
+    "Heart-weapon-cancel-RustySword",
+    "Heart-weapon-cancel-Greatsword",
+    "Heart-weapon-cancel-BattleAxe",
+    "Heart-weapon-cancel-GuardianBlade",
+    "Unremembered-phase2-death-reset",
+    "Unremembered-basic-only-two-phase-defeat",
+    "Seal-preview-cancel-confirm-repeat-UI",
+    "uncommitted-ending-restart-rollback",
+    "Release-confirm-repeat-UI",
+    "committed-ending-checkpoint-death-restart",
+    "Heart-reload-preload-sentinels-ending-no-duplicate-EXP",
+    "Heart-death-respawn-authority-checkpoint"
+  ],
+  "traceRows": 11266,
+  "crossings": [
+    "forsaken",
+    "drowned",
+    "archive",
+    "sanctum",
+    "heart",
+    "sanctum",
+    "archive",
+    "drowned",
+    "forsaken"
+  ],
+  "combatTimings": {
+    "immediateRows": 32,
+    "recoveryAccepted": 16,
+    "extendedRows": 8,
+    "bufferLimitMs": 100
+  },
+  "fourRegionRegressionTrace": {
+    "path": "Docs/Evidence/Phase14E/acceptance-01-four-region/continuous-traversal.tsv",
+    "sha256": "781ed47e906995b955f1ac98ce739ffba06de03cb06d7b3ed86079704d54e756",
+    "rows": 9155,
+    "crossings": [
+      "forsaken",
+      "drowned",
+      "archive",
+      "sanctum",
+      "archive",
+      "drowned",
+      "forsaken"
+    ]
+  },
+  "routing": {
+    "AttackParryChecks": "original body preserved",
+    "DarkUIChecks": "original body preserved",
+    "FirstConnectionChecks": "original body preserved",
+    "ThreeRegionChecks": "original body preserved",
+    "ParryAnimationChecks": "original body preserved",
+    "FourRegionChecks": "original body preserved"
+  },
+  "preservation": {
+    "deleted": [],
+    "modified": {
+      ".planning/STATE.md": {
+        "before": "2cb8e4eabbb233bebda7d3e3e42796550007a8ec6c0006c402a5e434bae66893",
+        "after": "2fe2f713959c657fd957ce232f8e770e0f3dc55bfde6e136a72fc83632db71ec"
+      },
+      "Assembly-CSharp-Editor.csproj": {
+        "before": "272515d27deade1353c3b82dcef1a33d16b9b995bab8d89d9a09e84089b91d85",
+        "after": "509a2479814d374337bf7c1775690133429c34fc0ab366d5bf5c4dfc1908599a"
+      },
+      "Assembly-CSharp.csproj": {
+        "before": "cb6486be1a80a8f31df3d442d70744dfb8ab7954e1cd89d266882efd99bd2675",
+        "after": "c05122da7ba36e10752f98ee413b941cf00231dca0c7d0796ec15becbb7f26ca"
+      },
+      "Assets/_Project/Editor/AttackParryChecks.cs": {
+        "before": "6977cdd30301f2bc17a30a3b487814d851de2b0cd31e4cbf8fcb4ec34709ee78",
+        "after": "fb4ec4a099d88472a74205483c6b0fa2e8243c1b70a7a7e07c233bf5c9c188c1"
+      },
+      "Assets/_Project/Editor/DarkUIChecks.cs": {
+        "before": "3a0ac9618de7c7f9aa8cc2cd073c31564fa3a9b722122a50555bdcdf900f8c67",
+        "after": "2de928319af36c58305ffe4c96c52e1df023646e5cc712af048299ab84caa984"
+      },
+      "Assets/_Project/Editor/FirstConnectionChecks.cs": {
+        "before": "f5c0e7b0fd6be099038085eb95f2e48e7ba2c904973fb6a4e4cd4d3c050cd829",
+        "after": "c1290e0cba27b8e4999f0ef621c062879c74af4c3d1137d27fc17c64abca7a9c"
+      },
+      "Assets/_Project/Editor/FourRegionChecks.cs": {
+        "before": "1a20933bcf10b4878a6d232a742680f681155e16e17a3a8514876550a065c24c",
+        "after": "d6500b424cbd30a26883c4762e9848cb344ac35adfeaecffa29f1fec93d0fef2"
+      },
+      "Assets/_Project/Editor/ParryAnimationChecks.cs": {
+        "before": "921f2c74f71885c2502f3a8c7d1e3d7e230a61ec7237cd3d509c9cc9b426eb3b",
+        "after": "03c22f2f253462ce3307c708bfa10a5068f9bfbf246bc97b9cfa5351ff5a2a0b"
+      },
+      "Assets/_Project/Editor/ThreeRegionChecks.cs": {
+        "before": "fb632a71ffc2bef45a713efd2108066542e399c8d1da901189fa51b91a044c8a",
+        "after": "27983ecd42620b1c5b1af0deb7c4cf2542039e341100534ef3cc95cfbacb96ca"
+      },
+      "Assets/_Project/Scripts/Stage/Stage05Progress.cs": {
+        "before": "339f4c4623d2ca1df58040f4008cf23e75f9f8903c95a4bae3a2febcf96f14a2",
+        "after": "37cc89cfa637f2bad243e9d711db3717d3090a0a9684fa10b6b225854258eec1"
+      },
+      "Assets/_Project/Scripts/UI/Stage01HUD.cs": {
+        "before": "c1fd99435e93d6b5a0c871f082a120fdc5703cd7139d9796a9b6771ccf78cf60",
+        "after": "ba0db3081cda637931abb1feecd145eed17f569cc4f087b0a3b2fbe567fb05fb"
+      },
+      "Assets/_Project/Scripts/World/WorldRegion.cs": {
+        "before": "b35de76faf9d0bcb56e371b1eb1371d4cd03d209c54799ef670cde1baf5adb75",
+        "after": "0b7b024951a4bc03b13282ba5e1ec2d643df18f502c4a5316596c7984db6a1e8"
+      },
+      "DEVELOPMENT_PROGRESS.md": {
+        "before": "39f36ada6a0faa555c7eb2ead8ea3dfea984ebb9dd9466e665dad24a8118929c",
+        "after": "67a75c565cbf124be5357b53c9a9e4ba441d01a2d339c7a16a636a8ae0c71948"
+      },
+      "Docs/Evidence/Phase14E/verify.py": {
+        "before": "381c6df85bffa34e579957bae1c796bb7be86f9abf295935d7875f24a3b67710",
+        "after": "f0a49b6b8d865d3b9f6253e466bb36da9db5d49ddde1e40246bb569d1ea1cbce"
+      },
+      "Docs/GAME_DESIGN_DOCUMENT.md": {
+        "before": "74fc53fe20c3d64893105ecea1e8a886f95287d2f9da9307534a7b43f773e41c",
+        "after": "c03d99a9388142470bc2f57e84139ddbdb2da036370f2c5b76d75775e0cb91c4"
+      },
+      "Game-Design-Document-The-Hollow-Below.pdf": {
+        "before": "22c2cd7436f4a5b2788a1e99dd9295b499ce004ff0321e3b6a20086e9973227d",
+        "after": "b7f642ab6e2b12baba9c622e9147884e3a8aeaac48b951efa3e0592d7049d661"
+      }
+    },
+    "added": {
+      ".planning/phases/14e-heart/14e-EXECUTION.md": {
+        "bytes": 1091,
+        "sha256": "9ce1d4cb50d0d7f4f2eb318e9707068f94719f4ad624a7a449b7fa1515b831bb"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.Boss.cs": {
+        "bytes": 9843,
+        "sha256": "768a974383129d1f8226495d41207e0adaf439692c9803f5e97b3f517e289157"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.Boss.cs.meta": {
+        "bytes": 59,
+        "sha256": "ffb87eba2adbacd51f199199d696f8140956fe88b2a3bb54e7de27f35a35a44f"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs": {
+        "bytes": 8560,
+        "sha256": "69fb72810931fd5748b2fd6fcaec6a346d4b167af03e6244853130dabafb32b9"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs.meta": {
+        "bytes": 59,
+        "sha256": "dc8978bb17faa3225b871533227a62b2f01fa06715ba29bf7eb1d72832dbbdcd"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.World.cs": {
+        "bytes": 11086,
+        "sha256": "0e7d19081111eafab4362afd915069a633ccd0c65cc5ec6743933b318cbaf4ae"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.World.cs.meta": {
+        "bytes": 59,
+        "sha256": "266d4af7fda8143cd5e1548041e632c5a1d9de24f07d15d5a6b58b3886985348"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.cs": {
+        "bytes": 8127,
+        "sha256": "31deaa84f46155230191c2f8709f6d9b07fa562b30f732150cef9b83d6a9023c"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.cs.meta": {
+        "bytes": 59,
+        "sha256": "7b2b1bd26fe5c412d1da0f4b5f2aa274e2bff4dd5828e178ba3c8065ee20cfc6"
+      },
+      "Assets/_Project/Editor/FiveRegionSetup.cs": {
+        "bytes": 13416,
+        "sha256": "6ebba7186211b128e49089999f9d2d54588293ae4c830607da5ccf18be59d825"
+      },
+      "Assets/_Project/Editor/FiveRegionSetup.cs.meta": {
+        "bytes": 59,
+        "sha256": "6fac842ac2a34bcf8340c2722c6ad061656b5e234fef847997c9a7c65a0445ac"
+      },
+      "Assets/_Project/Scripts/Stage/Stage05WorldBinding.cs": {
+        "bytes": 1477,
+        "sha256": "c1514caa03e15cfa03eb5eddf658738db52b60858403ce4ad7cacf4bd2a90f2a"
+      },
+      "Assets/_Project/Scripts/Stage/Stage05WorldBinding.cs.meta": {
+        "bytes": 59,
+        "sha256": "8526db6876a50d0a5c89ffc246861774a88fa72d2f095e348c385b68de0d7ec4"
+      },
+      "Assets/_Project/Scripts/World/FiveRegionWorld.cs": {
+        "bytes": 6763,
+        "sha256": "d717cdb6c4664bbfd1c6cfe6b710a77f5a8b60df232a95ad582a0dd221ef3997"
+      },
+      "Assets/_Project/Scripts/World/FiveRegionWorld.cs.meta": {
+        "bytes": 59,
+        "sha256": "05b55ffb4e40f7fd6856497284ef73d5a17a8e9163b21f06d346bf2b81de700e"
+      },
+      "Assets/_Project/Scripts/World/HeartNavigationLinks.cs": {
+        "bytes": 876,
+        "sha256": "e7c1dd4e9fc890f39a205dfbc718ea738cbb2bc57903d170a93016ad7fb02555"
+      },
+      "Assets/_Project/Scripts/World/HeartNavigationLinks.cs.meta": {
+        "bytes": 59,
+        "sha256": "e20f403bab50816651912c98b4e986aa0753c7cf24eab566c63f0c8142e81158"
+      },
+      "Assets/_Project/Scripts/World/HeartProductionRegion.cs": {
+        "bytes": 2557,
+        "sha256": "fa34240e181997d73f7f72d81800c09f08b157d4e3e67097131d51bba02d22b3"
+      },
+      "Assets/_Project/Scripts/World/HeartProductionRegion.cs.meta": {
+        "bytes": 59,
+        "sha256": "a9c7e72f8b1d7e39b8e7b45fb75b2cfaec4893b9b5579e2faef103d7c34a0bb4"
+      },
+      "Assets/_Project/World14E.meta": {
+        "bytes": 172,
+        "sha256": "2b3255717f02144b4cfe123a6c4a344ad749decf64b2fa00777901a373ca8b97"
+      },
+      "Assets/_Project/World14E/FiveRegions.unity": {
+        "bytes": 481788,
+        "sha256": "a20767faa507fd721c89ad7fc222ee32c9b90bf98f511745a337213ab43b79a0"
+      },
+      "Assets/_Project/World14E/FiveRegions.unity.meta": {
+        "bytes": 155,
+        "sha256": "339a8b0ebe16c8078d14326b643ab3f19506129b37a7987628aa9630382267ca"
+      },
+      "Assets/_Project/World14E/HeartNav.asset": {
+        "bytes": 21232,
+        "sha256": "552612c7362f88b37a01624a5b888ea6ad5e212ab9b4ad41ac47834a3ba0d599"
+      },
+      "Assets/_Project/World14E/HeartNav.asset.meta": {
+        "bytes": 189,
+        "sha256": "ef0ade98af764eaca2c91766e70739bf812c0ed17b3d0c0a425e264447937597"
+      },
+      "Assets/_Project/World14E/HeartPassageNav.asset": {
+        "bytes": 9736,
+        "sha256": "da5b906c20cc857f95ead4776f31b189fc25360c53266634e03e03b071d79ad0"
+      },
+      "Assets/_Project/World14E/HeartPassageNav.asset.meta": {
+        "bytes": 189,
+        "sha256": "e622d30e6284a3e8b4f87a73ff2a0e67636c011bda86d7edb4008757243fce98"
+      },
+      "Assets/_Project/World14E/HeartRegion.unity": {
+        "bytes": 1130386,
+        "sha256": "943e3a9b39fd6958da8429f16d8e36ac7db842db2f609cc75d4415cce147dc92"
+      },
+      "Assets/_Project/World14E/HeartRegion.unity.meta": {
+        "bytes": 155,
+        "sha256": "8e4f15f7c40882f11d63d655e262ad1cb65151b2958b177c28bd1ff05adb04bb"
+      },
+      "Assets/_Project/World14E/SanctumThroughNav.asset": {
+        "bytes": 23580,
+        "sha256": "7e19e8188984c3bfe68d4b4354a35bf1ce1cd18d9456e2f85ddc285ad1053c85"
+      },
+      "Assets/_Project/World14E/SanctumThroughNav.asset.meta": {
+        "bytes": 189,
+        "sha256": "1cb8ce7a4e028e999608bcf682f12655c100ecd7bb71d4a202ab180731de36c2"
+      },
+      "Assets/_Project/World14E/SanctumThroughRegion.unity": {
+        "bytes": 997863,
+        "sha256": "c3bb39a9f11adb5b657f328f762eba378ed13096f45692d91f8438886877d2e6"
+      },
+      "Assets/_Project/World14E/SanctumThroughRegion.unity.meta": {
+        "bytes": 155,
+        "sha256": "8d729cc8fbfa3e44ca44843000695e02a018795923dde668fc80cd6ffb8c76e2"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-combat-launch.json": {
+        "bytes": 985,
+        "sha256": "ec47085f31758462f689a3c78d70be0a46c001a03b3b7f10778cf16ad7e63dd9"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-combat-result.json": {
+        "bytes": 1308,
+        "sha256": "bc4422f1fab3aad0c7231b62031731b06232ff52c51e9193150a9201180205d9"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-combat.log": {
+        "bytes": 40737,
+        "sha256": "c871332c7f3697c4fabbb91d66c55c4f30368cbc45113b304b5c635f89cd9a3b"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-connection-launch.json": {
+        "bytes": 1019,
+        "sha256": "df5ec852049a1bba415ccedc31ff2d8818eccd5ae597bc0a00385d45a6e2fc8b"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-connection-result.json": {
+        "bytes": 1342,
+        "sha256": "3364a51e1dfbbefe73be85081293364ce0536a85930b50f92f38f8676bd96ece"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-connection.log": {
+        "bytes": 43516,
+        "sha256": "982fc8fa54eaf25a787dca668336ad8f8105acc675b6142b20e6fca1574ba629"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-connection/runtime-metrics.json": {
+        "bytes": 224,
+        "sha256": "9076489f7c45efe5d53117b8d70616e6b80c462636d683f32b97d90915ec4250"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-connection/traversal-latest.tsv": {
+        "bytes": 193917,
+        "sha256": "ef591da5e2133bb0550a212fdc8045c12e3426f64c8116af148b93fad59929d2"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-dark-ui-launch.json": {
+        "bytes": 988,
+        "sha256": "24d024b9a11ba7d1da143b87f1cffd8b1dfc0802f6e54e1730df07ed48f48c42"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-dark-ui-result.json": {
+        "bytes": 1303,
+        "sha256": "4b5a9b96119527ce1c5ed459beb2f70132a5e0dc1be00c442f5a8389ee628959"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-dark-ui.log": {
+        "bytes": 35183,
+        "sha256": "965784c9de7b070ec5647e317f7ab7d99c0c62d7765a0f7dd8f3bd79f924c505"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-dark-ui/metrics.json": {
+        "bytes": 162,
+        "sha256": "419cee87ad5b39184fd3ea2298f6e518014f841bce0cddd5ad2a9dd76927264a"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-enemy-parry-launch.json": {
+        "bytes": 1013,
+        "sha256": "f0a6d7d1c586dbffcadf5cc16fde6f98939623e9dc3efbf9e8e126fa34af81f5"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-enemy-parry-result.json": {
+        "bytes": 1327,
+        "sha256": "ac050894f241ee36535dc5f3dc2ea4789648f5c6c52a7a3b7dbd2da4cbd774be"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-enemy-parry.log": {
+        "bytes": 41840,
+        "sha256": "58c1c0cab0580c06b867315b48949cd978520ed54feb3236c8d188861c863e70"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region-launch.json": {
+        "bytes": 1012,
+        "sha256": "dce7fb3a94e4f45db051c57aef72f5b3510c00d0a261471cf61eb07afe5ca678"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region-result.json": {
+        "bytes": 1326,
+        "sha256": "3928083e865915e68492d70ddce7331de2b8bf7adb105cb361f6fdf0e5f105db"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region.log": {
+        "bytes": 53959,
+        "sha256": "54c109d2d833a5a134d82612e323848fca9e3481f5d347e6f0365c1270aa67b4"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region/assertions.txt": {
+        "bytes": 722,
+        "sha256": "2b2562a5350f8ecbb38aa44359f514bfce56afd6c9ee7a2e4310abe17ee720c9"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region/continuous-traversal.tsv": {
+        "bytes": 485513,
+        "sha256": "60117e14e535b0ade26f089197cb849ac00d5866670619f4c19e16c18ee58c42"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-five-region/editor-metrics.txt": {
+        "bytes": 470,
+        "sha256": "d55c5487603e360f6802194eb5e4037cc7fd956f29bf2cc82fdefb2ce36e1550"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-focused-launch.json": {
+        "bytes": 996,
+        "sha256": "15f0f268dfcd1d2b15906bd83a531872008091604e58c40d57f38ed2b3c2c172"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-focused-result.json": {
+        "bytes": 1311,
+        "sha256": "d40038d8775d7b2729aeb18cd7bf87b905f49ee9f46e21ff5454c10ba15aabd7"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-focused.log": {
+        "bytes": 76808,
+        "sha256": "33ef5f5211836914878bf06a76f56c902bd10f73c624c88438543941aeae468e"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-focused/timings-extended.tsv": {
+        "bytes": 926,
+        "sha256": "0d4b46eed67b255ea5d9ba07cbc519132be905b254543f3670fafa781fc9af36"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-focused/timings.tsv": {
+        "bytes": 2036,
+        "sha256": "2ec34d07c3bffe2d308f618ddf8b4e690ba4428ae3979b37dddde1cf491327d8"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-foundation-launch.json": {
+        "bytes": 1030,
+        "sha256": "60b5cfdd592a929350ac1270f60621a76bf566751c197fb5c3e89c070fcc0e88"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-foundation-result.json": {
+        "bytes": 1344,
+        "sha256": "31c5c98ac26b20913ceb911e3e0339807cd2084a9f750e6e60ee8c39830b6349"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-foundation.log": {
+        "bytes": 45039,
+        "sha256": "dd105a08e6184b09e984312f71bdcc713e2323a6a7bedaa8a14b422796c94084"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-four-region-launch.json": {
+        "bytes": 1012,
+        "sha256": "005ebf9611e65237ae30872f157c6e0bf8a9a17f2ea25a1de381c5b0ff03fd90"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-four-region-result.json": {
+        "bytes": 1327,
+        "sha256": "0741fea165d7d4efa4963ab237dff4bc3573611aea1acbdf5464cd8c90dc9b1e"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-four-region.log": {
+        "bytes": 52350,
+        "sha256": "a5cad988d8e5f5214822dab9000c96860d63e9da9d7a9e2c5f43abb80d90d671"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-four-region/continuous-traversal.tsv": {
+        "bytes": 402442,
+        "sha256": "781ed47e906995b955f1ac98ce739ffba06de03cb06d7b3ed86079704d54e756"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-freeze.json": {
+        "bytes": 167359,
+        "sha256": "db3db18d1734966a36989593cbf6e79168154461f46bfa076f902e6cd54c209b"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy-launch.json": {
+        "bytes": 1109,
+        "sha256": "30e0e616e94868f40499f757c18e59d023064edfcd61023778ec9950fe1e8668"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy-result.json": {
+        "bytes": 1432,
+        "sha256": "64c7b22a68be1515016494bf95f53f8aa02f2b11ae36614621b6a702ef99445a"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy.log": {
+        "bytes": 260111,
+        "sha256": "31c75d206ff319f174426526ccc5d7fc67c5659e18b7d3d34415f3208febfc9e"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/after-pose.tsv": {
+        "bytes": 39749,
+        "sha256": "7eef1e631779712db1c433e4dc5fb1bcdd93ff7e4b3e46830b7fbe2a1e5c294c"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/binding-probes.tsv": {
+        "bytes": 4182,
+        "sha256": "aadce3081971fab88ef32b245e37899f84e7900844610348160ffae76b16d534"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/feedback-target.txt": {
+        "bytes": 10,
+        "sha256": "14ebcbe04c0e41b2c51d5aa22b089e7d111a02e3d645c0b250f79c15d97fc82b"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle-launch.json": {
+        "bytes": 1020,
+        "sha256": "296d73ae6afa6d6f1feba5dda6eac29c35c8b82a102cf8bf0de0f5b72ec411cb"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle-result.json": {
+        "bytes": 1334,
+        "sha256": "f76c976f69ea7532d451059ac944490e167d595179e26ee9e19307e80ddec939"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle.log": {
+        "bytes": 40900,
+        "sha256": "1be9f2d9c98f8c4bb238b00af689d8b1482a9ab7cc1446eb8e0e4834df640a54"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle/assertions.txt": {
+        "bytes": 322,
+        "sha256": "e787a34dcb4fd981bed47a676b478005d1aa71f5fbf8af64577681422fdf3e1c"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle/continuous-traversal.tsv": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-lifecycle/editor-metrics.txt": {
+        "bytes": 468,
+        "sha256": "4d646b28a62db88f20c62bef61cc203e2b6dc1b72653704340eb17c852b5ca49"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-three-region-launch.json": {
+        "bytes": 1017,
+        "sha256": "23d30c3da3fc019ebc7236751e8053bd1531dc31ab5ea85b8a32ed8413e30a56"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-three-region-result.json": {
+        "bytes": 1332,
+        "sha256": "dd54dec01d8e0d8997215b5ad3a06369b433aaea0b35ac6b1ddeef54ec2e04a1"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-three-region.log": {
+        "bytes": 44165,
+        "sha256": "2ba964b5e60c6da456cc100d2499c9511aee2f5a922968db2a243ceb42fd9a33"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-three-region/continuous-traversal.tsv": {
+        "bytes": 448739,
+        "sha256": "28f79bd02570e7104c18b244ad3586af31b00907f5fc928949f2cfa9890d1fa1"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-three-region/runtime-metrics.json": {
+        "bytes": 392,
+        "sha256": "13f0a9b9663c33f5f928667ae52cd14bcf19b1230b957d3d47dc81fc8f6569e7"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-verifier-amendment.json": {
+        "bytes": 1192,
+        "sha256": "9252fe3c0399fb1987667690b50bcddb39cd31f21638e6792fb83f84a803f0f4"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-verifier-diagnosis.json": {
+        "bytes": 16564,
+        "sha256": "a5eb3586805aaf3da6975454d6557990bec68f4f6b8487025761a687d4fddf59"
+      },
+      "Docs/Evidence/Phase14E/acceptance-01-verifier-tests.json": {
+        "bytes": 144,
+        "sha256": "f92b2a2bc54aaaad7fa95248137bec76766655f84c262000006ff6a9785438d1"
+      },
+      "Docs/Evidence/Phase14E/allowlist.json": {
+        "bytes": 2503,
+        "sha256": "1941eaa2c9671738e7c0f82a8e260a7c3644f36721d2695332bdcef3c2fb44ca"
+      },
+      "Docs/Evidence/Phase14E/baseline.json": {
+        "bytes": 1118829,
+        "sha256": "0b1f7d29cbad6635b77b0d9cab0e6ec333273f3502c55e2abf999da91571a1f5"
+      },
+      "Docs/Evidence/Phase14E/five-region-01-launch.json": {
+        "bytes": 935,
+        "sha256": "a94242ff8143fe2999089d8f57dc5a1fe84e59add1d4ec622398ee2e42472835"
+      },
+      "Docs/Evidence/Phase14E/five-region-01-result.json": {
+        "bytes": 1250,
+        "sha256": "98886377cc7eb4f2ced5ec8ab205ef58c1eb1d5f3e040d37e93723bac4b82f4c"
+      },
+      "Docs/Evidence/Phase14E/five-region-01.log": {
+        "bytes": 39873,
+        "sha256": "b7b2817ec4f4f5d668028397255f0e6315c2d571af7b415b8199832fe18785f0"
+      },
+      "Docs/Evidence/Phase14E/five-region-01/assertions.txt": {
+        "bytes": 78,
+        "sha256": "6d434f265ae68acae88b9b1220551d7fdf00c0c4627e91284955e7659eb8b4a3"
+      },
+      "Docs/Evidence/Phase14E/five-region-01/continuous-traversal.tsv": {
+        "bytes": 305393,
+        "sha256": "d1a14cfe8adf7994b9e1f53c88b590aa353bc168a6220dd325b5d162bba85f38"
+      },
+      "Docs/Evidence/Phase14E/five-region-02-launch.json": {
+        "bytes": 935,
+        "sha256": "d9c39b464238d8c2a343ddf1a87cce673fecd69ee4532583a6def1d7292c2613"
+      },
+      "Docs/Evidence/Phase14E/five-region-02-result.json": {
+        "bytes": 1258,
+        "sha256": "9f0700023d18cd962c0cefbfd0080efac59d72bbcb1d43eded8fb8049ed854f2"
+      },
+      "Docs/Evidence/Phase14E/five-region-02.log": {
+        "bytes": 49556,
+        "sha256": "84153c50e1e74b7e0b394546cb0dc6d5c3c43c701ff1aff8ee33acde52f56052"
+      },
+      "Docs/Evidence/Phase14E/five-region-02/assertions.txt": {
+        "bytes": 478,
+        "sha256": "2a13651f41cc40c195b1a0a576d4d89a44a236174e28df8a8aec7d286c98bd7b"
+      },
+      "Docs/Evidence/Phase14E/five-region-02/continuous-traversal.tsv": {
+        "bytes": 486142,
+        "sha256": "1c06d1aafb52142098096609eab40b22b8b16574eb4518e80bc91f58a502f197"
+      },
+      "Docs/Evidence/Phase14E/generate-01-launch.json": {
+        "bytes": 965,
+        "sha256": "8affe61176dd5fd2643149a1b1086f02d708a29c88b81a52685aea3ddb456072"
+      },
+      "Docs/Evidence/Phase14E/generate-01-result.json": {
+        "bytes": 1288,
+        "sha256": "4ccf3a552744ad2da436eb2bbcb94f2c2b3815fc9cdb4991c5045c315f2688ee"
+      },
+      "Docs/Evidence/Phase14E/generate-01.log": {
+        "bytes": 74173,
+        "sha256": "2de2398a03c2149ac709343b7bf98a20499d086c121355680b2c31c00ad8bbf7"
+      },
+      "Docs/Evidence/Phase14E/generate-02-launch.json": {
+        "bytes": 965,
+        "sha256": "aa1171fe3254411492d7cad4cc46105b9d79b912231a51799fe1f0d8b4fe1ecb"
+      },
+      "Docs/Evidence/Phase14E/generate-02-result.json": {
+        "bytes": 1280,
+        "sha256": "926cfbed3c7fa196d748f85823190e0483cab0f9fe4e82c086affacdd9d92223"
+      },
+      "Docs/Evidence/Phase14E/generate-02.log": {
+        "bytes": 42162,
+        "sha256": "8a7d60cbd2d01d69d470de28e229a1ed4be3879f1b1f533ed47b2beb5698ac99"
+      },
+      "Docs/Evidence/Phase14E/geometry-01-launch.json": {
+        "bytes": 958,
+        "sha256": "b58c473ea1b159c26c1d856c48925e0f67ce50db9f277b6dc1cb4d7143c3bf94"
+      },
+      "Docs/Evidence/Phase14E/geometry-01-result.json": {
+        "bytes": 1281,
+        "sha256": "7729f3df74a0388cb9d3466cd0211609ed98d5a0c30c78461fcd12da60d5256e"
+      },
+      "Docs/Evidence/Phase14E/geometry-01.log": {
+        "bytes": 32446,
+        "sha256": "d19d7cb6f1532599b2fc75b7e7ee87d5c12ed36ff3c60d4bb6d01554c72abdd6"
+      },
+      "Docs/Evidence/Phase14E/geometry-01/geometry.tsv": {
+        "bytes": 29876,
+        "sha256": "dc795119c1af2d2254cba36bedb4170188e011027aa685736a35767d5899fe21"
+      },
+      "Docs/Evidence/Phase14E/lifecycle-01-launch.json": {
+        "bytes": 943,
+        "sha256": "944688e71db7e76d8e89d6f5642ab7e074c0304a04ae9017256508f82531c815"
+      },
+      "Docs/Evidence/Phase14E/lifecycle-01-result.json": {
+        "bytes": 1258,
+        "sha256": "1562aae3e8c91fd9b6bae586b3da6442bdb100fab394f160fbd4bdd21b725223"
+      },
+      "Docs/Evidence/Phase14E/lifecycle-01.log": {
+        "bytes": 41131,
+        "sha256": "41e41cafcff136d6d8ab7c0bf40eb9412dec0e13c1449e13c40da4534073cb80"
+      },
+      "Docs/Evidence/Phase14E/lifecycle-01/assertions.txt": {
+        "bytes": 280,
+        "sha256": "bd44e773a41eb76650a13c9f9b1f424f379773a2475eb0d6304db39102708634"
+      },
+      "Docs/Evidence/Phase14E/lifecycle-01/continuous-traversal.tsv": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "Docs/Evidence/Phase14E/regress.ps1": {
+        "bytes": 1586,
+        "sha256": "76912576455feb5bdcd0802c35250a820fa90a5c3e149497bc654aad6bf3ac4a"
+      },
+      "Docs/Evidence/Phase14E/run.ps1": {
+        "bytes": 4158,
+        "sha256": "4a537eeea72582be192c767e2630ab3851ed8bb27c3931485f0d2d9e9a3ef1e7"
+      },
+      "Docs/PHASE14E_FIVE_REGIONS_FINAL.md": {
+        "bytes": 8613,
+        "sha256": "6c91c4109f528062d4580e6bd10a0290285c72cc7412b54685daf8c5473844cf"
+      }
+    },
+    "uniqueGuids": 605,
+    "unchanged": 5223,
+    "scopedBytes": 1933857557
+  },
+  "externalUnchanged": 5787,
+  "gates": {
+    "five-connected-regions": "PASS",
+    "physical-forward-reverse": "PASS",
+    "single-authority": "PASS",
+    "Unremembered": "PASS",
+    "Seal-and-Release": "PASS",
+    "checkpoint-persistence": "PASS",
+    "combat": "PASS",
+    "UI": "PASS",
+    "regressions": "PASS",
+    "preservation": "PASS"
+  }
+}

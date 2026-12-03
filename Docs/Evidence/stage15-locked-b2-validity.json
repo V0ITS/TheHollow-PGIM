@@ -1,0 +1,20 @@
+{
+  "eligible": false,
+  "rejectionReasons": [
+    "gpu: expected NVIDIA GeForce RTX 4050 Laptop GPU, got Intel(R) UHD Graphics",
+    "process D3D device identity does not match DXGI NVIDIA device/vendor"
+  ],
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "quality": "Ultra",
+    "graphicsAPI": "Direct3D11",
+    "vSync": 1,
+    "targetFrameRate": -1,
+    "development": true,
+    "region": "forsaken",
+    "scenes": 6,
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "scope": "Eligibility is not causal attribution; compare identical harness/build and multiple runs."
+}

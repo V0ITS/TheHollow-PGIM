@@ -1,0 +1,375 @@
+{
+  "historical": {
+    "timeout": {
+      "status": "OPEN_UNATTRIBUTED",
+      "externalTerminateExit": 1,
+      "timeoutSeconds": 1350,
+      "lastLogWriteAfterLaunchSeconds": 121.68454337120056,
+      "timeoutAfterLaunchSeconds": 1350.5185334682465,
+      "noLogWritesBeforeTerminationSeconds": 1228.833990097046,
+      "timestamps": {
+        "Docs/Evidence/Phase19/qa-journey-02-launch.json": {
+          "mtimeUtc": "2026-11-15T00:06:55.375372+00:00",
+          "bytes": 748
+        },
+        "Docs/Evidence/Phase19/qa-journey-02-timeout.json": {
+          "mtimeUtc": "2026-11-15T00:29:25.893905+00:00",
+          "bytes": 37
+        },
+        "Docs/Evidence/Phase19/qa-journey-02/Player.log": {
+          "mtimeUtc": "2026-11-15T00:08:57.059915+00:00",
+          "bytes": 8427
+        },
+        "Docs/Evidence/Phase19/qa-journey-02/available-counters.tsv": {
+          "mtimeUtc": "2026-11-15T00:07:00.883601+00:00",
+          "bytes": 169112
+        }
+      },
+      "timestampCaveat": "Filesystem timestamps not main-thread heartbeat; log has no per-line timestamps",
+      "missing": [
+        "final trace",
+        "final summary",
+        "memory samples lost on runner exception",
+        "OS windows",
+        "native stacks",
+        "focus callbacks",
+        "timeScale heartbeat"
+      ],
+      "nextCode": "Navigate(12,-8,334) -> synchronous NavMesh.CalculatePath -> realtime45s WalkTo per corner -> realtime200s Fight",
+      "eliminatedAsSoleMechanism": [
+        "scaled WaitForSeconds deadlock (QA uses realtime)",
+        "normal seam async scene wait (all preloaded beforeReady)",
+        "ordinary timeScale0 while Update continues (realtime watchdogs still execute)"
+      ],
+      "remaining": [
+        "main-thread/native block including pathfinding/render/driver",
+        "engine focus/occlusion message-loop suspension",
+        "external process/thread suspension or host interruption",
+        "other missing main-thread progress; no retained stacks distinguish"
+      ],
+      "resolution": "NOT RESOLVED; successful scoped repeat is not historical attribution"
+    },
+    "journey03FocusMismatch": {
+      "windowsSamples": 418,
+      "visibleWindowSamples": 413,
+      "osForegroundOwnedSamples": 0,
+      "unityFocusedTrueFrames": 43308,
+      "unityFrames": 43308,
+      "interpretation": "Two independently sampled channels disagree. OS foreground=false means no owned foreground HWND, NOT necessarily HWND0. Existing native HWND typing already pointer-sized; no truncation evidence. Application.isFocused is engine-reported, not OS identity proof. Callback chronology absent."
+    },
+    "journey03Outlier": {
+      "status": "OPEN_UNATTRIBUTED",
+      "frame": 22125,
+      "frameData": {
+        "frame": "22125",
+        "wallMs": "101.16260000000921",
+        "Main Thread": "100091100",
+        "GC Allocated In Frame": "6688",
+        "Total Used Memory": "296305913",
+        "Total Reserved Memory": "697193640",
+        "Audio Used Memory": "3656214",
+        "Draw Calls Count": "0",
+        "Batches Count": "0",
+        "Triangles Count": "86366",
+        "AnimationClipPlayable.EvaluateClip": "17600",
+        "AudioManager.Update": "39000",
+        "GPU Frame Time": "1232896"
+      },
+      "neighbors": [
+        {
+          "frame": "22123",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22124",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22125",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22126",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22127",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        }
+      ],
+      "gc0Delta": 0,
+      "counterCaveat": "ProfilerRecorder LastValue is sampled previous marker, not exact event stack/causal breakdown; GC coincidence alone is not attribution."
+    },
+    "historical1816ms": {
+      "status": "OPEN_UNATTRIBUTED",
+      "milliseconds": 1816.26,
+      "newAttributionEvidence": false
+    }
+  },
+  "targeted": {
+    "191-focus-01": {
+      "status": "INVALID",
+      "wrapperExit": 2,
+      "playerExit": 1,
+      "termination": "ABORT_INVALID_FOREGROUND",
+      "sampleCount": 96,
+      "visibleNotIconicSamples": 84,
+      "ownedForegroundSamples": 0,
+      "hungSamples": 0,
+      "responsiveSamples": 79,
+      "cpuStartSeconds": 0.0,
+      "cpuEndSeconds": 50.734375,
+      "progress": [],
+      "focusRequests": [
+        {
+          "event": "foregroundRequest",
+          "utc": "2026-11-15T01:26:42.209147+00:00",
+          "unixSeconds": 1794706002.2091475,
+          "seconds": 23.222995499992976,
+          "returned": false,
+          "before": {
+            "utc": "2026-11-15T01:26:42.206631+00:00",
+            "unixSeconds": 1794706002.2066317,
+            "pid": 28108,
+            "alive": true,
+            "windows": [
+              {
+                "hwnd": 7277784,
+                "class": "UnityWndClass",
+                "tid": 28904,
+                "visible": true
+              },
+              {
+                "hwnd": 19007904,
+                "class": "IME",
+                "tid": 28904,
+                "visible": false
+              },
+              {
+                "hwnd": 4394206,
+                "class": "MSCTFIME UI",
+                "tid": 28904,
+                "visible": false
+              }
+            ],
+            "ownedWindows": 1,
+            "hwnd": 7277784,
+            "foregroundHwnd": 1312894,
+            "foregroundPid": 8424,
+            "foregroundTid": 21576,
+            "visible": true,
+            "iconic": false,
+            "hung": false,
+            "responsive": true,
+            "responseError": 0,
+            "cpuSeconds": 40.0625,
+            "processCreationUnix": 1794705978.9661674,
+            "seconds": 23.211109700001543
+          }
+        }
+      ],
+      "unavailable": "No live Unity frames/timeScale/focus callbacks in existing executable at external stop; absent not false."
+    },
+    "191-sanctum-01": {
+      "status": "SCOPED_PROGRESS_OBSERVED",
+      "wrapperExit": 0,
+      "playerExit": 1,
+      "termination": "PLANNED_SCOPED_STOP_AFTER_WARDEN",
+      "sampleCount": 540,
+      "visibleNotIconicSamples": 530,
+      "ownedForegroundSamples": 0,
+      "hungSamples": 0,
+      "responsiveSamples": 526,
+      "cpuStartSeconds": 0.0,
+      "cpuEndSeconds": 312.3125,
+      "progress": [
+        {
+          "seconds": 18.923246699996525,
+          "utc": "2026-11-15T01:27:28.172651+00:00",
+          "checks": [
+            "startup ownership/input/audio observer active"
+          ]
+        },
+        {
+          "seconds": 59.46190179999394,
+          "utc": "2026-11-15T01:28:08.711877+00:00",
+          "checks": [
+            "startup ownership/input/audio observer active",
+            "Forsaken key/gate physical traversal"
+          ]
+        },
+        {
+          "seconds": 90.3937414999964,
+          "utc": "2026-11-15T01:28:39.643241+00:00",
+          "checks": [
+            "startup ownership/input/audio observer active",
+            "Forsaken key/gate physical traversal",
+            "Drowned input puzzle/reward/traversal"
+          ]
+        },
+        {
+          "seconds": 124.95514599999296,
+          "utc": "2026-11-15T01:29:14.205482+00:00",
+          "checks": [
+            "startup ownership/input/audio observer active",
+            "Forsaken key/gate physical traversal",
+            "Drowned input puzzle/reward/traversal",
+            "Archive memory/puzzle physical traversal"
+          ]
+        },
+        {
+          "seconds": 149.3444937000022,
+          "utc": "2026-11-15T01:29:38.594658+00:00",
+          "checks": [
+            "startup ownership/input/audio observer active",
+            "Forsaken key/gate physical traversal",
+            "Drowned input puzzle/reward/traversal",
+            "Archive memory/puzzle physical traversal",
+            "warden-combat virtual-input two-phase defeat; survival fixture"
+          ]
+        }
+      ],
+      "focusRequests": [],
+      "unavailable": "No live Unity frames/timeScale/focus callbacks in existing executable at external stop; absent not false."
+    }
+  },
+  "windowsEventLogs": {
+    "command": "$start=[datetime]'2026-11-15T00:06:00Z'; $end=[datetime]'2026-11-15T00:30:00Z';\n$reports=@(); foreach($name in @('System','Application')) {\n  try { $all=@(Get-WinEvent -FilterHashtable @{LogName=$name;StartTime=$start;EndTime=$end} -ErrorAction Stop);\n    $rows=@($all | Where-Object {$_.ProviderName -match 'Kernel-Power|Power-Troubleshooter|Display|Application Hang|Application Error|Windows Error Reporting' -or $_.Level -le 2} | Select-Object TimeCreated,Id,ProviderName,LevelDisplayName,Message);\n    $reports += [pscustomobject]@{log=$name;query='OK';events=$rows;allEventsInWindow=$all.Count}\n  } catch {$reports += [pscustomobject]@{log=$name;query='UNAVAILABLE_OR_EMPTY';error=$_.Exception.Message}}\n}; ConvertTo-Json -Depth 6 -InputObject @($reports)",
+    "exit": 0,
+    "output": [
+      {
+        "log": "System",
+        "query": "OK",
+        "events": [
+          {
+            "TimeCreated": "/Date(1794702592032)/",
+            "Id": 105,
+            "ProviderName": "Microsoft-Windows-Kernel-Power",
+            "LevelDisplayName": "Information",
+            "Message": "Power source change."
+          }
+        ],
+        "allEventsInWindow": 5
+      },
+      {
+        "log": "Application",
+        "query": "OK",
+        "events": [
+          {
+            "TimeCreated": "/Date(1794701231533)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 193\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261111-1025.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-154063812-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.7b4bd6d2-3f0d-4d53-975f-6efd3c017354.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_193_f9e20219aaf295c75aa6f6c7ea5fd1dac91c2_00000000_ae235ca6-26ea-4d8f-9106-01172d3e2f10\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: ae235ca6-26ea-4d8f-9106-01172d3e2f10\r\nReport Status: 2049\r\nHashed bucket: \r\nCab Guid: 0"
+          },
+          {
+            "TimeCreated": "/Date(1794701231381)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 193\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261026-2138.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-51176031-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.8ea80dab-98c8-478c-a776-1deb621dcf8d.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_193_f9e20219aaf295c75aa6f6c7ea5fd1dac91c2_00000000_0497b95c-315c-453b-b9e3-cdad7e15fd28\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: 0497b95c-315c-453b-b9e3-cdad7e15fd28\r\nReport Status: 2051\r\nHashed bucket: \r\nCab Guid: 0"
+          },
+          {
+            "TimeCreated": "/Date(1794701231234)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 193\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261024-0657.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-62761437-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.eb6bdca3-7d90-42d0-b02d-94923a5264e9.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_193_f9e20219aaf295c75aa6f6c7ea5fd1dac91c2_00000000_1c13b093-7204-4433-a210-4b0a7fe1a6a1\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: 1c13b093-7204-4433-a210-4b0a7fe1a6a1\r\nReport Status: 2051\r\nHashed bucket: \r\nCab Guid: 0"
+          },
+          {
+            "TimeCreated": "/Date(1794701231117)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 193\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261023-0822.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-224530890-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.8d2c537a-b779-4fa1-a8a8-56d8793ecbb7.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_193_f9e20219aaf295c75aa6f6c7ea5fd1dac91c2_00000000_3e427973-af45-446c-8cf0-c5cd1c2992cf\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: 3e427973-af45-446c-8cf0-c5cd1c2992cf\r\nReport Status: 2051\r\nHashed bucket: \r\nCab Guid: 0"
+          },
+          {
+            "TimeCreated": "/Date(1794701231010)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 193\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261020-1759.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-96845234-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.63e9bdf7-d59f-4bed-894d-6ce41b24e7b7.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_193_f9e20219aaf295c75aa6f6c7ea5fd1dac91c2_00000000_fc90ff22-fb46-4e45-80c3-df68fa634864\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: fc90ff22-fb46-4e45-80c3-df68fa634864\r\nReport Status: 2051\r\nHashed bucket: \r\nCab Guid: 0"
+          },
+          {
+            "TimeCreated": "/Date(1794701230889)/",
+            "Id": 1001,
+            "ProviderName": "Windows Error Reporting",
+            "LevelDisplayName": "Information",
+            "Message": "Fault bucket , type 0\r\nEvent Name: LiveKernelEvent\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: 1d4\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26200\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\WINDOWS\\LiveKernelReports\\UcmUcsiCx.sys\\UcmUcsiCx.sys-20260923-1857.dmp\r\n\\\\?\\C:\\WINDOWS\\SystemTemp\\WER-98103718-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.44b57d5f-fe94-4362-8e09-7f760693bbbf.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\Kernel_1d4_f0477344e95a818cc9b90a3776c173b50f0442_00000000_e7a81ffd-b893-4874-958a-1f2e3368997b\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: e7a81ffd-b893-4874-958a-1f2e3368997b\r\nReport Status: 2051\r\nHashed bucket: \r\nCab Guid: 0"
+          }
+        ],
+        "allEventsInWindow": 10
+      }
+    ],
+    "stderr": "",
+    "caveat": "No matching records cannot rule out suspension, native blocking, unlogged host events, or missing retention."
+  },
+  "hashes": {
+    "Docs/Evidence/Phase19/qa-journey-02-launch.json": "c79e809a3ff02fdde2e284e0aaf50bca5d42e55485aa45ec964caa4c1ecd468c",
+    "Docs/Evidence/Phase19/qa-journey-02-timeout.json": "160e59d9626e2abc4798d48cae78d24c86b34a5843076b2de9f8a35d0f990fbc",
+    "Docs/Evidence/Phase19/qa-journey-02/Player.log": "2cf476da75b9ce07bfcfcd1dba659531a39f4a1e025df87e40c312815b4ef8a5",
+    "Docs/Evidence/Phase19/qa-journey-02/available-counters.tsv": "5407d5cdcd50c790089c2c5324b8780e6867c3a1863793a6d069cdb9628a7c2f",
+    "Docs/Evidence/Phase19/qa-journey-03-window-observation.json": "402691cf0530bb53b1c7912b5bbc71591b7585cbcab248472d646bf44a5996cb",
+    "Docs/Evidence/Phase19/qa-journey-03/frames.tsv": "9d8859f064ca3312263108b8273df79e9bc451cc6ccf44806e2785fd081d543b",
+    "Docs/Evidence/Phase19/qa-journey-03/runtime-trace.tsv": "886df568e8592e446008b3d8de9ca046cae80cbc3dc79f3ba30f780714bec919",
+    "Docs/Evidence/Phase19/qa-journey-03/runtime-summary.json": "8ae9e9bb7ad4ed11205d23ba101b97fe8b5ae88fec0fb5e65aac40c19b076ae2",
+    "Docs/Evidence/Phase19/qa-focus-01-focus-events.json": "f4d32ee2eb3aba4bd3fbcb6ac37d5704e9435659f8154bbcd466a1592e195a3c",
+    "Docs/Evidence/Phase19/qa-focus-02-focus-events.json": "b7e0cb977d58d972914f3021890e8e72f8517530eb703f9feb2790f060caef08",
+    "Docs/Evidence/Phase19/191-focus-01-result.json": "d5c9964df167a2be860a44752356a447b15229a90e1b0e19f9455426ad895622",
+    "Docs/Evidence/Phase19/191-focus-01/external.jsonl": "da7174ddce232674e64751263e9a48f3130ccb8cde22321cf8e1818cf79f41a0",
+    "Docs/Evidence/Phase19/191-sanctum-01-result.json": "26b38f2c1a11f00d7e2a6e640f44938301fa065e17c2fb5ecd521707f5af86eb",
+    "Docs/Evidence/Phase19/191-sanctum-01/external.jsonl": "f8c9f2ffdce3e0e876f404eacf9d7e5b3388f6d306349952c5026d4ee5100906",
+    "Assets/_Project/Scripts/World/DevelopmentBuildProbe.cs": "6ed054b3db3f8808773c9ffabf7511d011d992fba40d3c66e4e9a6903bc4be8e",
+    "Assets/_Project/Scripts/World/DevelopmentBuildProbe.Journey.cs": "04fe46881e27cd3c8fa70dbc0956a891fa74c891fac4051168d3f2ec5d256373",
+    "Assets/_Project/Scripts/World/FiveRegionWorld.cs": "d717cdb6c4664bbfd1c6cfe6b710a77f5a8b60df232a95ad582a0dd221ef3997",
+    "Assets/_Project/Scripts/World/WorldSession.cs": "c82cb62448ade236480d71782b92ccf8d6fb77d117daeb5b77f795b1f262827f",
+    "Assets/_Project/Scripts/World/WorldRegion.cs": "0b7b024951a4bc03b13282ba5e1ec2d643df18f502c4a5316596c7984db6a1e8",
+    "Assets/_Project/Scripts/World/SanctumProductionRegion.cs": "a565237a3fe6128a114287392f66964bf71d842d22902f7ae085c5dc00d40301",
+    "Assets/_Project/Scripts/UI/Stage01HUD.cs": "0ec473f40eff798c285cbebed6c8ff996008981f8a3e52b61cb9e69b5aa0da22",
+    "ProjectSettings/ProjectSettings.asset": "1d9142071a0d85a57062b4a3735e8e8b9a458185d1cbfcb9ad915f0687ef3cfc",
+    "Docs/Evidence/Phase16/run.py": "66f4b8f05b9a59abb0075a76d2d95448a1bddcff5a5fa6be1bcebea15d49e172",
+    "Docs/Evidence/Phase19/qa_windows.py": "eace1d715095518c4cf1fe25a11d7caeb5ffb80dc685dd9d212a6b1180d55cef",
+    "Docs/Evidence/Phase19/focus_experiment.py": "807122e17a5a17a2ee20a05abe6152d71086a53196f71282d8c349a65d3cb1d6",
+    "Docs/Evidence/Phase19/post_verify.py": "ba7fd3086e94a2065b9a80a9058bee8d3b1a82ef2abcce5719efd3960d4a3cba"
+  }
+}

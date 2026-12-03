@@ -1,0 +1,11 @@
+--- baseline/Assets/_Project/Editor/WeaponVisualPolishChecks.cs
++++ Assets/_Project/Editor/WeaponVisualPolishChecks.cs
+@@ -63,7 +63,7 @@
+                 var guard=p.transform.Find("ParryGuard").GetComponent<Renderer>();
+                 Require(!guard.enabled,"No floating parry guard at idle");
+                 p.ResetCombat();Require(p.GetComponent<ParrySystem>().TryParry(),"Parry cue start");
+-                yield return null;yield return null;Require(guard.enabled,"Existing parry cue retained");
++                yield return null;yield return null;var humanoid=p.GetComponent<HumanoidAnimation>();Require(guard.enabled || humanoid!=null&&humanoid.OwnsSkeleton&&humanoid.Motion=="Sword_Block","Parry cue: defensive weapon or legacy fallback");
+                 Capture(p,"parry",true);p.ResetCombat();yield return null;yield return null;
+                 Require(!guard.enabled,"Parry cue clears on reset");
+                 var target=new GameObject("PolishHit",typeof(Health),typeof(BoxCollider),typeof(SphereCollider));target.transform.position=new Vector3(0,.9f,6.5f);Physics.SyncTransforms();

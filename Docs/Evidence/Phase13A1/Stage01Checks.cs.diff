@@ -1,0 +1,29 @@
+--- baseline/Assets/_Project/Editor/Stage01Checks.cs
++++ Assets/_Project/Editor/Stage01Checks.cs
+@@ -196,6 +196,8 @@
+             if(SessionState.GetBool(ConnectedWorldChecks.Flag,false))Debug.Log(success?"HOLLOW_CONNECTED_WORLD_12C6_CHECKS_OK":"HOLLOW_CONNECTED_WORLD_12C6_CHECKS_FAILED");
+             if(SessionState.GetInt(ConnectedWorldChecks.Flag+".Gate",0)>0)Debug.Log(success?"HOLLOW_CONNECTED_PAIR_GATE_OK":"HOLLOW_CONNECTED_PAIR_GATE_FAILED");
+             SessionState.SetBool(ConnectedWorldChecks.Flag,false);SessionState.SetBool(ConnectedWorldChecks.Baseline,false);SessionState.SetInt(ConnectedWorldChecks.Flag+".Gate",0);
++            if(SessionState.GetBool(ParryAnimationChecks.Flag,false))Debug.Log(success?"HOLLOW_PARRY_ANIMATION_13A1_CHECKS_OK":"HOLLOW_PARRY_ANIMATION_13A1_CHECKS_FAILED");
++            SessionState.SetBool(ParryAnimationChecks.Flag,false);SessionState.SetBool(ParryAnimationChecks.Only,false);
+             EditorApplication.Exit(success ? 0 : 1);
+         }
+         private static void Require(bool condition, string message) { if (!condition) throw new InvalidOperationException("STAGE01_FAILED: " + message); }
+@@ -228,6 +230,7 @@
+         }
+         private static IEnumerator Gameplay()
+         {
++            if(SessionState.GetBool(ParryAnimationChecks.Only,false)){var parryCapture=ParryAnimationChecks.Gameplay();while(parryCapture.MoveNext())yield return parryCapture.Current;yield break;}
+             if(SessionState.GetBool(ConnectedWorldChecks.Baseline,false)){var baseline=ConnectedWorldChecks.Gameplay();while(baseline.MoveNext())yield return baseline.Current;yield break;}
+             if(SessionState.GetBool(AtmosphereChecks.Baseline,false)){var baseline=AtmosphereChecks.Gameplay();while(baseline.MoveNext())yield return baseline.Current;yield break;}
+             if(SessionState.GetBool(EnemyVarietyChecks.GateOnly,false))
+@@ -419,7 +422,8 @@
+             if(environmentGate>0||SessionState.GetBool(LivingDungeonChecks.Flag,false))
+             {var environment=LivingDungeonChecks.Gameplay(environmentGate>0?environmentGate:1,environmentGate>0?environmentGate:5);while(environment.MoveNext())yield return environment.Current;}
+             if(AtmosphereChecks.Active){var atmosphere=AtmosphereChecks.Gameplay();while(atmosphere.MoveNext())yield return atmosphere.Current;}
+-            if(ConnectedWorldChecks.Active){var connected=ConnectedWorldChecks.Gameplay();while(connected.MoveNext())yield return connected.Current;}
++            if(ConnectedWorldChecks.Active||SessionState.GetBool(ParryAnimationChecks.Flag,false)){var connected=ConnectedWorldChecks.Gameplay();while(connected.MoveNext())yield return connected.Current;}
++            if(SessionState.GetBool(ParryAnimationChecks.Flag,false)){var parryCheck=ParryAnimationChecks.Gameplay();while(parryCheck.MoveNext())yield return parryCheck.Current;}
+         }
+         private static IEnumerator KeyPickupDirections()
+         {

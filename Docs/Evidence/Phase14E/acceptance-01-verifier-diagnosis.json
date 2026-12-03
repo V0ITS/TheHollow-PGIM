@@ -1,0 +1,492 @@
+{
+  "created": "2026-11-07T03:48:38.934915+00:00",
+  "originalTools": {
+    "verify.py": "bdce70fa350d942dce62b48a716b0ea638f6139a9b433f747a4ce22261462b5d",
+    "run.ps1": "4a537eeea72582be192c767e2630ab3851ed8bb27c3931485f0d2d9e9a3ef1e7",
+    "regress.ps1": "76912576455feb5bdcd0802c35250a820fa90a5c3e149497bc654aad6bf3ac4a",
+    "allowlist.json": "e2a12732cae07ff7e695e557c3cee43bca76b4d9a27bd3b962eda9b9e0adc384"
+  },
+  "originalEvidence": {
+    "Docs/Evidence/Phase14E/acceptance-01-combat-launch.json": "ec47085f31758462f689a3c78d70be0a46c001a03b3b7f10778cf16ad7e63dd9",
+    "Docs/Evidence/Phase14E/acceptance-01-combat-result.json": "bc4422f1fab3aad0c7231b62031731b06232ff52c51e9193150a9201180205d9",
+    "Docs/Evidence/Phase14E/acceptance-01-combat.log": "c871332c7f3697c4fabbb91d66c55c4f30368cbc45113b304b5c635f89cd9a3b",
+    "Docs/Evidence/Phase14E/acceptance-01-connection-launch.json": "df5ec852049a1bba415ccedc31ff2d8818eccd5ae597bc0a00385d45a6e2fc8b",
+    "Docs/Evidence/Phase14E/acceptance-01-connection-result.json": "3364a51e1dfbbefe73be85081293364ce0536a85930b50f92f38f8676bd96ece",
+    "Docs/Evidence/Phase14E/acceptance-01-connection.log": "982fc8fa54eaf25a787dca668336ad8f8105acc675b6142b20e6fca1574ba629",
+    "Docs/Evidence/Phase14E/acceptance-01-dark-ui-launch.json": "24d024b9a11ba7d1da143b87f1cffd8b1dfc0802f6e54e1730df07ed48f48c42",
+    "Docs/Evidence/Phase14E/acceptance-01-dark-ui-result.json": "4b5a9b96119527ce1c5ed459beb2f70132a5e0dc1be00c442f5a8389ee628959",
+    "Docs/Evidence/Phase14E/acceptance-01-dark-ui.log": "965784c9de7b070ec5647e317f7ab7d99c0c62d7765a0f7dd8f3bd79f924c505",
+    "Docs/Evidence/Phase14E/acceptance-01-enemy-parry-launch.json": "f0a6d7d1c586dbffcadf5cc16fde6f98939623e9dc3efbf9e8e126fa34af81f5",
+    "Docs/Evidence/Phase14E/acceptance-01-enemy-parry-result.json": "ac050894f241ee36535dc5f3dc2ea4789648f5c6c52a7a3b7dbd2da4cbd774be",
+    "Docs/Evidence/Phase14E/acceptance-01-enemy-parry.log": "58c1c0cab0580c06b867315b48949cd978520ed54feb3236c8d188861c863e70",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region-launch.json": "dce7fb3a94e4f45db051c57aef72f5b3510c00d0a261471cf61eb07afe5ca678",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region-result.json": "3928083e865915e68492d70ddce7331de2b8bf7adb105cb361f6fdf0e5f105db",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region.log": "54c109d2d833a5a134d82612e323848fca9e3481f5d347e6f0365c1270aa67b4",
+    "Docs/Evidence/Phase14E/acceptance-01-focused-launch.json": "15f0f268dfcd1d2b15906bd83a531872008091604e58c40d57f38ed2b3c2c172",
+    "Docs/Evidence/Phase14E/acceptance-01-focused-result.json": "d40038d8775d7b2729aeb18cd7bf87b905f49ee9f46e21ff5454c10ba15aabd7",
+    "Docs/Evidence/Phase14E/acceptance-01-focused.log": "33ef5f5211836914878bf06a76f56c902bd10f73c624c88438543941aeae468e",
+    "Docs/Evidence/Phase14E/acceptance-01-foundation-launch.json": "60b5cfdd592a929350ac1270f60621a76bf566751c197fb5c3e89c070fcc0e88",
+    "Docs/Evidence/Phase14E/acceptance-01-foundation-result.json": "31c5c98ac26b20913ceb911e3e0339807cd2084a9f750e6e60ee8c39830b6349",
+    "Docs/Evidence/Phase14E/acceptance-01-foundation.log": "dd105a08e6184b09e984312f71bdcc713e2323a6a7bedaa8a14b422796c94084",
+    "Docs/Evidence/Phase14E/acceptance-01-four-region-launch.json": "005ebf9611e65237ae30872f157c6e0bf8a9a17f2ea25a1de381c5b0ff03fd90",
+    "Docs/Evidence/Phase14E/acceptance-01-four-region-result.json": "0741fea165d7d4efa4963ab237dff4bc3573611aea1acbdf5464cd8c90dc9b1e",
+    "Docs/Evidence/Phase14E/acceptance-01-four-region.log": "a5cad988d8e5f5214822dab9000c96860d63e9da9d7a9e2c5f43abb80d90d671",
+    "Docs/Evidence/Phase14E/acceptance-01-freeze.json": "db3db18d1734966a36989593cbf6e79168154461f46bfa076f902e6cd54c209b",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy-launch.json": "30e0e616e94868f40499f757c18e59d023064edfcd61023778ec9950fe1e8668",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy-result.json": "64c7b22a68be1515016494bf95f53f8aa02f2b11ae36614621b6a702ef99445a",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy.log": "31c75d206ff319f174426526ccc5d7fc67c5659e18b7d3d34415f3208febfc9e",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle-launch.json": "296d73ae6afa6d6f1feba5dda6eac29c35c8b82a102cf8bf0de0f5b72ec411cb",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle-result.json": "f76c976f69ea7532d451059ac944490e167d595179e26ee9e19307e80ddec939",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle.log": "1be9f2d9c98f8c4bb238b00af689d8b1482a9ab7cc1446eb8e0e4834df640a54",
+    "Docs/Evidence/Phase14E/acceptance-01-three-region-launch.json": "23d30c3da3fc019ebc7236751e8053bd1531dc31ab5ea85b8a32ed8413e30a56",
+    "Docs/Evidence/Phase14E/acceptance-01-three-region-result.json": "dd54dec01d8e0d8997215b5ad3a06369b433aaea0b35ac6b1ddeef54ec2e04a1",
+    "Docs/Evidence/Phase14E/acceptance-01-three-region.log": "2ba964b5e60c6da456cc100d2499c9511aee2f5a922968db2a243ceb42fd9a33",
+    "Docs/Evidence/Phase14E/acceptance-01-connection/runtime-metrics.json": "9076489f7c45efe5d53117b8d70616e6b80c462636d683f32b97d90915ec4250",
+    "Docs/Evidence/Phase14E/acceptance-01-connection/traversal-latest.tsv": "ef591da5e2133bb0550a212fdc8045c12e3426f64c8116af148b93fad59929d2",
+    "Docs/Evidence/Phase14E/acceptance-01-dark-ui/metrics.json": "419cee87ad5b39184fd3ea2298f6e518014f841bce0cddd5ad2a9dd76927264a",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region/assertions.txt": "2b2562a5350f8ecbb38aa44359f514bfce56afd6c9ee7a2e4310abe17ee720c9",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region/continuous-traversal.tsv": "60117e14e535b0ade26f089197cb849ac00d5866670619f4c19e16c18ee58c42",
+    "Docs/Evidence/Phase14E/acceptance-01-five-region/editor-metrics.txt": "d55c5487603e360f6802194eb5e4037cc7fd956f29bf2cc82fdefb2ce36e1550",
+    "Docs/Evidence/Phase14E/acceptance-01-focused/timings-extended.tsv": "0d4b46eed67b255ea5d9ba07cbc519132be905b254543f3670fafa781fc9af36",
+    "Docs/Evidence/Phase14E/acceptance-01-focused/timings.tsv": "2ec34d07c3bffe2d308f618ddf8b4e690ba4428ae3979b37dddde1cf491327d8",
+    "Docs/Evidence/Phase14E/acceptance-01-four-region/continuous-traversal.tsv": "781ed47e906995b955f1ac98ce739ffba06de03cb06d7b3ed86079704d54e756",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/after-pose.tsv": "7eef1e631779712db1c433e4dc5fb1bcdd93ff7e4b3e46830b7fbe2a1e5c294c",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/binding-probes.tsv": "aadce3081971fab88ef32b245e37899f84e7900844610348160ffae76b16d534",
+    "Docs/Evidence/Phase14E/acceptance-01-integrated-legacy/feedback-target.txt": "14ebcbe04c0e41b2c51d5aa22b089e7d111a02e3d645c0b250f79c15d97fc82b",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle/assertions.txt": "e787a34dcb4fd981bed47a676b478005d1aa71f5fbf8af64577681422fdf3e1c",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle/continuous-traversal.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Docs/Evidence/Phase14E/acceptance-01-lifecycle/editor-metrics.txt": "4d646b28a62db88f20c62bef61cc203e2b6dc1b72653704340eb17c852b5ca49",
+    "Docs/Evidence/Phase14E/acceptance-01-three-region/continuous-traversal.tsv": "28f79bd02570e7104c18b244ad3586af31b00907f5fc928949f2cfa9890d1fa1",
+    "Docs/Evidence/Phase14E/acceptance-01-three-region/runtime-metrics.json": "13f0a9b9663c33f5f928667ae52cd14bcf19b1230b957d3d47dc81fc8f6569e7"
+  },
+  "originalEvidenceDigest": "98ae11857c91943234a2a6acaa1ce31f32b453e908a2f5bc802da7138acc43df",
+  "failedAggregateExit": 1,
+  "failure": "Trace teleport: .35 per-frame bound incorrectly applied across waypoint waits",
+  "traceRows": 11266,
+  "multiFramePairsAbovePoint35": [
+    {
+      "fromFrame": 137,
+      "toFrame": 146,
+      "gap": 9,
+      "distance": 0.43500000000000466
+    },
+    {
+      "fromFrame": 250,
+      "toFrame": 259,
+      "gap": 9,
+      "distance": 0.4349953972483077
+    },
+    {
+      "fromFrame": 417,
+      "toFrame": 426,
+      "gap": 9,
+      "distance": 0.4349992309810365
+    },
+    {
+      "fromFrame": 623,
+      "toFrame": 632,
+      "gap": 9,
+      "distance": 0.43500112998136126
+    },
+    {
+      "fromFrame": 738,
+      "toFrame": 747,
+      "gap": 9,
+      "distance": 0.4349975810231562
+    },
+    {
+      "fromFrame": 961,
+      "toFrame": 970,
+      "gap": 9,
+      "distance": 0.4350041500951484
+    },
+    {
+      "fromFrame": 1103,
+      "toFrame": 1112,
+      "gap": 9,
+      "distance": 0.4350026264288571
+    },
+    {
+      "fromFrame": 1154,
+      "toFrame": 1163,
+      "gap": 9,
+      "distance": 0.43500105804469563
+    },
+    {
+      "fromFrame": 1239,
+      "toFrame": 1248,
+      "gap": 9,
+      "distance": 0.43500506261422156
+    },
+    {
+      "fromFrame": 1399,
+      "toFrame": 1408,
+      "gap": 9,
+      "distance": 0.4349924325778615
+    },
+    {
+      "fromFrame": 1618,
+      "toFrame": 1627,
+      "gap": 9,
+      "distance": 0.43500005931149427
+    },
+    {
+      "fromFrame": 1738,
+      "toFrame": 1857,
+      "gap": 119,
+      "distance": 0.46000584027059077
+    },
+    {
+      "fromFrame": 1990,
+      "toFrame": 1999,
+      "gap": 9,
+      "distance": 0.43500523176078887
+    },
+    {
+      "fromFrame": 2062,
+      "toFrame": 2071,
+      "gap": 9,
+      "distance": 0.47106146427511864
+    },
+    {
+      "fromFrame": 2174,
+      "toFrame": 2183,
+      "gap": 9,
+      "distance": 0.44361479578187196
+    },
+    {
+      "fromFrame": 2273,
+      "toFrame": 2282,
+      "gap": 9,
+      "distance": 0.44362430738300773
+    },
+    {
+      "fromFrame": 2426,
+      "toFrame": 2435,
+      "gap": 9,
+      "distance": 0.435009999999992
+    },
+    {
+      "fromFrame": 2589,
+      "toFrame": 2598,
+      "gap": 9,
+      "distance": 0.4350100000000062
+    },
+    {
+      "fromFrame": 3125,
+      "toFrame": 3134,
+      "gap": 9,
+      "distance": 0.4350187850760113
+    },
+    {
+      "fromFrame": 3237,
+      "toFrame": 3358,
+      "gap": 121,
+      "distance": 0.45999544660790015
+    },
+    {
+      "fromFrame": 3517,
+      "toFrame": 3526,
+      "gap": 9,
+      "distance": 0.43500789004338986
+    },
+    {
+      "fromFrame": 3643,
+      "toFrame": 3652,
+      "gap": 9,
+      "distance": 0.43500000735632405
+    },
+    {
+      "fromFrame": 3755,
+      "toFrame": 3764,
+      "gap": 9,
+      "distance": 0.43679378089093934
+    },
+    {
+      "fromFrame": 3868,
+      "toFrame": 3877,
+      "gap": 9,
+      "distance": 0.43679378089093945
+    },
+    {
+      "fromFrame": 4034,
+      "toFrame": 4043,
+      "gap": 9,
+      "distance": 0.43499999999997385
+    },
+    {
+      "fromFrame": 4165,
+      "toFrame": 4174,
+      "gap": 9,
+      "distance": 0.43506896648690657
+    },
+    {
+      "fromFrame": 4367,
+      "toFrame": 4376,
+      "gap": 9,
+      "distance": 0.43502473953097986
+    },
+    {
+      "fromFrame": 4450,
+      "toFrame": 4459,
+      "gap": 9,
+      "distance": 0.4349829173657292
+    },
+    {
+      "fromFrame": 4587,
+      "toFrame": 4596,
+      "gap": 9,
+      "distance": 0.43503268336988155
+    },
+    {
+      "fromFrame": 4703,
+      "toFrame": 4712,
+      "gap": 9,
+      "distance": 0.4349930575308111
+    },
+    {
+      "fromFrame": 5024,
+      "toFrame": 5033,
+      "gap": 9,
+      "distance": 0.434947569387406
+    },
+    {
+      "fromFrame": 5109,
+      "toFrame": 5118,
+      "gap": 9,
+      "distance": 0.43496386102758533
+    },
+    {
+      "fromFrame": 5162,
+      "toFrame": 5283,
+      "gap": 121,
+      "distance": 0.46000777265169573
+    },
+    {
+      "fromFrame": 5503,
+      "toFrame": 5512,
+      "gap": 9,
+      "distance": 0.4350027259684725
+    },
+    {
+      "fromFrame": 5568,
+      "toFrame": 5577,
+      "gap": 9,
+      "distance": 0.43510001149158817
+    },
+    {
+      "fromFrame": 5614,
+      "toFrame": 5623,
+      "gap": 9,
+      "distance": 0.43500000011494483
+    },
+    {
+      "fromFrame": 5699,
+      "toFrame": 5708,
+      "gap": 9,
+      "distance": 0.4371696890236124
+    },
+    {
+      "fromFrame": 5812,
+      "toFrame": 5821,
+      "gap": 9,
+      "distance": 0.4371696890236124
+    },
+    {
+      "fromFrame": 5951,
+      "toFrame": 5960,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 6263,
+      "toFrame": 6387,
+      "gap": 124,
+      "distance": 0.45999999999997954
+    },
+    {
+      "fromFrame": 6659,
+      "toFrame": 6668,
+      "gap": 9,
+      "distance": 0.43499999999994543
+    },
+    {
+      "fromFrame": 6805,
+      "toFrame": 6818,
+      "gap": 13,
+      "distance": 0.45999999999997954
+    },
+    {
+      "fromFrame": 6857,
+      "toFrame": 6866,
+      "gap": 9,
+      "distance": 0.4371693905158525
+    },
+    {
+      "fromFrame": 6943,
+      "toFrame": 6952,
+      "gap": 9,
+      "distance": 0.437169589518761
+    },
+    {
+      "fromFrame": 7055,
+      "toFrame": 7064,
+      "gap": 9,
+      "distance": 0.4371696890236125
+    },
+    {
+      "fromFrame": 7181,
+      "toFrame": 7190,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 7440,
+      "toFrame": 7449,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 7711,
+      "toFrame": 7720,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 7837,
+      "toFrame": 7846,
+      "gap": 9,
+      "distance": 0.4371696890236125
+    },
+    {
+      "fromFrame": 7950,
+      "toFrame": 7959,
+      "gap": 9,
+      "distance": 0.437169589518761
+    },
+    {
+      "fromFrame": 8075,
+      "toFrame": 8084,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 8801,
+      "toFrame": 8810,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 8940,
+      "toFrame": 8949,
+      "gap": 9,
+      "distance": 0.4371693905158525
+    },
+    {
+      "fromFrame": 9052,
+      "toFrame": 9061,
+      "gap": 9,
+      "distance": 0.4371696890236124
+    },
+    {
+      "fromFrame": 9178,
+      "toFrame": 9187,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 9349,
+      "toFrame": 9358,
+      "gap": 9,
+      "distance": 0.435034587705379
+    },
+    {
+      "fromFrame": 9506,
+      "toFrame": 9515,
+      "gap": 9,
+      "distance": 0.43509055158783566
+    },
+    {
+      "fromFrame": 9522,
+      "toFrame": 9531,
+      "gap": 9,
+      "distance": 0.4269363044120711
+    },
+    {
+      "fromFrame": 9785,
+      "toFrame": 9794,
+      "gap": 9,
+      "distance": 0.4349832099058796
+    },
+    {
+      "fromFrame": 9952,
+      "toFrame": 9961,
+      "gap": 9,
+      "distance": 0.43496560047894706
+    },
+    {
+      "fromFrame": 10456,
+      "toFrame": 10465,
+      "gap": 9,
+      "distance": 0.43500010344826584
+    },
+    {
+      "fromFrame": 10622,
+      "toFrame": 10631,
+      "gap": 9,
+      "distance": 0.4367938714267887
+    },
+    {
+      "fromFrame": 10734,
+      "toFrame": 10743,
+      "gap": 9,
+      "distance": 0.43679378089093934
+    },
+    {
+      "fromFrame": 10846,
+      "toFrame": 10855,
+      "gap": 9,
+      "distance": 0.4350000000000023
+    },
+    {
+      "fromFrame": 11256,
+      "toFrame": 11265,
+      "gap": 9,
+      "distance": 0.4350040625097678
+    },
+    {
+      "fromFrame": 11415,
+      "toFrame": 11424,
+      "gap": 9,
+      "distance": 0.43493811341385147
+    },
+    {
+      "fromFrame": 11819,
+      "toFrame": 11828,
+      "gap": 9,
+      "distance": 0.4349993630882808
+    },
+    {
+      "fromFrame": 11951,
+      "toFrame": 11960,
+      "gap": 9,
+      "distance": 0.43500066764974804
+    },
+    {
+      "fromFrame": 12103,
+      "toFrame": 12112,
+      "gap": 9,
+      "distance": 0.4436071048625135
+    },
+    {
+      "fromFrame": 12202,
+      "toFrame": 12211,
+      "gap": 9,
+      "distance": 0.4436144661568492
+    }
+  ],
+  "maximumSingleFrame": 0.22548985168180852,
+  "scenarioCount": 19,
+  "scenarioFailure": "verifier assumed >=20, actual named scenarios 15+4 weapons=19",
+  "plannedCorrection": "Keep .35 bound for adjacent frames; min(.6,.35*frameGap) for sparse waypoint samples, .6 matches14D trace checker; require exact19scenario set; pin all original evidence and frozen runtime before amendment"
+}

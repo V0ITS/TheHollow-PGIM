@@ -1,0 +1,216 @@
+{
+  "inputAssetSHA256": "ca04a7855def2d38f2e0087fe83a0976e71e7b80293d0f01c544d46e067103ed",
+  "bindings": {
+    "Gameplay": [
+      {
+        "action": "EchoCounter",
+        "path": "<Keyboard>/r",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "EchoCounter",
+        "path": "<Gamepad>/leftTrigger",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Move",
+        "path": "2DVector",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Move",
+        "path": "<Keyboard>/w",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Move",
+        "path": "<Keyboard>/s",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Move",
+        "path": "<Keyboard>/a",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Move",
+        "path": "<Keyboard>/d",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "BasicAttack",
+        "path": "<Mouse>/leftButton",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "SpecialAttack",
+        "path": "<Mouse>/rightButton",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Dodge",
+        "path": "<Keyboard>/space",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Interact",
+        "path": "<Keyboard>/e",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "UsePotion",
+        "path": "<Keyboard>/q",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Move",
+        "path": "<Gamepad>/leftStick",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Aim",
+        "path": "<Gamepad>/rightStick",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "BasicAttack",
+        "path": "<Gamepad>/rightTrigger",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "SpecialAttack",
+        "path": "<Gamepad>/rightShoulder",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Dodge",
+        "path": "<Gamepad>/buttonSouth",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Interact",
+        "path": "<Gamepad>/buttonWest",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "UsePotion",
+        "path": "<Gamepad>/buttonNorth",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Parry",
+        "path": "<Keyboard>/f",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Parry",
+        "path": "<Gamepad>/leftShoulder",
+        "groups": "Gamepad"
+      }
+    ],
+    "UI": [
+      {
+        "action": "Inventory",
+        "path": "<Keyboard>/tab",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Pause",
+        "path": "<Keyboard>/escape",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Inventory",
+        "path": "<DualShockGamepad>/touchpadButton",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Inventory",
+        "path": "<Gamepad>/select",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Pause",
+        "path": "<Gamepad>/start",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Gamepad>/leftStick",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Gamepad>/dpad",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Navigate",
+        "path": "2DVector",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Keyboard>/upArrow",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Keyboard>/downArrow",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Keyboard>/leftArrow",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Navigate",
+        "path": "<Keyboard>/rightArrow",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Submit",
+        "path": "<Keyboard>/enter",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Submit",
+        "path": "<Gamepad>/buttonSouth",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Cancel",
+        "path": "<Keyboard>/escape",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Cancel",
+        "path": "<Gamepad>/buttonEast",
+        "groups": "Gamepad"
+      },
+      {
+        "action": "Point",
+        "path": "<Mouse>/position",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Click",
+        "path": "<Mouse>/leftButton",
+        "groups": "KeyboardMouse"
+      },
+      {
+        "action": "Scroll",
+        "path": "<Mouse>/scroll",
+        "groups": "KeyboardMouse"
+      }
+    ]
+  },
+  "pnpExit": 0,
+  "pnpOutput": "{\n    \"Class\":  \"HIDClass\",\n    \"FriendlyName\":  \"XBOX Synthetic Gamepad Bus\",\n    \"Status\":  \"OK\",\n    \"InstanceId\":  \"SWD\\\\SYNTHETICGAMEPADENUM\\\\SYNTHETICGAMEPAD0\"\n}\n",
+  "pnpErrors": "",
+  "physicalUSB": "NOT TESTED",
+  "physicalBluetooth": "NOT TESTED",
+  "runtimeBaselineDevices": "Keyboard;Mouse",
+  "note": "Name-filtered PnP discovery is not exhaustive hardware proof; no physical controller operated, no emulator installed."
+}

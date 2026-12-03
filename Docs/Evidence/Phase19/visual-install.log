@@ -1,0 +1,975 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 27736)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 22944)
+VBCSCompiler prewarm took 195.72 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-acer doesn't exist
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-11T03:28:48Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 11036)
+
+COMMAND LINE ARGUMENTS:
+D:\Folder Installs Unity\6000.6.4f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:/the hollow
+-executeMethod
+TheHollowBelow.Editor.VisualPolish19.Install
+-logFile
+D:/the hollow/Docs/Evidence/Phase19/visual-install.log
+Successfully changed project path to: D:/the hollow
+D:/the hollow
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [30160]  Target information:
+
+Player connection [30160]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 3404799917 [EditorId] 3404799917 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [30160]  * "[IP] 192.168.0.213 [Port] 55504 [Flags] 2 [Guid] 3404799917 [EditorId] 3404799917 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [30160] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [30160] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-28992" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-11-11T03:28:58.5009366Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11036, path: "D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              e0ad74149f7c481a85054896fcff8973
+  Correlation Id:          63dbdaa46816fc6470a8f66ff3c202e9
+  External correlation Id: 8008875332131815906
+  Machine Id:              unj86IMAOKAaetBzTec+NwaLdG4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 9.84s, validation: 0.37s, handshake: 0.20s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-11-11T03:28:59.063022Z"
+[Licensing::Module] Connected to LicensingClient (PId: 11036, launch time: 0.12, total connection time: 10.40s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968518852836-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 10.56s
+[Licensing::Module] Licensing is initialized (took 4.53s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 3c076d0ed15eaaaa56983a95652d1f44
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/the hollowUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/the hollow/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:          NVIDIA
+    VRAM:            5936 MB
+    App VRAM Budget: 5168 MB
+    Driver:          31.0.15.4618
+Initialize mono
+Mono path[0] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56992
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Folder Installs Unity/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 1.140899 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  8.031 seconds
+Domain Reload Profiling: 19055ms
+	BeginReloadAssembly (1093ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (821ms)
+	initialDomainReloadingComplete (1989ms)
+	LoadAllAssembliesAndSetupDomain (7098ms)
+		LoadAssemblies (1070ms)
+		TypeCache.Refresh (6881ms)
+			TypeCache.ScanAssembly (5731ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (8035ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (355ms)
+			ProcessInitializeOnLoadAttributes (204ms)
+			ProcessInitializeOnLoadMethodAttributes (3511ms)
+			EditorAssembliesLoaded (6ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 54 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: D:\the hollow\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.ide.rider@3.0.38 (location: D:\the hollow\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\the hollow\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.searcher@4.9.5 (location: D:\the hollow\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\the hollow\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\the hollow\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal@b0678dfc9e21)
+    com.unity.modules.accessibility@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.8.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: D:\the hollow\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.core@285af6b8c83f)
+    com.unity.shadergraph@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.shadergraph@58bcb150677d)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 18s
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aEDbg-inputdata.json
+[550/691    3s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       9s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+[551/691   18s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.Journey.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+*** Tundra requires additional run (18.32 seconds), 2 items updated, 549 evaluated
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\DotNetSdk\dotnet.exe "D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aEDbg.dag.json" "Library/Bee/1900b0aEDbg-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/the hollow
+ExitCode: 0 Duration: 11s
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aEDbg.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+ExitCode: 0 Duration: 1m:15s
+Finished compiling graph: 694 nodes, 11490 flattened edges (10102 ToBuild, 98 ToUse), maximum node priority 396
+[426/691    0s] WriteText Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.rsp
+[427/691    0s] WriteText Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.rsp
+[550/691    1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       7s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+[BUSY      17s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+[BUSY      27s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+[683/691   29s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.Journey.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+[684/691   10s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll, with 148 defines and 328 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[685/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[686/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[BUSY      16s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+[BUSY      26s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+[687/691   35s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_Project\Editor\FiveRegionChecks.Audio.cs(17,117): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'Object'
+
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Editor\FiveRegionChecks.CombatAudio.cs(27,112): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'Object'
+[688/691    6s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll, with 146 defines and 340 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[689/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[690/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (75.87 seconds - 0:01:15), 11 items updated, 691 evaluated
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.Journey.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ArchiveNavigationLinks.cs(15,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,37): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,49): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,67): warning CS0618: 'NavMeshLinkInstance.valid' is obsolete: 'valid has been deprecated. Use NavMesh.IsLinkValid() instead.'
+Assets\_Project\Scripts\World\ConnectionNavigationLinks.cs(14,80): warning CS0618: 'NavMeshLinkInstance.Remove()' is obsolete: 'Remove() has been deprecated. Use NavMesh.RemoveLink() instead.'
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.Journey.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\_Project\Scripts\World\DevelopmentBuildProbe.cs(1,5): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\_Project\Editor\FiveRegionChecks.Audio.cs(17,117): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'Object'
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Editor\FiveRegionChecks.CombatAudio.cs(27,112): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'Object'
+AssetDatabase: script compilation time: 121.540714s
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 24.23 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.980 seconds
+Domain Reload Profiling: 15191ms
+	BeginReloadAssembly (2738ms)
+		DisableScriptedObjects (423ms)
+		CreateAndSetChildDomain (362ms)
+	RebuildCommonClasses (66ms)
+	RebuildNativeTypeToScriptingClass (110ms)
+	initialDomainReloadingComplete (417ms)
+	LoadAllAssembliesAndSetupDomain (5873ms)
+		LoadAssemblies (5310ms)
+		TypeCache.Refresh (546ms)
+			TypeCache.ScanAssembly (509ms)
+		AnalyzeDomain (260ms)
+			BuildScriptInfoCaches (223ms)
+			ResolveRequiredComponents (30ms)
+	FinalizeReload (5986ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (20ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			BeforeProcessingInitializeOnLoad (832ms)
+			ProcessInitializeOnLoadAttributes (1517ms)
+			ProcessInitializeOnLoadMethodAttributes (1690ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (160ms)
+Starting new worker id: 0 with log in D:/the hollow/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=edbf083a1d8f59b42bd05e506f900a38): Total: 161.020 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=26657 ms
+		Asset DB Callback time: managed=2539 ms, native=105 ms
+		Scripting: domain reloads=1, domain reload time=9795 ms, compile time=121550 ms, other=372 ms
+		Project Asset Count: scripts=898, non-scripts=1969
+		Asset File Changes: new=2, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 86.771ms
+	ApplyChangesToAssetFolders: 4.117ms
+	Scan: 249.199ms
+	Collect global state as custom dependencies: 99.447ms
+	OnSourceAssetsModified: 1.408ms
+	CategorizeScriptCompilationAssets: 2777.684ms
+	ProcessAssetsWithTransientArtifactChanges: 209.546ms
+	CategorizeAssets: 243.137ms
+	CompileScripts: 121549.512ms
+	ImportOutOfDateAssets: 6079.563ms (6031.743ms without children)
+		ReloadNativeAssets: 0.450ms
+		UnloadImportedAssets: 2.481ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.839ms
+		ImportSchedulerStart: 42.043ms
+	PostProcessAllAssets: 2542.929ms
+		VCAutoAddAssetPostprocess 5.179ms
+		PostProcessCallbackCreateDeferredMaterials 0.660ms
+		WindowTitlePostprocess 0.387ms
+		VersionControlSettings.HiddenFilePostprocess 0.282ms
+		XRBuildSystem.XRAssetImported 0.147ms
+		SpeedTreeImporter.PostprocessAllAssets 0.099ms
+		ShaderAssetModifiedCallback 0.052ms
+		MonoPostProcessAllAssets: 2532.448ms
+			SyncVS.PostprocessSyncProject 1515.550ms
+			AssetPostprocessor.OnPostprocessAllAssets 688.421ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 95.701ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 84.708ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 26.351ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 8.549ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 8.430ms
+			AssetChangedListener.OnPostprocessAllAssets 8.059ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 6.921ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 6.175ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 4.059ms
+			MaterialPostprocessor.OnPostprocessAllAssets 3.912ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 3.006ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.976ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 2.366ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 2.153ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.994ms
+			PostProcessor.OnPostprocessAllAssets 1.873ms
+			AssetEvents.OnPostprocessAllAssets 1.623ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.509ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 1.507ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 1.498ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.210ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.037ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 1.003ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.927ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.850ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.829ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.660ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.463ms
+	PostAssetChangesProfiler: 30.250ms
+	UnloadStreamsBegin: 2.220ms
+	PersistCurrentRevisions: 0.410ms
+	GenerateScriptTypeHashes: 5.992ms
+	GenerateScriptTypeSerializationHashes: 10.848ms
+	Untracked: 27030.469ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.17 seconds
+Scanning for USB devices : 5.200ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-THE HOLLOW BELOW
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3539 unused Assets / (9.0 MB). Loaded Objects now: 4458.
+Memory consumption went from 347.8 MB to 338.8 MB.
+Total: 36.205400 ms (FindLiveObjects: 1.216600 ms CreateObjectMapping: 0.566500 ms MarkObjects: 24.290600 ms  DeleteObjects: 8.997000 ms)
+
+Importing 'GUID: a2d25ddc087c1a743bb863c820ce4000 - Path: Assets/_Project/Art/VisualPolish19' with importer (DefaultImporter)
+Imported 'GUID: a2d25ddc087c1a743bb863c820ce4000' -> (Import Result ID: '12a0a59739369ccc57fddda88e790289') in 0.055 seconds [static dependencies only]. Details - ImportResultOutputID=845b24d1dc2df0b5717b72b7fc2f3dac DependenciesID=5c5ff3b1cc866942b1e682f9aec75e8c StaticDependenciesID=0504e308f2c2878a909eada807ed1196 
+Importing 'GUID: 43cc4349466bc8347a11117b51f7b223 - Path: Assets/_Project/Art/VisualPolish19/spark_05.png' with importer (TextureImporter)
+Imported 'GUID: 43cc4349466bc8347a11117b51f7b223' -> (Import Result ID: '59b2726474334f5b43af585c8b70a8d3') in 0.116 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14aee87895e1ecd1a65b2eb31ad8c631 DependenciesID=5941ea93807a91fc974edc816ec3bc8f StaticDependenciesID=701998ed36ce169c60ff9d9b4a7d722d 
+Importing 'GUID: 734396d38ed586240a6d40a393d10465 - Path: Assets/_Project/Art/VisualPolish19/slash_02.png' with importer (TextureImporter)
+Imported 'GUID: 734396d38ed586240a6d40a393d10465' -> (Import Result ID: '0e48761f3d706c00fefe3d660e5107e5') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=923e682eca3672178cc22e9e06633dec DependenciesID=dac71b07bdeb3bb8dac1f108b613d37d StaticDependenciesID=88b36c0e3b9711b629e4080db5d467a4 
+Importing 'GUID: e69c76f19e0a2fd4cb3cc8eee4e4872b - Path: Assets/_Project/Art/VisualPolish19/circle_03.png' with importer (TextureImporter)
+Imported 'GUID: e69c76f19e0a2fd4cb3cc8eee4e4872b' -> (Import Result ID: '96f7b3ce9c8063982d6e64a68c73e09d') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02b4a4bf9c494aec6fcca4b1f7ad5568 DependenciesID=8d32a0f380acc15b32b1b800789c0654 StaticDependenciesID=e4dc30023939a932fd8fa8aada2927eb 
+Importing 'GUID: 37d3146246854e145bd9244d9ed44682 - Path: Assets/_Project/Art/VisualPolish19/smoke_01.png' with importer (TextureImporter)
+Imported 'GUID: 37d3146246854e145bd9244d9ed44682' -> (Import Result ID: 'dc0cab0fcf2b1d6c93f981bc2bbf1ef7') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c26ac240574fd5ba964120e40a27d436 DependenciesID=22e8625bf8f0efad3179001cc32e0b20 StaticDependenciesID=0dacd5a5efa1de130e7d5b63d96ed762 
+Importing 'GUID: 580a50fb17116ae4ba1be56b575ec37e - Path: Assets/_Project/Art/VisualPolish19/magic_01.png' with importer (TextureImporter)
+Imported 'GUID: 580a50fb17116ae4ba1be56b575ec37e' -> (Import Result ID: '295bac7d581658fab9980298ccbb941e') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f17dd11682e0632de47e4a3c70e66f76 DependenciesID=cc2b652b12c59b23260e91414a62e658 StaticDependenciesID=dd0ca51701e39524e8de0a8a9ae88f2c 
+Importing 'GUID: 2357c4cdfeed10c418abefa48230b417 - Path: Assets/_Project/Art/VisualPolish19/KENNEY-PARTICLE-LICENSE.txt' with importer (TextScriptImporter)
+Imported 'GUID: 2357c4cdfeed10c418abefa48230b417' -> (Import Result ID: '37d14eb05319f515a080382179488b6d') in 0.031 seconds [static dependencies only]. Details - ImportResultOutputID=99bdb922fa406d8b17eda1b7bc349543 DependenciesID=4dfec156298c904baf0772633d9c41d2 StaticDependenciesID=b4ffcdda988f4f05fb92fe9a0491300e 
+
+Asset Pipeline Refresh (id=0daf7eb8dfb28ad4fbdaaaa6b4bbc6c2): Total: 1.732 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=7 (actual=7, local cache=0, cache server=0)
+		Asset DB Process Time: managed=18 ms, native=933 ms
+		Asset DB Callback time: managed=775 ms, native=4 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=899, non-scripts=1975
+		Asset File Changes: new=7, changed=7, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.403ms
+	Scan: 211.667ms
+	Collect global state as custom dependencies: 3.691ms
+	OnSourceAssetsModified: 2.665ms
+	ProcessAssetsWithTransientArtifactChanges: 0.206ms
+	CategorizeAssets: 125.383ms
+	ImportOutOfDateAssets: 463.934ms (1.254ms without children)
+		ImportManagerImport: 460.628ms (5.680ms without children)
+			UpdateCategorizedAssets: 0.370ms
+		ReloadNativeAssets: 0.089ms
+		UnloadImportedAssets: 0.337ms
+		ReloadImportedAssets: 0.060ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.073ms
+		ImportSchedulerStart: 0.537ms
+	PostProcessAllAssets: 774.731ms
+		XRBuildSystem.XRAssetImported 2.154ms
+		VersionControlSettings.HiddenFilePostprocess 0.302ms
+		PostProcessCallbackCreateDeferredMaterials 0.099ms
+		ShaderAssetModifiedCallback 0.070ms
+		MonoPostProcessAllAssets: 771.318ms
+			SyncVS.PostprocessSyncProject 741.643ms
+			AssetPostprocessor.OnPostprocessAllAssets 12.958ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 8.025ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.306ms
+			AssetChangedListener.OnPostprocessAllAssets 1.372ms
+			PostProcessor.OnPostprocessAllAssets 0.878ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.399ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.390ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.334ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.330ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.127ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.098ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.069ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.068ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.054ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 3.034ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.634ms
+	UnloadStreamsBegin: 0.174ms
+	PersistCurrentRevisions: 1.479ms
+	Untracked: 57.944ms
+
+Importing 'GUID: 580a50fb17116ae4ba1be56b575ec37e - Path: Assets/_Project/Art/VisualPolish19/magic_01.png' with importer (TextureImporter)
+Imported 'GUID: 580a50fb17116ae4ba1be56b575ec37e' -> (Import Result ID: 'e9fd2689a7689ee13bea2f5b64385752') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c831c9b888d989ef868f7ca14852cb4 DependenciesID=f055db5830805f04f46c93a272f92728 StaticDependenciesID=f77f73b6abed4885f87071dd541aed5a 
+Asset Pipeline Refresh (id=78a8512bf82a7804a8fe61e950ba4eb4): Total: 0.230 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e69c76f19e0a2fd4cb3cc8eee4e4872b - Path: Assets/_Project/Art/VisualPolish19/circle_03.png' with importer (TextureImporter)
+Imported 'GUID: e69c76f19e0a2fd4cb3cc8eee4e4872b' -> (Import Result ID: 'c530ca40226575fd249d5ebb251d8c94') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8cc0b80c09ae5aed71e7189892a57bf3 DependenciesID=e1a9cd9fe55abd0c156e14967bf0191e StaticDependenciesID=4bfc00c8be48eb44ec8143fac08e1111 
+Asset Pipeline Refresh (id=d0428139ca4023a48b53ae9ebd8980c6): Total: 0.260 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 43cc4349466bc8347a11117b51f7b223 - Path: Assets/_Project/Art/VisualPolish19/spark_05.png' with importer (TextureImporter)
+Imported 'GUID: 43cc4349466bc8347a11117b51f7b223' -> (Import Result ID: 'a2a18a8c2c19f019a39067933782e751') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10fd4b2307961b15688b71b49e253b37 DependenciesID=1bc72c05c3199e5ced403aafc5de5127 StaticDependenciesID=fe77fc6542528bd57ef8add0fdd32d73 
+Asset Pipeline Refresh (id=f4226e93379533a4da071075cd7ef748): Total: 0.228 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 734396d38ed586240a6d40a393d10465 - Path: Assets/_Project/Art/VisualPolish19/slash_02.png' with importer (TextureImporter)
+Imported 'GUID: 734396d38ed586240a6d40a393d10465' -> (Import Result ID: 'd9d507c172eae5d3761ca4d20d66d669') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a053ce0063b2f276b8e75463de9db91 DependenciesID=4b3faef4d539cf2a8f548c9ea3416e1d StaticDependenciesID=265cc462aa1b459ec02fadf85d4b8186 
+Asset Pipeline Refresh (id=bb9b88c23dabf2542b09ff9c99fe1179): Total: 0.287 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 37d3146246854e145bd9244d9ed44682 - Path: Assets/_Project/Art/VisualPolish19/smoke_01.png' with importer (TextureImporter)
+Imported 'GUID: 37d3146246854e145bd9244d9ed44682' -> (Import Result ID: 'f3966116093f19fdefe698790ea81d23') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dab85223c675a67e3c895aebaad27a56 DependenciesID=d68d9c61bb42811d209f666dceb27d1a StaticDependenciesID=a728db577241de1b097c6ef8b8261515 
+
+Asset Pipeline Refresh (id=79b3e611f38242c4dabd05be86306964): Total: 0.330 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=320 ms
+		Asset DB Callback time: managed=6 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=899, non-scripts=1975
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.423ms
+	Scan: 96.552ms
+	Collect global state as custom dependencies: 6.459ms
+	OnSourceAssetsModified: 0.315ms
+	CategorizeScriptCompilationAssets: 0.068ms
+	ProcessAssetsWithTransientArtifactChanges: 0.228ms
+	CategorizeAssets: 141.016ms
+	ImportOutOfDateAssets: 46.894ms (0.408ms without children)
+		ImportManagerImport: 43.972ms (0.686ms without children)
+			UpdateCategorizedAssets: 0.087ms
+		ReloadNativeAssets: 0.052ms
+		UnloadImportedAssets: 0.791ms
+		ReloadImportedAssets: 0.506ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.019ms
+		ImportSchedulerStart: 0.637ms
+	PostProcessAllAssets: 5.315ms
+		XRBuildSystem.XRAssetImported 0.198ms
+		MonoPostProcessAllAssets: 4.885ms
+			SyncVS.PostprocessSyncProject 2.504ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.427ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.420ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.236ms
+			PostProcessor.OnPostprocessAllAssets 0.130ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.123ms
+			AssetChangedListener.OnPostprocessAllAssets 0.090ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.083ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.069ms
+	PostAssetChangesProfiler: 3.479ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.387ms
+	UnloadStreamsBegin: 0.687ms
+	PersistCurrentRevisions: 0.764ms
+	Untracked: 27.344ms
+
+Importing 'GUID: d20f9bc56bc8c5d41b34ad73b6c3e8a9 - Path: Assets/_Project/Art/VisualPolish19/ForgedIron.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d20f9bc56bc8c5d41b34ad73b6c3e8a9' -> (Import Result ID: '4caec917f414a546a944a1a56f632ef2') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=3c34a8f5b8d8e85acb953f1b0d230d08 DependenciesID=80125b5b2603567162106e0eb344dc03 StaticDependenciesID=967654439c8af03cd6f1adb1d552c743 
+Asset Pipeline Refresh (id=7b4093eb15b930a4eb2ccc8db36951d3): Total: 0.203 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9fa4d39a03167e84394673617ad420f7 - Path: Assets/_Project/Art/VisualPolish19/CarvedStone.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fa4d39a03167e84394673617ad420f7' -> (Import Result ID: 'f26342c03d6d21da1d415b976ee5604f') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=a3d106141b1883d86ede63b533b78d8a DependenciesID=2b85d513fadb0dd11e8015296254593d StaticDependenciesID=3824e33fba026c741e3110c56223f86e 
+Asset Pipeline Refresh (id=9714e56e7f77b624db58316a74df74df): Total: 0.154 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d89201e36a384294fa0acfb36dfcb53c - Path: Assets/_Project/Art/VisualPolish19/AgedBronze.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d89201e36a384294fa0acfb36dfcb53c' -> (Import Result ID: '7480634b80340e51524fdb7c22a2c252') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=494e3f17836c3faeefcfe9c56f491ba5 DependenciesID=b395a6012ea4a766bc58540463ef0431 StaticDependenciesID=23073442d62f876a2e28df4089049c2b 
+Asset Pipeline Refresh (id=8595d0f8be8e16d4ca134510fc5b45ab): Total: 0.158 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c324dbe0ff9c7b6439537e0c6d3bcfaf - Path: Assets/_Project/Art/VisualPolish19/MemorySigil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c324dbe0ff9c7b6439537e0c6d3bcfaf' -> (Import Result ID: '409d108938d81113e4baee71f918255c') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=6955fa2b20b8dcff20010922de60d90d DependenciesID=04ed2a3425b82faf34e9a2342e3cdd7f StaticDependenciesID=92ea7a7b5420b5477054418be9937aab 
+Asset Pipeline Refresh (id=334ac440867020d4ebda5c70786e77ab): Total: 0.161 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 20a2f5ae99613474793785e1f4a515f9 - Path: Assets/_Project/Art/VisualPolish19/HollowSigil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 20a2f5ae99613474793785e1f4a515f9' -> (Import Result ID: '0646f2f0b4e9da2b9c168d8f29088da8') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=4d26fe8be44b4f0606d13e27a39b6e09 DependenciesID=12758b6d4505c8fe8eb4b7e90acbd821 StaticDependenciesID=e90addff9b0e2e23a96dddc0069584e4 
+Asset Pipeline Refresh (id=5fc3494a6cb2ec441a6f40a14e2cdab0): Total: 0.153 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6b95a1bc07d7e1b4b9d3ad5d315a30b7 - Path: Assets/_Project/Art/VisualPolish19/StrikeRibbon.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6b95a1bc07d7e1b4b9d3ad5d315a30b7' -> (Import Result ID: '8a98c64715a40eb0344f76d1d269a974') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=51f2ceb830fc4361f904fb497710e95d DependenciesID=c10c99022b5728802bf581f66bc4282b StaticDependenciesID=301ac227fbe02ff1315a97b8ecf3632e 
+Asset Pipeline Refresh (id=1adfe60e195279c44833bb20cc50478f): Total: 0.192 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 29207589c51d3af42b3ff895a8c11125 - Path: Assets/_Project/Art/VisualPolish19/PhaseRune.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 29207589c51d3af42b3ff895a8c11125' -> (Import Result ID: 'fab944a6b19657d761af0bc9a8e29abf') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=22da98cd24dada73637c9bc711e89171 DependenciesID=ed0e26165ce53bf1bd642a1d6c9baa57 StaticDependenciesID=a9aedab46e28dbb5fe96c627ce3af41d 
+Asset Pipeline Refresh (id=65dd93a9fc5792e4082eb2833249e0f9): Total: 0.154 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4336640640cfafc4bbbec201919bb07f - Path: Assets/_Project/Art/VisualPolish19/StrikeSparks.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4336640640cfafc4bbbec201919bb07f' -> (Import Result ID: 'a532c5eb5adf8ce4c84ccfc0466cb256') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=499a738ebc16d9ca490afd6030c25eb7 DependenciesID=e9f719f6f49630d70de13decc4267125 StaticDependenciesID=2d3237c3a7437e098f300b902d66c66c 
+Asset Pipeline Refresh (id=8d9a97aba10d07444bf15c234dd875c4): Total: 0.183 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/Scenes/CombatTest.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+[Licensing::Client] Successfully resolved entitlement details
+Loaded scene 'Assets/_Project/Scenes/CombatTest.unity'
+	Deserialize:            47.366 ms
+	Integration:            854.763 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       74.241 ms
+	Total Operation Time:   976.373 ms
+Unloading 24 unused Assets / (12.0 KB). Loaded Objects now: 7199.
+Memory consumption went from 337.6 MB to 337.6 MB.
+Total: 36.182600 ms (FindLiveObjects: 1.588400 ms CreateObjectMapping: 0.303700 ms MarkObjects: 33.069200 ms  DeleteObjects: 0.332600 ms)
+
+Opening scene 'Assets/_Project/Scenes/DungeonPrototype.unity'
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/DungeonPrototype.unity'
+	Deserialize:            46.322 ms
+	Integration:            153.149 ms
+	Integration of assets:  0.017 ms
+	Thread Wait Time:       0.113 ms
+	Total Operation Time:   199.601 ms
+Unloading 32 unused Assets / (59.4 KB). Loaded Objects now: 11662.
+Memory consumption went from 339.5 MB to 339.4 MB.
+Total: 28.494300 ms (FindLiveObjects: 2.668000 ms CreateObjectMapping: 0.727000 ms MarkObjects: 24.053300 ms  DeleteObjects: 0.177600 ms)
+
+Opening scene 'Assets/_Project/Scenes/EnemyCombatTest.unity'
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/EnemyCombatTest.unity'
+	Deserialize:            46.642 ms
+	Integration:            284.761 ms
+	Integration of assets:  0.098 ms
+	Thread Wait Time:       2.703 ms
+	Total Operation Time:   334.204 ms
+Unloading 232 unused Assets / (108.2 KB). Loaded Objects now: 7959.
+Memory consumption went from 344.9 MB to 344.8 MB.
+Total: 29.766500 ms (FindLiveObjects: 1.293100 ms CreateObjectMapping: 0.320100 ms MarkObjects: 26.436000 ms  DeleteObjects: 0.906000 ms)
+
+Opening scene 'Assets/_Project/Scenes/Phase01_SetupDiagnostics.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Phase01_SetupDiagnostics.unity'
+	Deserialize:            26.758 ms
+	Integration:            24.976 ms
+	Integration of assets:  0.014 ms
+	Thread Wait Time:       0.039 ms
+	Total Operation Time:   51.787 ms
+Unloading 952 unused Assets / (2.6 MB). Loaded Objects now: 4570.
+Memory consumption went from 339.3 MB to 336.7 MB.
+Total: 28.679800 ms (FindLiveObjects: 1.402400 ms CreateObjectMapping: 0.484400 ms MarkObjects: 24.104600 ms  DeleteObjects: 1.818900 ms)
+
+Opening scene 'Assets/_Project/Scenes/PlayerMovementTest.unity'
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/PlayerMovementTest.unity'
+	Deserialize:            21.660 ms
+	Integration:            113.381 ms
+	Integration of assets:  0.014 ms
+	Thread Wait Time:       0.083 ms
+	Total Operation Time:   135.138 ms
+Unloading 8 unused Assets / (25.0 KB). Loaded Objects now: 5370.
+Memory consumption went from 336.4 MB to 336.4 MB.
+Total: 59.077800 ms (FindLiveObjects: 1.201600 ms CreateObjectMapping: 0.243800 ms MarkObjects: 37.469100 ms  DeleteObjects: 0.888300 ms)
+
+Opening scene 'Assets/_Project/Scenes/Stage01_ForsakenGate.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage01_ForsakenGate.unity'
+	Deserialize:            219.772 ms
+	Integration:            1107.880 ms
+	Integration of assets:  42.912 ms
+	Thread Wait Time:       0.316 ms
+	Total Operation Time:   1370.880 ms
+Unloading 41 unused Assets / (1.8 KB). Loaded Objects now: 11156.
+Memory consumption went from 352.6 MB to 352.6 MB.
+Total: 31.439600 ms (FindLiveObjects: 2.539300 ms CreateObjectMapping: 0.695500 ms MarkObjects: 27.130100 ms  DeleteObjects: 0.155200 ms)
+
+Importing 'GUID: 2a1dc5833878f0b4897b3f509e94f82b - Path: Assets/_Project/Art/VisualPolish19/SigilPlane.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2a1dc5833878f0b4897b3f509e94f82b' -> (Import Result ID: '0757616866d3cf32ecab2e8e22bb55d8') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=e55347e19f038b0dfe7853e19153f32d DependenciesID=caa6ac59760b53e3e62b1757598987b9 StaticDependenciesID=e85d456609f0259bd757e46f7e5db6fc 
+Asset Pipeline Refresh (id=effd841cbc76a7d49ae5abc6a46551f6): Total: 0.205 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 20a2f5ae99613474793785e1f4a515f9 - Path: Assets/_Project/Art/VisualPolish19/HollowSigil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 20a2f5ae99613474793785e1f4a515f9' -> (Import Result ID: '25e2b5a4126430db0ddb2aecd55be024') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=4d26fe8be44b4f0606d13e27a39b6e09 DependenciesID=61ff475203ed68e93497d6a629fd3efc StaticDependenciesID=7d2e430a3e7c4559c23a083594b0824e 
+Importing 'GUID: d20f9bc56bc8c5d41b34ad73b6c3e8a9 - Path: Assets/_Project/Art/VisualPolish19/ForgedIron.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d20f9bc56bc8c5d41b34ad73b6c3e8a9' -> (Import Result ID: '58ab2287c4919e4321a94f0fdcbe44a1') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=3c34a8f5b8d8e85acb953f1b0d230d08 DependenciesID=f605f7d8ddb172b9687a18e8a9f63948 StaticDependenciesID=26772cab0852fa794652fe033a46aa77 
+Importing 'GUID: 4336640640cfafc4bbbec201919bb07f - Path: Assets/_Project/Art/VisualPolish19/StrikeSparks.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4336640640cfafc4bbbec201919bb07f' -> (Import Result ID: 'c56b3768cb64debff41328e92c050059') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=499a738ebc16d9ca490afd6030c25eb7 DependenciesID=2bb52c2fe99b1ef1b2c331124197621d StaticDependenciesID=8f6c2f123575518a5eb6b75231733154 
+Importing 'GUID: c324dbe0ff9c7b6439537e0c6d3bcfaf - Path: Assets/_Project/Art/VisualPolish19/MemorySigil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c324dbe0ff9c7b6439537e0c6d3bcfaf' -> (Import Result ID: '7b897935d869b26f7f1cd46fcddb186f') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=6955fa2b20b8dcff20010922de60d90d DependenciesID=006f2f0c5e1db61f08f75c6e426927a3 StaticDependenciesID=0a6759b03a17f970618b16ff18c83973 
+Importing 'GUID: d89201e36a384294fa0acfb36dfcb53c - Path: Assets/_Project/Art/VisualPolish19/AgedBronze.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d89201e36a384294fa0acfb36dfcb53c' -> (Import Result ID: '69724563e868cf0ea051f127c081ed66') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=494e3f17836c3faeefcfe9c56f491ba5 DependenciesID=572c9925f4c0b07bcafd325078e61b63 StaticDependenciesID=2d1b4a4a26f6f05853dc4a5ce7a99614 
+Importing 'GUID: 29207589c51d3af42b3ff895a8c11125 - Path: Assets/_Project/Art/VisualPolish19/PhaseRune.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 29207589c51d3af42b3ff895a8c11125' -> (Import Result ID: '7872358595f6279147c794eca84575c3') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=22da98cd24dada73637c9bc711e89171 DependenciesID=8c98db89412bb8c545c2ed9cd13d5beb StaticDependenciesID=32a36e9c5b48c9e77d8a6e7bd753da93 
+Importing 'GUID: 6b95a1bc07d7e1b4b9d3ad5d315a30b7 - Path: Assets/_Project/Art/VisualPolish19/StrikeRibbon.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6b95a1bc07d7e1b4b9d3ad5d315a30b7' -> (Import Result ID: '7f94feeead23394f97ee68b3fdbeb9a6') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=51f2ceb830fc4361f904fb497710e95d DependenciesID=54845087b7a9e2839cf9e6824db15cbc StaticDependenciesID=13d60e03f9158cce2b752ff85487996b 
+Importing 'GUID: 9fa4d39a03167e84394673617ad420f7 - Path: Assets/_Project/Art/VisualPolish19/CarvedStone.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fa4d39a03167e84394673617ad420f7' -> (Import Result ID: '58cd142ab45d9de4405bccdb817db86a') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a3d106141b1883d86ede63b533b78d8a DependenciesID=5246fd835906772da019880ba66624d1 StaticDependenciesID=2566f3e45d3281b5897f8c82ce4b83e5 
+Asset Pipeline Refresh (id=decb5d853ded0fe43a8b13ae0a7ab9e0): Total: 0.190 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 264010f90ade32943be8c17f747ad02a - Path: Assets/_Project/Scenes/Stage01_ForsakenGate.unity' with importer (DefaultImporter)
+Imported 'GUID: 264010f90ade32943be8c17f747ad02a' -> (Import Result ID: '9d8bb97481d59fc60484fbe5ceeed8dc') in 0.024 seconds [static dependencies only]. Details - ImportResultOutputID=5f53c81d27257e382e8ba4d58d689847 DependenciesID=023022d847922705e6d4b001b1f72b13 StaticDependenciesID=64be14d87f9bf0ad2e23b2fdee759d0c 
+Asset Pipeline Refresh (id=6eadb9765d6c3e344ab7aaef92bd4256): Total: 0.154 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/Scenes/Stage02_DrownedHalls.unity'
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage02_DrownedHalls.unity'
+	Deserialize:            173.914 ms
+	Integration:            156.216 ms
+	Integration of assets:  21.804 ms
+	Thread Wait Time:       2.356 ms
+	Total Operation Time:   354.291 ms
+Unloading 786 unused Assets / (7.2 MB). Loaded Objects now: 11066.
+Memory consumption went from 381.1 MB to 373.9 MB.
+Total: 43.881400 ms (FindLiveObjects: 3.585600 ms CreateObjectMapping: 2.882800 ms MarkObjects: 32.804900 ms  DeleteObjects: 3.673100 ms)
+
+Importing 'GUID: 34b5ae0f11cac9d4bb099359e80a8b87 - Path: Assets/_Project/Scenes/Stage02_DrownedHalls.unity' with importer (DefaultImporter)
+Imported 'GUID: 34b5ae0f11cac9d4bb099359e80a8b87' -> (Import Result ID: '430c845d5d64b06ef6f1fd2aae0dee0c') in 0.023 seconds [static dependencies only]. Details - ImportResultOutputID=5a558f0f8abb8dd7a6790a4e81f56311 DependenciesID=2f9df22dc9f225bf7bc72a845a4bde94 StaticDependenciesID=4d6e796be1f5c34ebbd12e5fa37184f1 
+Asset Pipeline Refresh (id=cb5817078950d234e97fd2b2b928d92c): Total: 0.164 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/Scenes/Stage03_ForgottenArchive.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage03_ForgottenArchive.unity'
+	Deserialize:            203.472 ms
+	Integration:            176.114 ms
+	Integration of assets:  8.253 ms
+	Thread Wait Time:       0.308 ms
+	Total Operation Time:   388.147 ms
+Unloading 570 unused Assets / (6.8 MB). Loaded Objects now: 12315.
+Memory consumption went from 383.8 MB to 377.0 MB.
+Total: 29.767100 ms (FindLiveObjects: 2.662100 ms CreateObjectMapping: 0.940800 ms MarkObjects: 23.692100 ms  DeleteObjects: 1.494200 ms)
+
+Importing 'GUID: f0c9bfe1799099b488fc46cfbbb967a4 - Path: Assets/_Project/Scenes/Stage03_ForgottenArchive.unity' with importer (DefaultImporter)
+Imported 'GUID: f0c9bfe1799099b488fc46cfbbb967a4' -> (Import Result ID: '55e15b41d3bb118b21d5431b09026521') in 0.029 seconds [static dependencies only]. Details - ImportResultOutputID=34a5961aea6c5b93641cc34865deba9c DependenciesID=3e241d6f6986abbbc36613f077a88897 StaticDependenciesID=118e106f874553b026437404d5c9ed11 
+Asset Pipeline Refresh (id=7140ae9161061e546bbd3b181989ec78): Total: 0.162 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/Scenes/Stage04_BrokenSanctum.unity'
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage04_BrokenSanctum.unity'
+	Deserialize:            179.040 ms
+	Integration:            96.656 ms
+	Integration of assets:  8.170 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   283.882 ms
+Unloading 641 unused Assets / (6.3 MB). Loaded Objects now: 9328.
+Memory consumption went from 372.4 MB to 366.1 MB.
+Total: 28.040700 ms (FindLiveObjects: 2.424200 ms CreateObjectMapping: 0.786000 ms MarkObjects: 22.789100 ms  DeleteObjects: 1.176700 ms)
+
+Importing 'GUID: de87db6d35348c7488aa2d6102a5de3d - Path: Assets/_Project/Scenes/Stage04_BrokenSanctum.unity' with importer (DefaultImporter)
+Imported 'GUID: de87db6d35348c7488aa2d6102a5de3d' -> (Import Result ID: '67748d4b43c28a6441928a73e61baa3e') in 0.025 seconds [static dependencies only]. Details - ImportResultOutputID=11c8329061ab838875a3e3337892a751 DependenciesID=e9688ce83d46c2a5fa02efddabd5c556 StaticDependenciesID=e111939a1e406115a267ee021f0b80d2 
+Asset Pipeline Refresh (id=ef0106a5de455664eab6a38904d25f84): Total: 0.158 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity'
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity'
+	Deserialize:            173.003 ms
+	Integration:            80.093 ms
+	Integration of assets:  14.070 ms
+	Thread Wait Time:       0.284 ms
+	Total Operation Time:   267.450 ms
+Unloading 459 unused Assets / (6.6 MB). Loaded Objects now: 9500.
+Memory consumption went from 374.1 MB to 367.4 MB.
+Total: 29.198900 ms (FindLiveObjects: 2.683100 ms CreateObjectMapping: 0.692500 ms MarkObjects: 23.462800 ms  DeleteObjects: 1.430600 ms)
+
+Importing 'GUID: 9cb884f5085951f48aa2db0593d3be08 - Path: Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity' with importer (DefaultImporter)
+Imported 'GUID: 9cb884f5085951f48aa2db0593d3be08' -> (Import Result ID: '815abb049d03ee40d1076229b2cc0dea') in 0.028 seconds [static dependencies only]. Details - ImportResultOutputID=1e71e5ab63fb5fe909740c1a9c36578b DependenciesID=79d40d24de81bc1dcb0e66caa2159014 StaticDependenciesID=84e98c136b262a6b35e3e03136bf3fb9 
+Asset Pipeline Refresh (id=51595ca9141fbb746b7877a0694c2bb6): Total: 0.153 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14B/DrownedRegion.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14B/DrownedRegion.unity'
+	Deserialize:            107.281 ms
+	Integration:            214.242 ms
+	Integration of assets:  104.669 ms
+	Thread Wait Time:       0.857 ms
+	Total Operation Time:   427.050 ms
+Unloading 939 unused Assets / (401.0 KB). Loaded Objects now: 10177.
+Memory consumption went from 384.8 MB to 384.5 MB.
+Total: 41.175800 ms (FindLiveObjects: 3.235100 ms CreateObjectMapping: 0.773000 ms MarkObjects: 33.662800 ms  DeleteObjects: 2.172900 ms)
+
+Importing 'GUID: 7916da11e7473b6488f5546b69f9f06f - Path: Assets/_Project/World14B/DrownedRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: 7916da11e7473b6488f5546b69f9f06f' -> (Import Result ID: '458abcd4b542613c0a58f32fcddc4791') in 0.026 seconds [static dependencies only]. Details - ImportResultOutputID=a39133aa3e408defd47411944482d170 DependenciesID=7cefed4a20838bf8efda143eeb52628b StaticDependenciesID=05d61f08af6c8e21b9f6f4e150140b58 
+Asset Pipeline Refresh (id=6e0c28d1ae446f542828b026e41704d6): Total: 0.196 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14B/FirstConnection.unity'
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14B/FirstConnection.unity'
+	Deserialize:            54.511 ms
+	Integration:            111.651 ms
+	Integration of assets:  0.076 ms
+	Thread Wait Time:       0.074 ms
+	Total Operation Time:   166.313 ms
+Unloading 751 unused Assets / (3.5 MB). Loaded Objects now: 5997.
+Memory consumption went from 374.0 MB to 370.4 MB.
+Total: 30.802900 ms (FindLiveObjects: 1.470700 ms CreateObjectMapping: 0.621000 ms MarkObjects: 26.674200 ms  DeleteObjects: 1.212200 ms)
+
+Opening scene 'Assets/_Project/World14B/ForsakenRegion.unity'
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14B/ForsakenRegion.unity'
+	Deserialize:            88.497 ms
+	Integration:            125.101 ms
+	Integration of assets:  15.097 ms
+	Thread Wait Time:       0.379 ms
+	Total Operation Time:   229.075 ms
+Unloading 464 unused Assets / (3.7 MB). Loaded Objects now: 10274.
+Memory consumption went from 369.0 MB to 365.3 MB.
+Total: 28.684100 ms (FindLiveObjects: 2.132500 ms CreateObjectMapping: 0.528100 ms MarkObjects: 23.398500 ms  DeleteObjects: 1.446700 ms)
+
+Importing 'GUID: cc3605e346b8b8a4cb44c3b53dec65e3 - Path: Assets/_Project/World14B/ForsakenRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: cc3605e346b8b8a4cb44c3b53dec65e3' -> (Import Result ID: '0a02a0c01306bd2c0fb2cb22e420e281') in 0.024 seconds [static dependencies only]. Details - ImportResultOutputID=827e19bd0ca9209d33e64443d4cc01bf DependenciesID=e097f32a15e35797f70a0d5d68d35f3c StaticDependenciesID=638d3a30cd397f7ec0eee998ccc5427c 
+Asset Pipeline Refresh (id=aa35c16b7e9a0b544a4adece42471b65): Total: 0.155 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14C/ArchiveRegion.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14C/ArchiveRegion.unity'
+	Deserialize:            104.527 ms
+	Integration:            125.216 ms
+	Integration of assets:  7.547 ms
+	Thread Wait Time:       0.332 ms
+	Total Operation Time:   237.622 ms
+Unloading 800 unused Assets / (6.7 MB). Loaded Objects now: 11424.
+Memory consumption went from 368.6 MB to 362.0 MB.
+Total: 33.405000 ms (FindLiveObjects: 2.929200 ms CreateObjectMapping: 0.637500 ms MarkObjects: 26.901500 ms  DeleteObjects: 1.604300 ms)
+
+Importing 'GUID: 537b2e751b965594a9eb1ba80fadb6de - Path: Assets/_Project/World14C/ArchiveRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: 537b2e751b965594a9eb1ba80fadb6de' -> (Import Result ID: '008775b7bf08336eea89734dc2faa56a') in 0.030 seconds [static dependencies only]. Details - ImportResultOutputID=d6cfbcc7d9fae3862b37e8f73dc96683 DependenciesID=d229aa1c04362d274382762a50604f37 StaticDependenciesID=7153deae6611650354f7b26d23ea1173 
+Asset Pipeline Refresh (id=a7268a0d07041ba4dadcf97cf3eb7852): Total: 0.175 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14C/DrownedThroughRegion.unity'
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14C/DrownedThroughRegion.unity'
+	Deserialize:            101.011 ms
+	Integration:            230.616 ms
+	Integration of assets:  23.617 ms
+	Thread Wait Time:       0.131 ms
+	Total Operation Time:   355.375 ms
+Unloading 655 unused Assets / (4.5 MB). Loaded Objects now: 10145.
+Memory consumption went from 375.9 MB to 371.4 MB.
+Total: 32.823100 ms (FindLiveObjects: 3.544900 ms CreateObjectMapping: 0.849800 ms MarkObjects: 26.495100 ms  DeleteObjects: 0.979100 ms)
+
+Importing 'GUID: 251674f36603ec94d851b0c5446eab3a - Path: Assets/_Project/World14C/DrownedThroughRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: 251674f36603ec94d851b0c5446eab3a' -> (Import Result ID: '2fa0fff61b65e1ffd6f53429f24aa6fd') in 0.027 seconds [static dependencies only]. Details - ImportResultOutputID=ad1ee8bdc5fbb2963abd75f21bcb90ad DependenciesID=40c1d9b94bbf8c70cd5b8c734e2a1430 StaticDependenciesID=1da8141c291f68f520f44df3bfe56fe1 
+Asset Pipeline Refresh (id=0d87e507628082d42a34cee802fb3407): Total: 0.149 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14C/ThreeRegions.unity'
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14C/ThreeRegions.unity'
+	Deserialize:            50.527 ms
+	Integration:            116.082 ms
+	Integration of assets:  0.071 ms
+	Thread Wait Time:       0.217 ms
+	Total Operation Time:   166.897 ms
+Unloading 715 unused Assets / (9.2 MB). Loaded Objects now: 6677.
+Memory consumption went from 374.9 MB to 365.7 MB.
+Total: 32.246200 ms (FindLiveObjects: 2.788400 ms CreateObjectMapping: 0.621500 ms MarkObjects: 24.452400 ms  DeleteObjects: 3.128000 ms)
+
+Opening scene 'Assets/_Project/World14D/ArchiveThroughRegion.unity'
+Unloading 37 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14D/ArchiveThroughRegion.unity'
+	Deserialize:            117.792 ms
+	Integration:            130.852 ms
+	Integration of assets:  9.325 ms
+	Thread Wait Time:       0.495 ms
+	Total Operation Time:   258.464 ms
+Unloading 453 unused Assets / (1.1 MB). Loaded Objects now: 11392.
+Memory consumption went from 368.4 MB to 367.3 MB.
+Total: 29.570500 ms (FindLiveObjects: 2.404500 ms CreateObjectMapping: 0.784900 ms MarkObjects: 23.673800 ms  DeleteObjects: 1.229900 ms)
+
+Importing 'GUID: 570e73528f854cf46aa2f4a88ae5ccdc - Path: Assets/_Project/World14D/ArchiveThroughRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: 570e73528f854cf46aa2f4a88ae5ccdc' -> (Import Result ID: 'dbb2192332342f3c55c63c59c838ba18') in 0.020 seconds [static dependencies only]. Details - ImportResultOutputID=991edd0fcf06b701af77986c5181afb2 DependenciesID=03b51b3c78379ae47fab41b0ce758844 StaticDependenciesID=9076991b14c5eeb3f11b47bb0c40a128 
+Asset Pipeline Refresh (id=a17c0f5a21584914d91e46b8e8842ffa): Total: 0.163 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14D/FourRegions.unity'
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14D/FourRegions.unity'
+	Deserialize:            60.028 ms
+	Integration:            108.826 ms
+	Integration of assets:  0.108 ms
+	Thread Wait Time:       0.051 ms
+	Total Operation Time:   169.012 ms
+Unloading 746 unused Assets / (6.0 MB). Loaded Objects now: 7131.
+Memory consumption went from 369.1 MB to 363.1 MB.
+Total: 28.813200 ms (FindLiveObjects: 2.001000 ms CreateObjectMapping: 0.360600 ms MarkObjects: 23.903300 ms  DeleteObjects: 1.366800 ms)
+
+Opening scene 'Assets/_Project/World14D/SanctumRegion.unity'
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14D/SanctumRegion.unity'
+	Deserialize:            91.724 ms
+	Integration:            83.346 ms
+	Integration of assets:  7.562 ms
+	Thread Wait Time:       0.272 ms
+	Total Operation Time:   182.904 ms
+Unloading 525 unused Assets / (3.9 MB). Loaded Objects now: 8442.
+Memory consumption went from 364.0 MB to 360.1 MB.
+Total: 26.562500 ms (FindLiveObjects: 2.017600 ms CreateObjectMapping: 0.732400 ms MarkObjects: 22.019700 ms  DeleteObjects: 0.899000 ms)
+
+Importing 'GUID: 76e91726072aa31499b1eab03d6ba32f - Path: Assets/_Project/World14D/SanctumRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: 76e91726072aa31499b1eab03d6ba32f' -> (Import Result ID: '0d122f0cff3e0897b3af0ad7575413aa') in 0.020 seconds [static dependencies only]. Details - ImportResultOutputID=13634f98a3f5eb8b5bef9d93302eae06 DependenciesID=f4a4aab525afeedc7da832b43a628390 StaticDependenciesID=532a335f0ae2086dc9a120bb54c8a417 
+Asset Pipeline Refresh (id=205d86679d1da214394ed9a877922ad5): Total: 0.139 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Opening scene 'Assets/_Project/World14E/FiveRegions.unity'
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14E/FiveRegions.unity'
+	Deserialize:            62.801 ms
+	Integration:            115.508 ms
+	Integration of assets:  0.102 ms
+	Thread Wait Time:       0.043 ms
+	Total Operation Time:   178.453 ms
+Unloading 583 unused Assets / (6.9 MB). Loaded Objects now: 7585.
+Memory consumption went from 368.2 MB to 361.2 MB.
+Total: 29.068300 ms (FindLiveObjects: 2.554900 ms CreateObjectMapping: 0.652700 ms MarkObjects: 23.526000 ms  DeleteObjects: 1.291100 ms)
+
+Opening scene 'Assets/_Project/World14E/HeartRegion.unity'
+Unloading 35 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14E/HeartRegion.unity'
+	Deserialize:            80.343 ms
+	Integration:            77.579 ms
+	Integration of assets:  13.168 ms
+	Thread Wait Time:       0.438 ms
+	Total Operation Time:   171.528 ms
+Unloading 518 unused Assets / (3.8 MB). Loaded Objects now: 8611.
+Memory consumption went from 367.0 MB to 363.2 MB.
+Total: 27.860000 ms (FindLiveObjects: 2.610700 ms CreateObjectMapping: 0.627400 ms MarkObjects: 22.255900 ms  DeleteObjects: 0.979200 ms)
+
+Importing 'GUID: c688d0c82030e164082901212e55e822 - Path: Assets/_Project/World14E/HeartRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: c688d0c82030e164082901212e55e822' -> (Import Result ID: '0d5b3364307af4f2f2c8f04fcd779756') in 0.024 seconds [static dependencies only]. Details - ImportResultOutputID=41555c9b435908b2e8bd6c9210b3858e DependenciesID=0a12b2b9069d8617b01b7a5cbd3a5e49 StaticDependenciesID=cf74a3035ef1dae8bdf5eee38d4fea65 
+Asset Pipeline Refresh (id=4c213ae063dddc84e861bc26bae841cb): Total: 0.151 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/_Project/World14E/SanctumThroughRegion.unity'
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14E/SanctumThroughRegion.unity'
+	Deserialize:            76.777 ms
+	Integration:            67.621 ms
+	Integration of assets:  6.665 ms
+	Thread Wait Time:       0.233 ms
+	Total Operation Time:   151.297 ms
+Unloading 505 unused Assets / (6.6 MB). Loaded Objects now: 8410.
+Memory consumption went from 368.3 MB to 361.7 MB.
+Total: 25.039600 ms (FindLiveObjects: 2.019400 ms CreateObjectMapping: 0.346900 ms MarkObjects: 20.136200 ms  DeleteObjects: 1.320500 ms)
+
+Importing 'GUID: a15555f66f5014441bbb29482c82cb8f - Path: Assets/_Project/World14E/SanctumThroughRegion.unity' with importer (DefaultImporter)
+Imported 'GUID: a15555f66f5014441bbb29482c82cb8f' -> (Import Result ID: 'd62b9caabc5c33c522ec1e3ca703ea25') in 0.031 seconds [static dependencies only]. Details - ImportResultOutputID=d3a09ae1fb45b7472941dba9932a6db7 DependenciesID=3a7555089c6008cb8235f7583157f2b2 StaticDependenciesID=cbed6295c615056c8974d1eeff678bcc 
+Asset Pipeline Refresh (id=023b5a9e12958ab4386ebb6d25b2edb2): Total: 0.151 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+HOLLOW_19_VISUAL_INSTALL_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.VisualPolish19:Install () (at Assets/_Project/Editor/VisualPolish19.cs:137)
+
+(Filename: Assets/_Project/Editor/VisualPolish19.cs Line: 137)
+
+MonoPathRemapper: Attempts to remap: 10126; Successful remaps: 0
+Serialized file version minimum: 22, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-acer-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-acer channel disconnected successfully.
+Worker process still running after shutdown timeout - Worker ID: 0, Name: AssetImportWorkerHW0
+Waited for 1 workers to exit gracefully, force killed 1 workers
+WorkerManagerASIO did not receive session closed signal from shut down worker (0/1 closed)
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794367991514,"processId":28992,"allocatedMemory":15748871,"memoryLabels":[{"Default":207994},{"Permanent":15516},{"NewDelete":77599},{"Thread":4205640},{"Manager":34941},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":847194},{"Material":132},{"GfxDevice":58008},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":20800},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1315808},{"BaseObject":48720},{"Resource":1444},{"Renderer":2504},{"Transform":4685},{"File":78853},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":903751},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2264},{"AI":80},{"TypeTree":14869},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7296},{"WebRequest":4520},{"VR":49650},{"SceneManager":608},{"Video":64},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":147759},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4487833},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40441},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3598},{"Windowing":456},{"Licensing":1264},{"AssetReference":32},{"IPCStream":32}]}
+~StackAllocator(ALLOC_TEMP_MAIN) m_LastAlloc not NULL. Did you forget to call FreeAllStackAllocations()? To get more information, run app with -diag-temp-memory-leak-validation cmd line argument

@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3103a2882b2473419b68f4ffa206c2e, type: 3}
+  m_Name: BattleAxe
+  m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Combat.WeaponStyleDefinition
+  presentation: 2
+  heavyName: Spinning Strike
+  basic:
+    multiplier: 1.45
+    windup: 0.18
+    active: 0.1
+    recovery: 0.42
+    cooldown: 0.8
+    range: 2
+    arc: 110
+  heavy:
+    multiplier: 2.2
+    windup: 0.35
+    active: 0.18
+    recovery: 0.6
+    cooldown: 4
+    range: 2.2
+    arc: 360
+  combo:
+  - name: Diagonal Chop
+    strike:
+      multiplier: 1.45
+      windup: 0.18
+      active: 0.1
+      recovery: 0.42
+      cooldown: 0.8
+      range: 2
+      arc: 110
+    bufferOpen: 0.38
+    followupWindow: 0.25
+    blendDuration: 0.13
+    animation: 6
+    finisher: 0
+  - name: Reverse Chop
+    strike:
+      multiplier: 1.45
+      windup: 0.18
+      active: 0.1
+      recovery: 0.42
+      cooldown: 0.8
+      range: 2
+      arc: 110
+    bufferOpen: 0.38
+    followupWindow: 0.25
+    blendDuration: 0.13
+    animation: 7
+    finisher: 0
+  - name: Sweeping Finisher
+    strike:
+      multiplier: 1.8
+      windup: 0.28
+      active: 0.12
+      recovery: 0.6
+      cooldown: 1.05
+      range: 2
+      arc: 140
+    bufferOpen: 0
+    followupWindow: 0
+    blendDuration: 0.15
+    animation: 8
+    finisher: 1
+  bladeScale: {x: 0.65, y: 1.5, z: 1.1}

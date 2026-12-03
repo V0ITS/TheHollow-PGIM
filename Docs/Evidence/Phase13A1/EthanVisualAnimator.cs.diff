@@ -1,0 +1,10 @@
+--- baseline/Assets/_Project/Scripts/Player/EthanVisualAnimator.cs
++++ Assets/_Project/Scripts/Player/EthanVisualAnimator.cs
+@@ -81,7 +81,6 @@
+             UsingFallback = visual == null || body == null || leftArm == null || rightArm == null || leftLeg == null || rightLeg == null || WeaponAnchor == null;
+             if (visual != null) visual.gameObject.SetActive(!UsingFallback);
+             RestoreLegacy(UsingFallback);
+-            if (skinned != null) skinned.Apply();
+         }
+         private void ResetPose() { GetComponent<HumanoidAnimation>()?.ResetMotion();comboVisual=false;visualSequence=-1;hitUntil = interactUntil = gait = 0; ImpactFrame = -1; lastPosition = transform.position; Pose = EthanPose.Idle; Apply(0); }
+         private void Attack(bool special, float range, float arc)

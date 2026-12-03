@@ -1,0 +1,44 @@
+[
+    {
+        "Method":  "SetupPlayModeCheck.Run",
+        "Exit":  0,
+        "Log":  "D:/HollowAudit12B5A/Evidence/regression-run2-SetupPlayModeCheck.log",
+        "Markers":  [
+                        "HOLLOW_VALIDATION_OK: pipeline, scene, delapan input actions, dan referensi Inspector valid.",
+                        "HOLLOW_PLAYMODE_OK: scene berjalan 3 detik dan kembali ke Edit Mode tanpa runtime error."
+                    ]
+    },
+    {
+        "Method":  "PlayerMovementChecks.Run",
+        "Exit":  0,
+        "Log":  "D:/HollowAudit12B5A/Evidence/regression-run2-PlayerMovementChecks.log",
+        "Markers":  [
+                        "HOLLOW_VALIDATION_OK: pipeline, scene, delapan input actions, dan referensi Inspector valid.",
+                        "HOLLOW_PHASE2_CHECKS_OK"
+                    ]
+    },
+    {
+        "Method":  "DungeonPrototypeChecks.Run",
+        "Exit":  0,
+        "Log":  "D:/HollowAudit12B5A/Evidence/regression-run2-DungeonPrototypeChecks.log",
+        "Markers":  [
+                        "HOLLOW_DUNGEON_CHECKS_OK"
+                    ]
+    },
+    {
+        "Method":  "CombatChecks.Run",
+        "Exit":  0,
+        "Log":  "D:/HollowAudit12B5A/Evidence/regression-run2-CombatChecks.log",
+        "Markers":  [
+                        "HOLLOW_COMBAT_CHECKS_OK"
+                    ]
+    },
+    {
+        "Method":  "EnemyParryChecks.Run",
+        "Exit":  0,
+        "Log":  "D:/HollowAudit12B5A/Evidence/regression-run2-EnemyParryChecks.log",
+        "Markers":  [
+                        "HOLLOW_ENEMY_PARRY_CHECKS_OK"
+                    ]
+    }
+]

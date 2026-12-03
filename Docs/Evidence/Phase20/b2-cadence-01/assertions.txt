@@ -1,0 +1,42 @@
+menu Start accepted
+existing humanoid/directional graph root motion disabled
+single player authority
+serialized parry .20/.25/1.00
+serialized dodge 3m/.25/.20
+equip weapon.rusty-sword
+attack weapon.rusty-sword
+synchronous Sword impact weapon.rusty-sword
+queue combo weapon.rusty-sword 0
+queue combo weapon.rusty-sword 1
+parry start weapon.rusty-sword
+parry recovery complete weapon.rusty-sword
+fixture inventory grant weapon.iron-sword
+equip weapon.iron-sword
+attack weapon.iron-sword
+synchronous Sword impact weapon.iron-sword
+queue combo weapon.iron-sword 0
+queue combo weapon.iron-sword 1
+parry start weapon.iron-sword
+parry recovery complete weapon.iron-sword
+fixture inventory grant weapon.guardian-blade
+equip weapon.guardian-blade
+attack weapon.guardian-blade
+synchronous Sword impact weapon.guardian-blade
+queue combo weapon.guardian-blade 0
+queue combo weapon.guardian-blade 1
+parry start weapon.guardian-blade
+parry recovery complete weapon.guardian-blade
+restore Sword
+success guard start
+success resolver
+dodge accepted
+dodge displacement duration immunity preserved
+interruption attack
+death interrupts skeleton
+checkpoint respawn/restart
+respawn graph ownership restored
+pause freezes pose
+disable/re-enable restores graph
+scene transition disposes Ethan
+restart from menu
+new scene single graph owner

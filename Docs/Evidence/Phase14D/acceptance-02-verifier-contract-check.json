@@ -1,0 +1,40 @@
+{
+  "mode": "contract",
+  "scope": "all",
+  "status": "PASS",
+  "exit": 0,
+  "started": "2026-11-07T03:08:02.491830+00:00",
+  "finished": "2026-11-07T03:08:03.661458+00:00",
+  "verifierSHA256": "607d879390d972170144a50dbe9ac58b92fc20fda318a9ab4044837bb7093efa",
+  "gameplayAcceptance": "PENDING",
+  "data": {
+    "selfTests": "15 traversal predicate cases; freeze amendment runtime edit/addition/deletion negatives; label/process/exit/full-log/marker/fingerprint/deletion/edit/addition/GUID/missing-scenario/premature-PASS negatives passed",
+    "powershell": "PowerShell AST parse + actual guard functions/negative cases passed; no Unity process launched",
+    "scope": "all",
+    "auditWarnings": [
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'"
+    ],
+    "routingSites": [
+      "ParryAnimationChecks",
+      "AttackParryChecks",
+      "DarkUIChecks",
+      "FirstConnectionChecks",
+      "ThreeRegionChecks",
+      "ComboCombatChecks"
+    ],
+    "flagCases": {
+      "compiledSelectorCases": 26,
+      "status": "PASS",
+      "scope": "Pure C# selector snippets only, not Unity compilation"
+    },
+    "routingProof": "Exact reviewed selector hunks + inverse baseline hashes: 14D first, historical 15B/no-flag expressions byte-identical. Static only; Unity compilation/regressions pending07.",
+    "foundationTrace": "Unmodified WorldFoundation has no capture/file-output call; existing fixtures verified; marker/log uses14D runner. Existing14A directory creation is idempotent.",
+    "inheritedTrace": {
+      "ParryIntegrated": "-Parry sets Active; LivingDungeonChecks.Route and AtmosphereAudit.Evidence choose ParryAnimationChecks.Evidence. Enemy binding-probes TSV uses Route; image helpers retain existing NoCapture guards.",
+      "ConnectedWorld": "RunIntegrated does not call Audit (historical label-audit writer); runtime captures go through AtmosphereChecks.Capture.",
+      "WeaponStylesAndPolish": "Image writers require dedicated SessionState graphics flags; reviewed RunIntegrated chain does not invoke RunWithGraphics. Fresh Editor has those flags false.",
+      "CombatAndEnemyParry": "Required suite success markers/logs captured by wrapper under unique14D label; not a new historical verifier run."
+    }
+  }
+}

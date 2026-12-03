@@ -1,0 +1,953 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 3784)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 31368)
+VBCSCompiler prewarm took 30.72 ms
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-26T10:53:19Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-10-26T10:53:19.5209595Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 19620, path: "D:/Folder Unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              2a58d48b86644403abe9c88aa87b57fa
+  Correlation Id:          1dd7d0c05938075ea998eba98d6c21c1
+  External correlation Id: 3890812380334985339
+  Machine Id:              unj86IMAOKAaetBzTec+NwaLdG4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-10-26T10:53:19.6027419Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968518852836-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.10s
+
+COMMAND LINE ARGUMENTS:
+D:\Folder Installs Unity\6000.6.4f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:/the hollow
+-executeMethod
+TheHollowBelow.Editor.LivingDungeonSetup.Import
+-logFile
+D:/HollowEnvironment12C4/Evidence/import-final.log
+Successfully changed project path to: D:/the hollow
+D:/the hollow
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [30952]  Target information:
+
+Player connection [30952]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1650808405 [EditorId] 1650808405 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [30952]  * "[IP] 192.168.0.100 [Port] 55504 [Flags] 2 [Guid] 1650808405 [EditorId] 1650808405 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [30952] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [30952] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-31932" after 0.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/the hollowUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/the hollow/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:          NVIDIA
+    VRAM:            5936 MB
+    App VRAM Budget: 5168 MB
+    Driver:          31.0.15.4618
+Initialize mono
+Mono path[0] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56932
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Folder Installs Unity/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006739 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.061 seconds
+Domain Reload Profiling: 5363ms
+	BeginReloadAssembly (622ms)
+		CreateAndSetChildDomain (16ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (70ms)
+	initialDomainReloadingComplete (249ms)
+	LoadAllAssembliesAndSetupDomain (1333ms)
+		LoadAssemblies (605ms)
+		TypeCache.Refresh (909ms)
+			TypeCache.ScanAssembly (857ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (3066ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (585ms)
+			ProcessInitializeOnLoadAttributes (570ms)
+			ProcessInitializeOnLoadMethodAttributes (1019ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 54 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: D:\the hollow\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.ide.rider@3.0.38 (location: D:\the hollow\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\the hollow\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.searcher@4.9.5 (location: D:\the hollow\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\the hollow\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\the hollow\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal@b0678dfc9e21)
+    com.unity.modules.accessibility@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.8.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: D:\the hollow\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.core@285af6b8c83f)
+    com.unity.shadergraph@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.shadergraph@58bcb150677d)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.06 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 3s686ms
+[551/691    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aEDbg-inputdata.json
+*** Tundra requires additional run (3.43 seconds), 2 items updated, 686 evaluated
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\DotNetSdk\dotnet.exe "D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aEDbg.dag.json" "Library/Bee/1900b0aEDbg-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/the hollow
+ExitCode: 0 Duration: 1s451ms
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aEDbg.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+ExitCode: 0 Duration: 7s953ms
+Finished compiling graph: 694 nodes, 11490 flattened edges (10102 ToBuild, 98 ToUse), maximum node priority 396
+[447/691    0s] WriteText Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.rsp
+[551/691    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[687/691    3s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[688/691    0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll, with 146 defines and 340 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[689/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[690/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (7.90 seconds), 6 items updated, 691 evaluated
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 183873812
+Total cache size after purge 183873812, took 00:00:01.2495351
+AssetDatabase: script compilation time: 16.299619s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.335 seconds
+Domain Reload Profiling: 7250ms
+	BeginReloadAssembly (931ms)
+		DisableScriptedObjects (91ms)
+		CreateAndSetChildDomain (128ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (62ms)
+	initialDomainReloadingComplete (176ms)
+	LoadAllAssembliesAndSetupDomain (1707ms)
+		LoadAssemblies (1116ms)
+		TypeCache.Refresh (312ms)
+			TypeCache.ScanAssembly (290ms)
+		AnalyzeDomain (170ms)
+			BuildScriptInfoCaches (146ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (4340ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (482ms)
+			ProcessInitializeOnLoadAttributes (809ms)
+			ProcessInitializeOnLoadMethodAttributes (1941ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (72ms)
+Starting new worker id: 0 with log in D:/the hollow/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=a25e812077d41e04593a357ad3e0fcb4): Total: 26.761 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5645 ms
+		Asset DB Callback time: managed=1434 ms, native=84 ms
+		Scripting: domain reloads=1, domain reload time=3039 ms, compile time=16305 ms, other=251 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=1, changed=6, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 75.731ms
+	ApplyChangesToAssetFolders: 1.460ms
+	Scan: 273.353ms
+	Collect global state as custom dependencies: 74.361ms
+	OnSourceAssetsModified: 1.787ms
+	CategorizeScriptCompilationAssets: 68.570ms
+	ProcessAssetsWithTransientArtifactChanges: 117.327ms
+	CategorizeAssets: 142.569ms
+	CompileScripts: 16305.435ms
+	ImportOutOfDateAssets: 4376.360ms (4349.629ms without children)
+		ReloadNativeAssets: 0.067ms
+		UnloadImportedAssets: 1.584ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.953ms
+		ImportSchedulerStart: 24.119ms
+	PostProcessAllAssets: 1431.580ms
+		VCAutoAddAssetPostprocess 1.300ms
+		PostProcessCallbackCreateDeferredMaterials 1.128ms
+		XRBuildSystem.XRAssetImported 0.107ms
+		VersionControlSettings.HiddenFilePostprocess 0.051ms
+		MonoPostProcessAllAssets: 1427.986ms
+			SyncVS.PostprocessSyncProject 913.892ms
+			AssetPostprocessor.OnPostprocessAllAssets 295.046ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 55.955ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 49.763ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 12.945ms
+			AssetChangedListener.OnPostprocessAllAssets 8.498ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 8.391ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 7.556ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 6.455ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.733ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.374ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.995ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.523ms
+			PostProcessor.OnPostprocessAllAssets 2.475ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 2.348ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.846ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.837ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.496ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.311ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.297ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.071ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.931ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.777ms
+			AssetEvents.OnPostprocessAllAssets 0.732ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.689ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.671ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.539ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.519ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.493ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.443ms
+	PostAssetChangesProfiler: 17.795ms
+	UnloadStreamsBegin: 5.043ms
+	PersistCurrentRevisions: 0.190ms
+	GenerateScriptTypeHashes: 5.639ms
+	GenerateScriptTypeSerializationHashes: 10.894ms
+	Untracked: 3796.288ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 1.797ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-THE HOLLOW BELOW
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3470 unused Assets / (11.2 MB). Loaded Objects now: 4389.
+Memory consumption went from 356.3 MB to 345.1 MB.
+Total: 21.844400 ms (FindLiveObjects: 0.760600 ms CreateObjectMapping: 0.265100 ms MarkObjects: 14.431800 ms  DeleteObjects: 5.407200 ms)
+
+Asset Pipeline Refresh (id=0dec87deb5878b34093bea098d64f370): Total: 0.171 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Importing 'GUID: 93217733244e7d74ea4d713d97306114 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Table_Large.fbx' with importer (FBXImporter)
+Imported 'GUID: 93217733244e7d74ea4d713d97306114' -> (Import Result ID: '7960b1eecc4ff32a92de6da4074d0081') in 0.197 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=512cf8484de4fdfd25086ef81f10cb50 DependenciesID=9106816b5b703707aba2403923f29092 StaticDependenciesID=9e99885cb61f7fdcbf4c265626d6506d 
+Asset Pipeline Refresh (id=e3d74f607b6933b4596a958066651eda): Total: 0.249 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b9288329bdf10174599e3f80544edfce - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Chair_1.fbx' with importer (FBXImporter)
+Imported 'GUID: b9288329bdf10174599e3f80544edfce' -> (Import Result ID: '8b8d340ba6e63816fd7998ebbcc1d250') in 0.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36e6e9d47c2f504e4b62d9ba369c625c DependenciesID=68ac5e44bed184299987aec700b112bb StaticDependenciesID=6de615aa6f05c478112b4f293f5981e5 
+Asset Pipeline Refresh (id=61ce5db69c7c86a45b8784b629cb0b41): Total: 0.116 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d43abf32bbc8d024daa782b392c91831 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Bench.fbx' with importer (FBXImporter)
+Imported 'GUID: d43abf32bbc8d024daa782b392c91831' -> (Import Result ID: '5f18920879b9922f32c00735224ae0c5') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe6dfe2693ac8a014a2cf16604187fbb DependenciesID=ddda03c44997ad5e33b1ee5b9390edb7 StaticDependenciesID=38829d1b78360c025435eb5e0b291a6d 
+Asset Pipeline Refresh (id=1920bf08c867f244b8f190941389c17a): Total: 0.120 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3dd760c6b46154b42a44f7936b35cb9a - Path: Assets/_Project/Art/LivingDungeon/Fantasy/WeaponStand.fbx' with importer (FBXImporter)
+Imported 'GUID: 3dd760c6b46154b42a44f7936b35cb9a' -> (Import Result ID: '88c3fb7a512ba039819f23ebaa5fc12d') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6833d7547b7e9d3af4a8c9071a1128db DependenciesID=11cfe63bd7826d5e636678885cebc7ec StaticDependenciesID=eb857004fec43af81f30b20259fb21f3 
+Asset Pipeline Refresh (id=1faf51b65dc2e4f4097300bcfda78ec9): Total: 0.126 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4243cd46172c0a0408cd4e9cb777dd28 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Barrel.fbx' with importer (FBXImporter)
+Imported 'GUID: 4243cd46172c0a0408cd4e9cb777dd28' -> (Import Result ID: '6d1039f35b8624b7e07d1d4e7e6614a3') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e259f7a285e90d2446225c647cac687a DependenciesID=db8f179bd40701ba611e1683ca9f00f6 StaticDependenciesID=19781a8836a40939056fe973e7c22cbd 
+Asset Pipeline Refresh (id=c041494838e98064ca1c139275a5777f): Total: 0.112 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0f8ffd54d2ceb884aa609ee58c838073 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Crate_Wooden.fbx' with importer (FBXImporter)
+Imported 'GUID: 0f8ffd54d2ceb884aa609ee58c838073' -> (Import Result ID: '1ce2a5a093199b3acad582068a028dae') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27bdfc75ebbb42973ab0c31270b1e4f3 DependenciesID=0ef977d5ae1494b2e9ed83e4c1b4c739 StaticDependenciesID=278c6f1b1fec3fe6b8f68530d450c3ff 
+Asset Pipeline Refresh (id=8da17b453f4d6704694c2818c83229c5): Total: 0.115 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3a87cc08ca06de640acb5c2452e818dd - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Shelf_Simple.fbx' with importer (FBXImporter)
+Imported 'GUID: 3a87cc08ca06de640acb5c2452e818dd' -> (Import Result ID: '6a743b52ef16168e1103482616c1bc8d') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ff94030e5b0a16d8126b68c2d773fa7 DependenciesID=d9dbb565cecb0b3a359f792cd4f8b6a0 StaticDependenciesID=bec62e956e164d3b25c19a65b4b4b9e3 
+Asset Pipeline Refresh (id=990398e09e3ba5b46983ac44b5309e23): Total: 0.108 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: 851efc771dac2ca4e848e60645edfc78 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Bookcase_2.fbx' with importer (FBXImporter)
+Imported 'GUID: 851efc771dac2ca4e848e60645edfc78' -> (Import Result ID: 'c5389b3199177a654a8913e7354223d3') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a38f3e4c310850970ac38bef4f9eb922 DependenciesID=28a25638882f4bd9ee0d891ae93eabbf StaticDependenciesID=6907d2d6c845c8832953cdc267782500 
+Asset Pipeline Refresh (id=9d669c4445ba1c04fa1315da7f62cc7a): Total: 0.110 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 01a4c9937f044f04ab0e542cb8c1008c - Path: Assets/_Project/Art/LivingDungeon/Fantasy/BookStand.fbx' with importer (FBXImporter)
+Imported 'GUID: 01a4c9937f044f04ab0e542cb8c1008c' -> (Import Result ID: 'fa75f63500904464a313baac634fab3d') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7e190243aee22ab5ae6c2c3f2329893 DependenciesID=ce0c86161f03ad1410206c1be90df53b StaticDependenciesID=5048fe6c2861cac9b8037e8ee5b9122e 
+Asset Pipeline Refresh (id=03f9f6156321d87479e79004f78f1b2e): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0d94e5fad737d8a449c8bc1af4f8eadf - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Book_Stack_1.fbx' with importer (FBXImporter)
+Imported 'GUID: 0d94e5fad737d8a449c8bc1af4f8eadf' -> (Import Result ID: '0caef70622d7a1b3604f9f0579fc209d') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4b1eda8ad0c6d8ffe8645c690882e39 DependenciesID=4657115438d1de2713260425bc49e56d StaticDependenciesID=11a41d0713ddc4a2981cb45887e3eb1a 
+Asset Pipeline Refresh (id=a88db7c95a16e7d44bb038f2af80872e): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ce60f317f383a2342ac2f2fc2440455f - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Scroll_1.fbx' with importer (FBXImporter)
+Imported 'GUID: ce60f317f383a2342ac2f2fc2440455f' -> (Import Result ID: 'beab93a71ffd8aed2b3aae2a3290ae54') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e64958791545e5fad7bc0b5106344b8 DependenciesID=0953c3708ce44b1c4eeedd5eb84d53b1 StaticDependenciesID=104cb2fbb2e1d2560bf5e5f00c2a01a7 
+Asset Pipeline Refresh (id=6934aeae600beed4292011b076eedba6): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bca601b3b6ba3bb4faff04406499b082 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/CandleStick.fbx' with importer (FBXImporter)
+Imported 'GUID: bca601b3b6ba3bb4faff04406499b082' -> (Import Result ID: 'a5a0db3615a5c7577cdab89d2bbc46a0') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3563275a62cae2bd4871dad85f758456 DependenciesID=67647f27d52719cd88403d955a7e3db6 StaticDependenciesID=1e76875aed6fa0c4208062484fb73485 
+Asset Pipeline Refresh (id=2edbc7c2b35e6e54a9c0d306afdfd6f4): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 135f27a03a45cd6438991ea557a388fa - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Candle_1.fbx' with importer (FBXImporter)
+Imported 'GUID: 135f27a03a45cd6438991ea557a388fa' -> (Import Result ID: 'ec0c3985c830fb557100741281b43a3a') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0e41dddd7dedabcf82060c5bc6555fa DependenciesID=678ec8fef66c0d16abdf092e8da12894 StaticDependenciesID=2a72caf6266ed2cc3950102614b826a8 
+Asset Pipeline Refresh (id=e46d2a2eeac939943af2c42f747a12d4): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: eb5b1347434830a40b5a8319eba3f062 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Chain_Coil.fbx' with importer (FBXImporter)
+Imported 'GUID: eb5b1347434830a40b5a8319eba3f062' -> (Import Result ID: '93777f9e6d9cc856aeddfaa5a8397ef9') in 0.080 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fa1d54c76229633f77b47bb4192e9e8 DependenciesID=cae6a27b64e2a41dce32a50d79d38f40 StaticDependenciesID=fc3ce375e2f41047ff704b14a9b49963 
+Asset Pipeline Refresh (id=4e7e915890d0a5945a51439f0c760719): Total: 0.115 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c61e0c28c23b4d5429931aa7d9e438b7 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Banner_1.fbx' with importer (FBXImporter)
+Imported 'GUID: c61e0c28c23b4d5429931aa7d9e438b7' -> (Import Result ID: 'eead96c55e6038c04526e5c6ab777d35') in 0.099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cde7fc43442ed77f3b7ba6a7a9f5df03 DependenciesID=45489fedcfb6381297f0fde2a926c48b StaticDependenciesID=e1617090f47e6a46c81efde2ead2ffa6 
+Asset Pipeline Refresh (id=f23f3f541aafb4649987fcb60e1fef57): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 03fd65f68e046724081dab97ec248ccc - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Anvil.fbx' with importer (FBXImporter)
+Imported 'GUID: 03fd65f68e046724081dab97ec248ccc' -> (Import Result ID: 'aef64f95be6068857f8b03d0f5c14442') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cdb15c541f3591b74a38c5a8760469e3 DependenciesID=56d113ab7c3bd457382ee71cd2841113 StaticDependenciesID=d145244a29f50fbe88207d3a263e5f86 
+Asset Pipeline Refresh (id=c10b4db4025a790428ce933fb7ffd724): Total: 0.108 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3f677486e43932e4187adf9a463d9f47 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Workbench.fbx' with importer (FBXImporter)
+Imported 'GUID: 3f677486e43932e4187adf9a463d9f47' -> (Import Result ID: '8b019701c58fe91a82c27c379bc5155b') in 0.085 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47df9aa9ccff6be19b4fc6d9246a3687 DependenciesID=b6f88ddad69b7f3b66ecbf59c0a8e737 StaticDependenciesID=b7c973394b371c58e45d28b7e275eca8 
+Asset Pipeline Refresh (id=1f53949fd6465644583c23c8b7ba7efa): Total: 0.121 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 94708a1a251e8464297e0eff476d7877 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/Vase_Rubble_Medium.fbx' with importer (FBXImporter)
+Imported 'GUID: 94708a1a251e8464297e0eff476d7877' -> (Import Result ID: '0866233a089177073394265e45fd9ecf') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=133000ed43772f0fbd26d358a6bcd6d8 DependenciesID=d81fb3c490cc5a59da8808e1adaec486 StaticDependenciesID=681ebe2febf5a3fa0af309ac7f6020f8 
+Asset Pipeline Refresh (id=90b9ef270ee05b84cb07c03ba697f5c2): Total: 0.102 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 31071bf0ea694b94d8b363390db93eb8 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Column_Round.fbx' with importer (FBXImporter)
+Imported 'GUID: 31071bf0ea694b94d8b363390db93eb8' -> (Import Result ID: '1000d45aa74d955e81a7a4918289d97f') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db62288371942f91b46c796bf0130df9 DependenciesID=72f1d38dc6db6ca26a6fba4a2a946cfd StaticDependenciesID=fa3b7c4cc8027590e75d2cb3dafab483 
+Asset Pipeline Refresh (id=e247fb5b34f3cc047ab0bde7e5b580a2): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e471d195aa911ff418d1772fe16fd2b9 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Column_Round_Short.fbx' with importer (FBXImporter)
+Imported 'GUID: e471d195aa911ff418d1772fe16fd2b9' -> (Import Result ID: 'c09260f7695227f640ef9fb441f8f7f1') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d75eecb7bddc4a38d7f11407bbdef40f DependenciesID=1bb76582332d3b1b1eaf5cdeda6ed95d StaticDependenciesID=623afaefd5e22bedf79ef451277327d3 
+Asset Pipeline Refresh (id=21c1b2836c3ab4f40a9e492b11b3c28d): Total: 0.094 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cb25b143412cc164b984f2dc357513f1 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Wall_Broken.fbx' with importer (FBXImporter)
+Imported 'GUID: cb25b143412cc164b984f2dc357513f1' -> (Import Result ID: '0b0d22ccb9c39c444bce92aba433824c') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9b2f82dc3dd9180fb5a19038034e4a0 DependenciesID=c52d33a82e76e30509fa01b2f35333d5 StaticDependenciesID=8f1812c37bd0bfb7aa89567fe69b09f2 
+Asset Pipeline Refresh (id=3e77aa4737aba4145941391993643b38): Total: 0.097 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8e6066fa46290a744a0aafe2e2a3c1a7 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Arch_Gothic.fbx' with importer (FBXImporter)
+Imported 'GUID: 8e6066fa46290a744a0aafe2e2a3c1a7' -> (Import Result ID: 'dedac03f78e8d246415901cf580d4877') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63169ddc40ab3b4a60978ae026ec1152 DependenciesID=c841e2516512a9a2e3d86cc556dbfabf StaticDependenciesID=c9ed5bd09d57151720b18a445b1b9d7d 
+Asset Pipeline Refresh (id=a733da7409033e047b9a1ee4a19a43fa): Total: 0.102 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 26b63ca598f07d046accd417ad0bdeec - Path: Assets/_Project/Art/LivingDungeon/Ruins/Statue_Stag.fbx' with importer (FBXImporter)
+Imported 'GUID: 26b63ca598f07d046accd417ad0bdeec' -> (Import Result ID: '1ad3e9b31ff45a6305fc701be7126547') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e97a7d19880618bf5daeed4ba2faac2f DependenciesID=91aa424d4b94ad0edb1afd8eef66a4fa StaticDependenciesID=40797390bb8e92ce4d567e1fb2b2b1fa 
+Asset Pipeline Refresh (id=70146783504195f4683879f0f0d0d235): Total: 0.095 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 75e087ba45643884483253e4a9fffa3b - Path: Assets/_Project/Art/LivingDungeon/Ruins/Bricks.fbx' with importer (FBXImporter)
+Imported 'GUID: 75e087ba45643884483253e4a9fffa3b' -> (Import Result ID: '6fbca7fa4ac919f37caeeef7079f4098') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2df422001f2904ea915334365e74da9 DependenciesID=bbe4a44cb9db71f026d5beff5d6fa61a StaticDependenciesID=21587504379a7eeb2eb5a109e245a90b 
+Asset Pipeline Refresh (id=0849562b06155af4380ae51f0e187dc3): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9e29fb29c5e135c4b81bd53b69fc9d11 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Skull.fbx' with importer (FBXImporter)
+Imported 'GUID: 9e29fb29c5e135c4b81bd53b69fc9d11' -> (Import Result ID: 'b2992711e19f3a80e248dd3c52187fb5') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05a23f95996d97e9b9b8d7e1b2340023 DependenciesID=eb2af3a12d063410ee2c84070d76b63a StaticDependenciesID=f5b723b2721a510c3bad20e122d3c57f 
+Asset Pipeline Refresh (id=bdbc4d627bde3b341ab696bee2d6a054): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6d413cd5482750b4e8338a0ba42bf7b3 - Path: Assets/_Project/Art/LivingDungeon/Ruins/Pot1_Broken.fbx' with importer (FBXImporter)
+Imported 'GUID: 6d413cd5482750b4e8338a0ba42bf7b3' -> (Import Result ID: '5b888e116cd8d439cf7404fd4b11e559') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8bd28117694f22012cdb5683f06d9b6 DependenciesID=afbc50a0aab5ed1e423e2d314623006d StaticDependenciesID=f948988f13eb4683f8ee862a506bc4c1 
+Asset Pipeline Refresh (id=30d52eef46a14fd4aa38f0c84cd34390): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9e2d18add161da7468c72546380a10ae - Path: Assets/_Project/Art/LivingDungeon/Graveyard/altar-stone.fbx' with importer (FBXImporter)
+Imported 'GUID: 9e2d18add161da7468c72546380a10ae' -> (Import Result ID: '523df18019a21c5e883f88a9ad5a835f') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9bd6a26f9190b80d7db4e71c1feff283 DependenciesID=53caf88bfc05fe9d203ff2d7ebce1245 StaticDependenciesID=99902e00bfe2b1f73a7f3c06199d29ae 
+Asset Pipeline Refresh (id=b6ddc26286abe6a45b9a6d11a22d4242): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6e2137b68140a524e8182068036ebfa1 - Path: Assets/_Project/Art/LivingDungeon/Graveyard/bench-damaged.fbx' with importer (FBXImporter)
+Imported 'GUID: 6e2137b68140a524e8182068036ebfa1' -> (Import Result ID: '665ab8ee910a8a0777db002c10c60d9a') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98ad61803bcbfacfc01ee75a4df97c69 DependenciesID=751ed069760b96d6d526e03a424b3c3d StaticDependenciesID=ff2b11b7aa5f5f9ddeac2a209239d529 
+Asset Pipeline Refresh (id=13c67011c896cef468024561c3c5db12): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d390c4f3e6fb10b4a9fdb1494724da9c - Path: Assets/_Project/Art/LivingDungeon/Graveyard/debris-wood.fbx' with importer (FBXImporter)
+Imported 'GUID: d390c4f3e6fb10b4a9fdb1494724da9c' -> (Import Result ID: '1357ab063612121c843e18827ef48cb7') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43bcb61f174c2b88b6ccbb9b2309918a DependenciesID=1e6d66c62fc54203a2b59ec4594befd9 StaticDependenciesID=a9df898a75b8ae182fa693bc21d8db72 
+Asset Pipeline Refresh (id=1abe24f51a8362d4eb8920a6884cd108): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6cbabb9c32c23fa459b2ac7e0c30d48b - Path: Assets/_Project/Art/LivingDungeon/Graveyard/rocks.fbx' with importer (FBXImporter)
+Imported 'GUID: 6cbabb9c32c23fa459b2ac7e0c30d48b' -> (Import Result ID: 'c344ed5a8ff66442444eab8f405f1faf') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3d2b18e69e20236dc6c6b8f152fa55d DependenciesID=3f146a2e7c4222f380c524a2cafb8fd4 StaticDependenciesID=dcbdb0f6041aa78c65d1200c2058966a 
+Asset Pipeline Refresh (id=6e9fd982501edd143bb475c08e9271d0): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b2c7fc2075b23a248a52127bb6d12bad - Path: Assets/_Project/Art/LivingDungeon/Graveyard/pillar-obelisk.fbx' with importer (FBXImporter)
+Imported 'GUID: b2c7fc2075b23a248a52127bb6d12bad' -> (Import Result ID: '17765c1751ec1a6911dc48e1b3f4966e') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e219a2361a84ae649111cd02901043ea DependenciesID=4c281f0390361c4848fe8d412598626e StaticDependenciesID=18ef688a937442fa7aab474de6d2e8bf 
+Asset Pipeline Refresh (id=e92ee16d3f30d584caf29385f4286e06): Total: 0.084 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 814644d26d58dc444980cb11646a3634 - Path: Assets/_Project/Art/LivingDungeon/Graveyard/detail-chalice.fbx' with importer (FBXImporter)
+Imported 'GUID: 814644d26d58dc444980cb11646a3634' -> (Import Result ID: 'a3983710c237854bcfcdec229b0222d0') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=403ad0e3eef1a61542dceac9484644a7 DependenciesID=7017af2f28b651de01ed9d2b5145538d StaticDependenciesID=62493474c96e15a65a89c03d59a082a3 
+Asset Pipeline Refresh (id=abf236ebc68f41c499e219afa7000641): Total: 0.085 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7e5bf4fba82c0c744a0f05e5c66c4313 - Path: Assets/_Project/Art/LivingDungeon/Nature/Fern_1.fbx' with importer (FBXImporter)
+Imported 'GUID: 7e5bf4fba82c0c744a0f05e5c66c4313' -> (Import Result ID: 'bc7d793625e76033c0aab86ccd6329ee') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94171c69aff364f7865c9b2f94714668 DependenciesID=c2d730ba28f4c9d7055d7ff92030221d StaticDependenciesID=00509ed2eec783ebece1bb1a2330ef47 
+Asset Pipeline Refresh (id=b92b979c572f2ce428c77930457ea1e0): Total: 0.090 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: db3457dbb34934f49afb9e59af54c560 - Path: Assets/_Project/Art/LivingDungeon/Nature/Grass_Wispy_Short.fbx' with importer (FBXImporter)
+Imported 'GUID: db3457dbb34934f49afb9e59af54c560' -> (Import Result ID: '3dfeb8045e9a76887bba36519a997d3b') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7263abbe1ab1f6a272d5ce282eee3aa DependenciesID=a499e27b87132e081517973c5cbbcfb6 StaticDependenciesID=4a7777187c267bf6c07a58e0de9c6af5 
+Asset Pipeline Refresh (id=561f78d8caef29841b76987a6c39affb): Total: 0.084 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5654aebeab8c98b4a99f6a38e83eb2b2 - Path: Assets/_Project/Art/LivingDungeon/Nature/Rock_Medium_1.fbx' with importer (FBXImporter)
+Imported 'GUID: 5654aebeab8c98b4a99f6a38e83eb2b2' -> (Import Result ID: '96ebbb31f5eff33643202b6238bca898') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c341c3afa1170dcdedd7637d4cd8e2a DependenciesID=1525066a1e777cad7807e7ecd4f711c3 StaticDependenciesID=e002d73765f2f30a0240fc1713813bf3 
+Asset Pipeline Refresh (id=dbd037363dca5124b95b86edf066bd17): Total: 0.092 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 257e0522ffc10ea4ba81c76c0368b039 - Path: Assets/_Project/Art/LivingDungeon/Nature/DeadTree_1.fbx' with importer (FBXImporter)
+Imported 'GUID: 257e0522ffc10ea4ba81c76c0368b039' -> (Import Result ID: '8f507f125f73dcfc21edaa42a4b5aec5') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7dc80da3258808373058b47500264f5 DependenciesID=b58a91122ab51b042dc20390d65073db StaticDependenciesID=fea19e542f2c4547c64ba86a23506a6f 
+Asset Pipeline Refresh (id=6f1f1d25bc9b8cf428161591cddb1b27): Total: 0.128 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6e072f1e55e33fa42bbff3a2bcb14f0b - Path: Assets/_Project/Art/LivingDungeon/KayKit/floor_tile_big_grate.fbx' with importer (FBXImporter)
+Imported 'GUID: 6e072f1e55e33fa42bbff3a2bcb14f0b' -> (Import Result ID: '629745fec0e4f0e230edae38c82a510e') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0046b3fc3ad04e1b546ed1ab12f5fd17 DependenciesID=0554795088fef98f7f8849154a3b3efb StaticDependenciesID=97822ef4227838ba5a0380beaad23a90 
+Asset Pipeline Refresh (id=be49d1b64ba0bb8488b986c3c96c253b): Total: 0.095 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 657e2a046d3d92f499f961596682d230 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Furniture_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: 657e2a046d3d92f499f961596682d230' -> (Import Result ID: '21f38da29e74ce1e831e674820760e50') in 0.438 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5067c1feaa10c5fe21c753434684ec7f DependenciesID=0963828018fe77fefa82719c6fcfc138 StaticDependenciesID=baad0ece4ed23c872751d62bcc1bc354 
+
+Asset Pipeline Refresh (id=5e0cbf1481b8d6641a5783ab3403c4eb): Total: 0.497 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=12 (actual=1, local cache=11, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=472 ms
+		Asset DB Callback time: managed=17 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.223ms
+	Scan: 19.120ms
+	Collect global state as custom dependencies: 1.010ms
+	ProcessAssetsWithTransientArtifactChanges: 0.070ms
+	CategorizeAssets: 4.021ms
+	ImportOutOfDateAssets: 445.430ms (0.362ms without children)
+		ImportManagerImport: 443.045ms (0.890ms without children)
+		ReloadNativeAssets: 0.072ms
+		UnloadImportedAssets: 0.468ms
+		ReloadImportedAssets: 2.895ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.061ms
+		ImportSchedulerStart: 0.406ms
+	PostProcessAllAssets: 19.380ms
+		XRBuildSystem.XRAssetImported 0.202ms
+		PostProcessCallbackCreateDeferredMaterials 0.115ms
+		MonoPostProcessAllAssets: 17.330ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 5.367ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.482ms
+			SyncVS.PostprocessSyncProject 1.486ms
+			PostProcessor.OnPostprocessAllAssets 1.234ms
+			AssetChangedListener.OnPostprocessAllAssets 0.783ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.745ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.665ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.647ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.606ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.410ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.204ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.088ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.076ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.053ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.052ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.052ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 1.075ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.300ms
+	UnloadStreamsBegin: 0.081ms
+	PersistCurrentRevisions: 0.261ms
+	Untracked: 5.624ms
+
+Importing 'GUID: c55f47bb92c6ec84eb12324ff262864f - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Furniture_Normal.png' with importer (TextureImporter)
+Imported 'GUID: c55f47bb92c6ec84eb12324ff262864f' -> (Import Result ID: '94ef371557e8fbf8a126cceeb5edfbac') in 0.374 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d37fe78ff44690d827dbd8d706fe9d8b DependenciesID=2c8dc72d55b74da22bb2c0fc2c5611d7 StaticDependenciesID=d93cbde7949a5330c8650e89f1b8c209 
+
+Asset Pipeline Refresh (id=f65bc109982a7eb4e84be805a225b9f0): Total: 0.426 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=12 (actual=1, local cache=11, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=411 ms
+		Asset DB Callback time: managed=10 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.206ms
+	Scan: 21.358ms
+	Collect global state as custom dependencies: 0.647ms
+	CategorizeAssets: 2.813ms
+	ImportOutOfDateAssets: 381.812ms (0.328ms without children)
+		ImportManagerImport: 379.763ms (1.011ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.458ms
+		ReloadImportedAssets: 3.348ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.728ms
+		ImportSchedulerStart: 0.471ms
+	PostProcessAllAssets: 12.679ms
+		XRBuildSystem.XRAssetImported 0.149ms
+		PostProcessCallbackCreateDeferredMaterials 0.135ms
+		ShaderAssetModifiedCallback 0.063ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.053ms
+		MonoPostProcessAllAssets: 10.580ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.725ms
+			SyncVS.PostprocessSyncProject 1.352ms
+			PostProcessor.OnPostprocessAllAssets 1.120ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.669ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.626ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.590ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.417ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.206ms
+			AssetChangedListener.OnPostprocessAllAssets 0.170ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.140ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.138ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.119ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.050ms
+	PostAssetChangesProfiler: 0.920ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.305ms
+	PersistCurrentRevisions: 0.310ms
+	Untracked: 4.793ms
+
+Importing 'GUID: 99a0b6b708002aa4b8d8a5b28523b4fa - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Metal_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: 99a0b6b708002aa4b8d8a5b28523b4fa' -> (Import Result ID: '258e6336f2fefbb98de0d8bf7cf8f4a4') in 0.325 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93d7bfdb22c6c09c97f6e9b3fd0a9f07 DependenciesID=0c02cdcc65d595754816a1e8efc4fafe StaticDependenciesID=d5e3988605ce46e5c5f59c6bffcec87c 
+
+Asset Pipeline Refresh (id=eafa996f4c3027e4392d828019f7a102): Total: 0.379 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=13 (actual=1, local cache=12, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=361 ms
+		Asset DB Callback time: managed=12 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.211ms
+	Scan: 18.275ms
+	Collect global state as custom dependencies: 1.035ms
+	CategorizeAssets: 2.314ms
+	ImportOutOfDateAssets: 333.293ms (0.363ms without children)
+		ImportManagerImport: 331.179ms (0.658ms without children)
+		ReloadNativeAssets: 0.065ms
+		UnloadImportedAssets: 0.580ms
+		ReloadImportedAssets: 3.359ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.664ms
+		ImportSchedulerStart: 0.426ms
+	PostProcessAllAssets: 15.615ms
+		XRBuildSystem.XRAssetImported 0.096ms
+		RaytracingShaderImportPostprocess 0.071ms
+		PostProcessCallbackCreateDeferredMaterials 0.063ms
+		SpeedTreeImporter.PostprocessAllAssets 0.051ms
+		MonoPostProcessAllAssets: 12.660ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 4.923ms
+			PostProcessor.OnPostprocessAllAssets 1.350ms
+			SyncVS.PostprocessSyncProject 1.236ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.760ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.702ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.693ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.587ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.300ms
+			AssetChangedListener.OnPostprocessAllAssets 0.195ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.171ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.111ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.071ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 0.894ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.302ms
+	PersistCurrentRevisions: 0.278ms
+	Untracked: 6.424ms
+
+Importing 'GUID: 16bdfe1659864694783495275676fd3d - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Metal_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 16bdfe1659864694783495275676fd3d' -> (Import Result ID: '800baee8cf14338e1a62a80bb947a610') in 0.370 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a84ef7d9289c2fbebb8842d9627ee0b0 DependenciesID=9aa3be1a4f9258e7da2935c36e917a31 StaticDependenciesID=19563d09389171e39fec88dd5d3123df 
+
+Asset Pipeline Refresh (id=c4182844d5915274595e3e351878f8f1): Total: 0.422 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=13 (actual=1, local cache=12, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=406 ms
+		Asset DB Callback time: managed=11 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.093ms
+	Scan: 19.134ms
+	Collect global state as custom dependencies: 0.790ms
+	CategorizeAssets: 2.511ms
+	ImportOutOfDateAssets: 378.914ms (0.448ms without children)
+		ImportManagerImport: 376.283ms (0.661ms without children)
+		ReloadNativeAssets: 0.086ms
+		UnloadImportedAssets: 0.625ms
+		ReloadImportedAssets: 4.157ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.853ms
+		ImportSchedulerStart: 0.598ms
+	PostProcessAllAssets: 14.264ms
+		XRBuildSystem.XRAssetImported 0.143ms
+		PostProcessCallbackCreateDeferredMaterials 0.088ms
+		RaytracingShaderImportPostprocess 0.052ms
+		MonoPostProcessAllAssets: 11.847ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 4.532ms
+			SyncVS.PostprocessSyncProject 1.529ms
+			PostProcessor.OnPostprocessAllAssets 1.190ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.713ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.648ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.595ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.544ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.314ms
+			AssetChangedListener.OnPostprocessAllAssets 0.202ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.165ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.112ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.073ms
+	PostAssetChangesProfiler: 1.042ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.165ms
+	PersistCurrentRevisions: 0.207ms
+	Untracked: 5.146ms
+
+Importing 'GUID: 751e0f1bbb02ead49b9dafca502fe5a4 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Props_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: 751e0f1bbb02ead49b9dafca502fe5a4' -> (Import Result ID: 'e95bbc27b7b15e331b78ec3f8cc70db1') in 0.352 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca579ec095a2cd9e52ad697e9e31b5ed DependenciesID=a0ba08de9fce55ae1db2cf57d992ce13 StaticDependenciesID=91475b13d4a051a1866772da49119d11 
+
+Asset Pipeline Refresh (id=45e07e45f47d24348911af94bfbdc468): Total: 0.393 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=1, local cache=4, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=384 ms
+		Asset DB Callback time: managed=5 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.210ms
+	Scan: 17.401ms
+	Collect global state as custom dependencies: 0.744ms
+	ProcessAssetsWithTransientArtifactChanges: 0.059ms
+	CategorizeAssets: 2.923ms
+	ImportOutOfDateAssets: 356.588ms (0.399ms without children)
+		ImportManagerImport: 354.466ms (0.502ms without children)
+		ReloadNativeAssets: 0.080ms
+		UnloadImportedAssets: 0.454ms
+		ReloadImportedAssets: 1.135ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.667ms
+		ImportSchedulerStart: 0.508ms
+	PostProcessAllAssets: 7.181ms
+		XRBuildSystem.XRAssetImported 0.210ms
+		PostProcessCallbackCreateDeferredMaterials 0.053ms
+		MonoPostProcessAllAssets: 5.779ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.672ms
+			SyncVS.PostprocessSyncProject 1.096ms
+			PostProcessor.OnPostprocessAllAssets 0.535ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.316ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.263ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.233ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.230ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.224ms
+			AssetChangedListener.OnPostprocessAllAssets 0.119ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.065ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.062ms
+	PostAssetChangesProfiler: 0.725ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.348ms
+	PersistCurrentRevisions: 0.262ms
+	Untracked: 6.399ms
+
+Importing 'GUID: 28b371dfe87897a48b15a61fe5777a93 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Props_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 28b371dfe87897a48b15a61fe5777a93' -> (Import Result ID: 'a93cf1a9209d14b25c93e40941429831') in 0.392 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c5ce91715de37a1598627a045d4b919 DependenciesID=58d50299b17568a375fec3d7cc2c7a93 StaticDependenciesID=b7b8ef4d2701c7d2c0f07bb383e19537 
+
+Asset Pipeline Refresh (id=ef17d878cb755c04da7579e18370d99c): Total: 0.438 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=1, local cache=4, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=428 ms
+		Asset DB Callback time: managed=6 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.210ms
+	Scan: 20.280ms
+	Collect global state as custom dependencies: 0.947ms
+	ProcessAssetsWithTransientArtifactChanges: 0.066ms
+	CategorizeAssets: 2.780ms
+	ImportOutOfDateAssets: 397.256ms (0.330ms without children)
+		ImportManagerImport: 395.212ms (0.743ms without children)
+		UnloadImportedAssets: 0.402ms
+		ReloadImportedAssets: 1.448ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.764ms
+		ImportSchedulerStart: 0.481ms
+	PostProcessAllAssets: 7.531ms
+		XRBuildSystem.XRAssetImported 0.176ms
+		PostProcessCallbackCreateDeferredMaterials 0.065ms
+		MonoPostProcessAllAssets: 6.067ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.903ms
+			SyncVS.PostprocessSyncProject 1.331ms
+			PostProcessor.OnPostprocessAllAssets 0.481ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.384ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.216ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.180ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.167ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.166ms
+			AssetChangedListener.OnPostprocessAllAssets 0.120ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.060ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.053ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.050ms
+	PostAssetChangesProfiler: 0.981ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.332ms
+	PersistCurrentRevisions: 0.322ms
+	Untracked: 6.710ms
+
+Importing 'GUID: d1557a850b658154c8bc5708144cb691 - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Cloth_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: d1557a850b658154c8bc5708144cb691' -> (Import Result ID: '79446f4efb9fbf1905045885815ea781') in 0.334 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a7a431f4903456c186da4c491f480c6 DependenciesID=9e25b672496ae7c2015eac38d7963da4 StaticDependenciesID=0cc5cc8b63b4f29d121f9510d30b719e 
+
+Asset Pipeline Refresh (id=b3fb945ccd8a2c2469ed0309fa65834a): Total: 0.374 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=365 ms
+		Asset DB Callback time: managed=7 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.205ms
+	Scan: 20.119ms
+	Collect global state as custom dependencies: 0.844ms
+	CategorizeAssets: 1.912ms
+	ImportOutOfDateAssets: 337.494ms (0.305ms without children)
+		ImportManagerImport: 335.630ms (0.474ms without children)
+		UnloadImportedAssets: 0.342ms
+		ReloadImportedAssets: 0.713ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.691ms
+		ImportSchedulerStart: 0.460ms
+	PostProcessAllAssets: 7.786ms
+		XRBuildSystem.XRAssetImported 0.196ms
+		MonoPostProcessAllAssets: 7.134ms
+			SyncVS.PostprocessSyncProject 4.821ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.682ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.251ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.242ms
+			PostProcessor.OnPostprocessAllAssets 0.140ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.078ms
+			AssetChangedListener.OnPostprocessAllAssets 0.075ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.073ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.071ms
+	PostAssetChangesProfiler: 0.782ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.347ms
+	PersistCurrentRevisions: 0.256ms
+	Untracked: 4.241ms
+
+Importing 'GUID: eaba1f73202dc1d4d9bbf134e09b5f1e - Path: Assets/_Project/Art/LivingDungeon/Fantasy/T_Trim_Cloth_Normal.png' with importer (TextureImporter)
+Imported 'GUID: eaba1f73202dc1d4d9bbf134e09b5f1e' -> (Import Result ID: '028bd1bf0537ba73741ee3942cc8f54f') in 0.366 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=baf87e51e69151cd79d5d6aa55263b48 DependenciesID=a05dbe62aacc867639fc35cca8ca10ac StaticDependenciesID=a18fa52167f44d235ba7fd36d9fc4da2 
+
+Asset Pipeline Refresh (id=95cc01c91b2cd0c44a30eff1ef80e386): Total: 0.409 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=402 ms
+		Asset DB Callback time: managed=3 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=886, non-scripts=1861
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.128ms
+	Scan: 21.627ms
+	Collect global state as custom dependencies: 0.852ms
+	ProcessAssetsWithTransientArtifactChanges: 0.073ms
+	CategorizeAssets: 2.947ms
+	ImportOutOfDateAssets: 370.785ms (0.425ms without children)
+		ImportManagerImport: 368.680ms (0.593ms without children)
+		ReloadNativeAssets: 0.067ms
+		UnloadImportedAssets: 0.385ms
+		ReloadImportedAssets: 0.701ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.748ms
+		ImportSchedulerStart: 0.461ms
+	PostProcessAllAssets: 3.856ms
+		XRBuildSystem.XRAssetImported 0.153ms
+		MonoPostProcessAllAssets: 3.288ms
+			SyncVS.PostprocessSyncProject 0.992ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.591ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.243ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.152ms
+			PostProcessor.OnPostprocessAllAssets 0.142ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.115ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.113ms
+			AssetChangedListener.OnPostprocessAllAssets 0.107ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.076ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.074ms
+	PostAssetChangesProfiler: 1.131ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.257ms
+	PersistCurrentRevisions: 0.248ms
+	Untracked: 6.516ms
+
+Importing 'GUID: 2f0b9c2306d76c5499ab04bc4a347a1d - Path: Assets/_Project/Art/LivingDungeon/Graveyard/colormap.png' with importer (TextureImporter)
+Imported 'GUID: 2f0b9c2306d76c5499ab04bc4a347a1d' -> (Import Result ID: 'dc201a3dbad36037269da16658ae720e') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e84a08dedbeb903fc32f02a630fc6989 DependenciesID=9afe3ccb72bee612a168791816d9d152 StaticDependenciesID=9dc92fef3d987289e18f1f567fb7bcc0 
+Asset Pipeline Refresh (id=4907457e346a14f45be9c83cd248a489): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 10337d71d1db40b44af14d7cb139f023 - Path: Assets/_Project/Art/LivingDungeon/KayKit/dungeon_texture.png' with importer (TextureImporter)
+Imported 'GUID: 10337d71d1db40b44af14d7cb139f023' -> (Import Result ID: '31345421ae25663f2115573099b556e7') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da19e8ba2bff833f74fdd0a1e6790540 DependenciesID=871d68b9fd19644340185517e0acd2b7 StaticDependenciesID=bb3c506cfc116aca18cfe7e61d40cd39 
+Asset Pipeline Refresh (id=86b24660e5e313343a98e4ef4b2f6f61): Total: 0.123 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=10ae985af08f15a4d9848a5c18b82887): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4789620063b99c24faec6d84b26a81f0): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0230e55e9d38ce8479561ad9b025a04a): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0ec85155bdbefd74396b4bc7137843b8): Total: 0.017 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=867f38e938c49e64896bb210b2da8917): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e1b34f667d9b8a344b8f556e48be2e3f): Total: 0.016 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1082be6b8cf99f242bb2002d9073e8a6): Total: 0.017 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=654de2513abda114585ff10dc6184a4c): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=064280e597f36684097c4f13502f70c6): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3e526ca9de427814ca41ae0c8c41d4ee): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1559fa19aef13b647b59478c3f147cf1 - Path: Assets/_Project/Art/LivingDungeon/OldParchment.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1559fa19aef13b647b59478c3f147cf1' -> (Import Result ID: '4050751222dc9836379cb93a5ce2d569') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=a0fc94e1800db73d66d7318677883cd8 DependenciesID=83322d46f7cb09c2b2c1549527c6f4bb StaticDependenciesID=d9cc17deb3f5021a4a60f70dcdd8c0db 
+Asset Pipeline Refresh (id=89528f3a42c5e09438f7325a77f614f9): Total: 0.124 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 386255cf3855daf48b2153258f854b4b - Path: Assets/_Project/Prefabs/Dungeon/LivingDungeon/Fantasy_Scroll_1.prefab' with importer (PrefabImporter)
+Imported 'GUID: 386255cf3855daf48b2153258f854b4b' -> (Import Result ID: 'a580f69454fea47a387a2c884f7ea409') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=cc7564305bea61622868696f259a9ce6 DependenciesID=9680d40b2f7f2a81b9bb9720a340f1a0 StaticDependenciesID=410bec3235ab72ce1242efbea273380d 
+Asset Pipeline Refresh (id=ad8fcac82e0ab454284f5a4171728cc1): Total: 0.105 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=cada825debf7c9f4e86d5e7011c16d02): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7a98211adb5a55c48987cc8f052cc0ff): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e381c57eb2c3946438fd2645f4d4fc06): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0fb98f3096e41604c8eb72e89fc74e10 - Path: Assets/_Project/Art/LivingDungeon/FadedBanner.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0fb98f3096e41604c8eb72e89fc74e10' -> (Import Result ID: '92d6719bbd7c46ed29f736910166a175') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=e1c236536d575d0533400140f27eee8c DependenciesID=a28297cacbdcab6151b9e94ac9ac45a7 StaticDependenciesID=ec64cfe8957eb3b74d7dc9c7786d605b 
+Asset Pipeline Refresh (id=bcf6713cfd6b5054aa95e778992effcf): Total: 0.123 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 06bb76db5dec2a049a36355fd357b9f8 - Path: Assets/_Project/Prefabs/Dungeon/LivingDungeon/Fantasy_Banner_1.prefab' with importer (PrefabImporter)
+Imported 'GUID: 06bb76db5dec2a049a36355fd357b9f8' -> (Import Result ID: '99fd95d93e31c0dfcff9459105c2459c') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=6c522ad8181d44fa6eb698bd6cb6829d DependenciesID=e6f46b5d7b2de00140131bc9e28d0a41 StaticDependenciesID=eaa240cdd2dfd87ae6eb919d4580337f 
+Asset Pipeline Refresh (id=439b8968756e364479279945a3d95298): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=54c1ac6b7e513ca4ea74cb655e16c46b): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=614ed7c8ea5f5bf4eb47f0a8b1a4841c): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=6584d57aacbe6334ab75905f8895aefd): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2125e1502832b5b449ba57546dbf30fd): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=50e391179e43e3d449bf6f60e2c7e69e): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=677469dfc02fb7c47991c0e834d77b2c): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a5e229fe959db414086d5bbaa8ef0676): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0f52d3ce7bbe093439ff0dab63bfa29a): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4e7dd41f1c45bf941ae713f212fde8a7): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5b88691e617e1d340aa9a426fe7fff7b): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0966e228208a4794782633676c4df22f): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=bf99dedd0a7508d469bc68271a2d8d44): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=86173baadb7c7ea42b9bb418dac62582): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=bc88e0e1f917ddb43b0f6c6dbb2f0693): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f577eb3014609f34db91374947546e60): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=83a58cfa24455ef47944d331d31a8d85): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=452842a303347f44ab6de9acdeb942fc): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=6d5a2e375315b5b4fa25c22642821f42): Total: 0.016 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=fbcc807e96c865f498299a2498f5ef38): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ca4a1800ef65b19418eb2ac77060845d): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e7adf34d9d208694590d55e3c1aceed8 - Path: Assets/_Project/Art/LivingDungeon/RootWood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e7adf34d9d208694590d55e3c1aceed8' -> (Import Result ID: '1ea33953b488518135508a8cb727ad45') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=33c3e8172fbdaf5622d6a9f9cf0d2324 DependenciesID=32109ed6b05575a73127767c05477b92 StaticDependenciesID=2ba0d913459c003910260ba47b79f2b6 
+Asset Pipeline Refresh (id=3cf6637c662a6e7498fb56a27cde1945): Total: 0.129 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c8e7588ab55cca14d9d63270906d720e - Path: Assets/_Project/Prefabs/Dungeon/LivingDungeon/Nature_DeadTree_1.prefab' with importer (PrefabImporter)
+Imported 'GUID: c8e7588ab55cca14d9d63270906d720e' -> (Import Result ID: '02b0218ab3f014f9b4102342d9f7d4e3') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=164847969a95faf10770cab3bf892ade DependenciesID=d5dc74e91acb36064af71702723253e5 StaticDependenciesID=e09eef31bb4a0b35e8e547ac02366666 
+Asset Pipeline Refresh (id=af0f97c21f8b3b24b906722f1692437f): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5c43124802102804db8b98a6a0c1c5e7): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 700c8b820bc18e64ab73d2b5fdab0313 - Path: Assets/_Project/Art/LivingDungeon/TrimMetal.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 700c8b820bc18e64ab73d2b5fdab0313' -> (Import Result ID: 'b1456ed9ab4d4e98a242e7a8f2fb02eb') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=3051b807d650eb3504f0f4a69783dce1 DependenciesID=cc5f5e2f4dd860696f829ad0414b5325 StaticDependenciesID=679b2da7bfe157e2945be19618b78ee6 
+Importing 'GUID: a22160f744f448044abf5d2d0e9974e6 - Path: Assets/_Project/Art/LivingDungeon/GraveyardPalette.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a22160f744f448044abf5d2d0e9974e6' -> (Import Result ID: 'c3efa25eb9c1fb1e123ff656b9668b4e') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2b206917dfd53d5a30445ce78d322b72 DependenciesID=e62fde287512ca0cb941dea0df3d8c9b StaticDependenciesID=a423cf330771da7e4ef30c17bae5b713 
+Importing 'GUID: 1559fa19aef13b647b59478c3f147cf1 - Path: Assets/_Project/Art/LivingDungeon/OldParchment.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1559fa19aef13b647b59478c3f147cf1' -> (Import Result ID: '19243a637c9ba988a9bfaca9fe5ecc1c') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a0fc94e1800db73d66d7318677883cd8 DependenciesID=3b36ffc9b995301a7534c3e375b3a11f StaticDependenciesID=91e4d509b0343104f41a6dea4abd2dd6 
+Importing 'GUID: e7adf34d9d208694590d55e3c1aceed8 - Path: Assets/_Project/Art/LivingDungeon/RootWood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e7adf34d9d208694590d55e3c1aceed8' -> (Import Result ID: 'f4dea50d203a27049d188e16dea77a67') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=33c3e8172fbdaf5622d6a9f9cf0d2324 DependenciesID=34e5bb03085195150bda15595003706e StaticDependenciesID=860c53586f4526f546fa630fde1ae7c7 
+Importing 'GUID: f9d72ea274a92bc4aa4391334b1f63f0 - Path: Assets/_Project/Art/LivingDungeon/TrimFurniture.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f9d72ea274a92bc4aa4391334b1f63f0' -> (Import Result ID: 'b44b985345033f7296ba1ec7b0b2b60c') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=1ade2c68b7c2b326149e3900c6344913 DependenciesID=92fb6b70033b1be6cdfeaa1ff80255ec StaticDependenciesID=f23e91d6ee2abd8b45fafc256d03507b 
+Importing 'GUID: 4a81e986486ebe9489d93640ca53b5b8 - Path: Assets/_Project/Art/LivingDungeon/HollowCrystal.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4a81e986486ebe9489d93640ca53b5b8' -> (Import Result ID: '7f3d0208a9b7d2841a5080f6a360e01d') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=e831c0e3f1f0b996fd1acdec244523f1 DependenciesID=61a9a8d9f8a98df3f21ad60fca9c72f3 StaticDependenciesID=c0c641246456f84a2cffcd371bd5eb40 
+Importing 'GUID: dadd59eb3b626344db91cf1f428fcc3d - Path: Assets/_Project/Art/LivingDungeon/KayKitPalette.mat' with importer (NativeFormatImporter)
+Imported 'GUID: dadd59eb3b626344db91cf1f428fcc3d' -> (Import Result ID: '5ce5c70a5a8a241204b1bf30bf97b4b7') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=00c754fe81a8528c199606bb95dfb936 DependenciesID=8b3c4e6c7faac6e0aa2b3e330236c2a8 StaticDependenciesID=0f115b8c9583067bff268dbdfac88dd8 
+Importing 'GUID: 6ee8045b7ae241d4aa4787fa9ae26871 - Path: Assets/_Project/Art/LivingDungeon/TrimProps.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6ee8045b7ae241d4aa4787fa9ae26871' -> (Import Result ID: '10942f6123ad0abf4f556f65afa53728') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=60a683a92ec325724ad00d6db34991a0 DependenciesID=ce1d7e174a8ae4b9268200763ef788ba StaticDependenciesID=9525525173761ec4ba007d4982d62fef 
+Importing 'GUID: 0fb98f3096e41604c8eb72e89fc74e10 - Path: Assets/_Project/Art/LivingDungeon/FadedBanner.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0fb98f3096e41604c8eb72e89fc74e10' -> (Import Result ID: 'dbe9ee4eaca9438ac6ee227587c54f42') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=e1c236536d575d0533400140f27eee8c DependenciesID=42090ea778d704827acf53d686eea43e StaticDependenciesID=b4ba1e498fba2ebdc58566e140fe98e4 
+Asset Pipeline Refresh (id=c12e9a8eac92f224bb2c209bab7c58a4): Total: 0.155 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+HOLLOW_ENVIRONMENT_IMPORT_OK models=37
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.LivingDungeonSetup:Import () (at Assets/_Project/Editor/LivingDungeonSetup.cs:64)
+
+(Filename: Assets/_Project/Editor/LivingDungeonSetup.cs Line: 64)
+
+MonoPathRemapper: Attempts to remap: 9040; Successful remaps: 0
+Serialized file version minimum: 23, current 23
+Curl error 42: Callback aborted
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-acer-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-acer channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1793012052292,"processId":31932,"allocatedMemory":15630591,"memoryLabels":[{"Default":199482},{"Permanent":15516},{"NewDelete":75551},{"Thread":4205760},{"Manager":34237},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":847194},{"Material":132},{"GfxDevice":58008},{"Animation":952},{"Audio":1272},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":33152},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1284992},{"BaseObject":48720},{"Resource":1444},{"Renderer":2504},{"Transform":4685},{"File":4416},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":910393},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2264},{"AI":80},{"TypeTree":14869},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7152},{"WebRequest":749},{"VR":49650},{"SceneManager":608},{"Video":64},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":114809},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4488073},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40441},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":258},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3598},{"Windowing":456},{"Licensing":12756},{"AssetReference":32},{"IPCStream":32}]}

@@ -1,0 +1,954 @@
+{
+  "setup": {
+    "frames": 8338,
+    "avgFPS": 138.78158500058083,
+    "medianMs": 7.001300000009536,
+    "p95Ms": 8.779799999999227,
+    "p99Ms": 12.930299999993622,
+    "maxMs": 65.0422000000006,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6951600.0,
+      "p95": 8766100,
+      "max": 93678200
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 892900.0,
+      "p95": 1553400,
+      "max": 6320800
+    },
+    "GC Allocated In Frame": {
+      "median": 6558.0,
+      "p95": 6746,
+      "max": 44607817
+    },
+    "Total Used Memory": {
+      "median": 351938595.5,
+      "p95": 355308814,
+      "max": 356125879
+    },
+    "Total Reserved Memory": {
+      "median": 748488724.0,
+      "p95": 749096860,
+      "max": 749096860
+    },
+    "Audio Used Memory": {
+      "median": 2213760.0,
+      "p95": 3405554,
+      "max": 3619752
+    },
+    "Draw Calls Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 86352.0,
+      "p95": 137385,
+      "max": 140135
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 18700.0,
+      "p95": 33100,
+      "max": 381300
+    },
+    "AudioManager.Update": {
+      "median": 46400.0,
+      "p95": 85300,
+      "max": 416500
+    },
+    "GPU Frame Time": {
+      "median": 592896.0,
+      "p95": 1001471,
+      "max": 3144704
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3600.0,
+      "p95": 7300,
+      "max": 104800
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 2238700.0,
+      "p95": 3699700,
+      "max": 10764800
+    },
+    "Physics.Simulate": {
+      "median": 0.0,
+      "p95": 302100,
+      "max": 1560000
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 238950.0,
+      "p95": 503300,
+      "max": 1367100
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 44600.0,
+      "p95": 104900,
+      "max": 569400
+    },
+    "BehaviourUpdate": {
+      "median": 195100.0,
+      "p95": 362300,
+      "max": 3560500
+    },
+    "LateBehaviourUpdate": {
+      "median": 1374250.0,
+      "p95": 2568000,
+      "max": 7749400
+    },
+    "ParticleSystem.Update": {
+      "median": 39700.0,
+      "p95": 75300,
+      "max": 385800
+    },
+    "GC.Collect": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 4409500
+    }
+  },
+  "idle": {
+    "frames": 4228,
+    "avgFPS": 140.91202461697074,
+    "medianMs": 6.991150000004609,
+    "p95Ms": 8.245099999999894,
+    "p99Ms": 11.386699999999195,
+    "maxMs": 14.760700000003624,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6948300.0,
+      "p95": 8265500,
+      "max": 14205100
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 782050.0,
+      "p95": 1336600,
+      "max": 2454000
+    },
+    "GC Allocated In Frame": {
+      "median": 6490.0,
+      "p95": 6746,
+      "max": 7850
+    },
+    "Total Used Memory": {
+      "median": 350854735.0,
+      "p95": 352322347,
+      "max": 352738397
+    },
+    "Total Reserved Memory": {
+      "median": 748488596.0,
+      "p95": 748607036,
+      "max": 748607036
+    },
+    "Audio Used Memory": {
+      "median": 2213760.0,
+      "p95": 2213760,
+      "max": 2213760
+    },
+    "Draw Calls Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 86350.0,
+      "p95": 86352,
+      "max": 86352
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 17400.0,
+      "p95": 30700,
+      "max": 261100
+    },
+    "AudioManager.Update": {
+      "median": 44300.0,
+      "p95": 81800,
+      "max": 391000
+    },
+    "GPU Frame Time": {
+      "median": 539648.0,
+      "p95": 652288,
+      "max": 1774592
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3600.0,
+      "p95": 7200,
+      "max": 200300
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 2423800.0,
+      "p95": 3615000,
+      "max": 9971800
+    },
+    "Physics.Simulate": {
+      "median": 0.0,
+      "p95": 298100,
+      "max": 974100
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 238250.0,
+      "p95": 494900,
+      "max": 915700
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 45850.0,
+      "p95": 104700,
+      "max": 630900
+    },
+    "BehaviourUpdate": {
+      "median": 186400.0,
+      "p95": 339200,
+      "max": 919500
+    },
+    "LateBehaviourUpdate": {
+      "median": 1299700.0,
+      "p95": 2483800,
+      "max": 4819900
+    },
+    "ParticleSystem.Update": {
+      "median": 40200.0,
+      "p95": 74300,
+      "max": 314000
+    },
+    "GC.Collect": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 3611900
+    }
+  },
+  "combo": {
+    "frames": 4160,
+    "avgFPS": 138.6517944130253,
+    "medianMs": 7.012599999995928,
+    "p95Ms": 9.15960000000382,
+    "p99Ms": 11.771899999999391,
+    "maxMs": 24.53340000000992,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6956700.0,
+      "p95": 9222500,
+      "max": 21427100
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 705600.0,
+      "p95": 1268000,
+      "max": 2561600
+    },
+    "GC Allocated In Frame": {
+      "median": 6542.0,
+      "p95": 6798,
+      "max": 10004
+    },
+    "Total Used Memory": {
+      "median": 351093715.5,
+      "p95": 352611827,
+      "max": 352924933
+    },
+    "Total Reserved Memory": {
+      "median": 748488724.0,
+      "p95": 748556308,
+      "max": 748556308
+    },
+    "Audio Used Memory": {
+      "median": 2213760.0,
+      "p95": 2213760,
+      "max": 2428486
+    },
+    "Draw Calls Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 86352.0,
+      "p95": 86406,
+      "max": 86406
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 16100.0,
+      "p95": 29500,
+      "max": 379700
+    },
+    "AudioManager.Update": {
+      "median": 41600.0,
+      "p95": 73600,
+      "max": 379000
+    },
+    "GPU Frame Time": {
+      "median": 531456.0,
+      "p95": 654336,
+      "max": 1793024
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3400.0,
+      "p95": 6700,
+      "max": 94300
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 2576050.0,
+      "p95": 3657600,
+      "max": 10999500
+    },
+    "Physics.Simulate": {
+      "median": 0.0,
+      "p95": 280200,
+      "max": 749300
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 220450.0,
+      "p95": 443200,
+      "max": 1004700
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 42450.0,
+      "p95": 96800,
+      "max": 506300
+    },
+    "BehaviourUpdate": {
+      "median": 174900.0,
+      "p95": 318800,
+      "max": 7013000
+    },
+    "LateBehaviourUpdate": {
+      "median": 1269750.0,
+      "p95": 5014500,
+      "max": 9754200
+    },
+    "ParticleSystem.Update": {
+      "median": 38200.0,
+      "p95": 67900,
+      "max": 305500
+    },
+    "GC.Collect": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 2965800
+    }
+  },
+  "parry": {
+    "frames": 4187,
+    "avgFPS": 139.55574177801444,
+    "medianMs": 6.999699999994391,
+    "p95Ms": 8.452499999989982,
+    "p99Ms": 13.382100000001174,
+    "maxMs": 16.569300000000453,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6953000,
+      "p95": 8549900,
+      "max": 14130300
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 925600,
+      "p95": 1367300,
+      "max": 2597000
+    },
+    "GC Allocated In Frame": {
+      "median": 6570,
+      "p95": 9288,
+      "max": 14052
+    },
+    "Total Used Memory": {
+      "median": 352084932,
+      "p95": 353515616,
+      "max": 353871674
+    },
+    "Total Reserved Memory": {
+      "median": 748488724,
+      "p95": 748488724,
+      "max": 748488724
+    },
+    "Audio Used Memory": {
+      "median": 3405026,
+      "p95": 3405434,
+      "max": 3405434
+    },
+    "Draw Calls Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 86350,
+      "p95": 86352,
+      "max": 86352
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 18900,
+      "p95": 30800,
+      "max": 186500
+    },
+    "AudioManager.Update": {
+      "median": 52200,
+      "p95": 88400,
+      "max": 294100
+    },
+    "GPU Frame Time": {
+      "median": 531456,
+      "p95": 660480,
+      "max": 1642496
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3900,
+      "p95": 7200,
+      "max": 225200
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 1727000,
+      "p95": 3484100,
+      "max": 9155000
+    },
+    "Physics.Simulate": {
+      "median": 0,
+      "p95": 300500,
+      "max": 1080500
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 215200,
+      "p95": 484200,
+      "max": 1036200
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 46300,
+      "p95": 106100,
+      "max": 528000
+    },
+    "BehaviourUpdate": {
+      "median": 173600,
+      "p95": 342700,
+      "max": 7637100
+    },
+    "LateBehaviourUpdate": {
+      "median": 1687900,
+      "p95": 2619000,
+      "max": 7061400
+    },
+    "ParticleSystem.Update": {
+      "median": 39200,
+      "p95": 75900,
+      "max": 400700
+    },
+    "GC.Collect": {
+      "median": 0,
+      "p95": 0,
+      "max": 3809300
+    }
+  },
+  "dodge-attack": {
+    "frames": 4079,
+    "avgFPS": 135.95782442295902,
+    "medianMs": 7.042200000000776,
+    "p95Ms": 10.031999999995378,
+    "p99Ms": 13.489400000025853,
+    "maxMs": 18.02729999999997,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6963700,
+      "p95": 10135000,
+      "max": 18739400
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 919000,
+      "p95": 1409000,
+      "max": 6508400
+    },
+    "GC Allocated In Frame": {
+      "median": 6542,
+      "p95": 7374,
+      "max": 13448
+    },
+    "Total Used Memory": {
+      "median": 352079208,
+      "p95": 353574010,
+      "max": 353750944
+    },
+    "Total Reserved Memory": {
+      "median": 748494952,
+      "p95": 748562536,
+      "max": 748562536
+    },
+    "Audio Used Memory": {
+      "median": 3405066,
+      "p95": 3405066,
+      "max": 3405474
+    },
+    "Draw Calls Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 93771,
+      "p95": 93869,
+      "max": 93919
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 18100,
+      "p95": 31000,
+      "max": 497300
+    },
+    "AudioManager.Update": {
+      "median": 48200,
+      "p95": 85800,
+      "max": 270400
+    },
+    "GPU Frame Time": {
+      "median": 588800,
+      "p95": 735232,
+      "max": 1768448
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3700,
+      "p95": 7200,
+      "max": 1606300
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 1617400,
+      "p95": 3521300,
+      "max": 11482400
+    },
+    "Physics.Simulate": {
+      "median": 0,
+      "p95": 329100,
+      "max": 943600
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 212800,
+      "p95": 487000,
+      "max": 961600
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 46000,
+      "p95": 105300,
+      "max": 393400
+    },
+    "BehaviourUpdate": {
+      "median": 182900,
+      "p95": 366300,
+      "max": 2048900
+    },
+    "LateBehaviourUpdate": {
+      "median": 1649100,
+      "p95": 5290600,
+      "max": 10841700
+    },
+    "ParticleSystem.Update": {
+      "median": 39700,
+      "p95": 75500,
+      "max": 417100
+    },
+    "GC.Collect": {
+      "median": 0,
+      "p95": 0,
+      "max": 2743400
+    }
+  },
+  "skeleton": {
+    "frames": 3994,
+    "avgFPS": 133.13486394048573,
+    "medianMs": 7.073549999986994,
+    "p95Ms": 11.17829999998321,
+    "p99Ms": 13.474500000000944,
+    "maxMs": 22.24780000000237,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6978500.0,
+      "p95": 11557500,
+      "max": 22210300
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 1284850.0,
+      "p95": 1793700,
+      "max": 2555500
+    },
+    "GC Allocated In Frame": {
+      "median": 6590.0,
+      "p95": 9308,
+      "max": 11284
+    },
+    "Total Used Memory": {
+      "median": 354068382.5,
+      "p95": 355549722,
+      "max": 355906058
+    },
+    "Total Reserved Memory": {
+      "median": 748936900.0,
+      "p95": 748936900,
+      "max": 748936900
+    },
+    "Audio Used Memory": {
+      "median": 3405146.0,
+      "p95": 3405962,
+      "max": 3619872
+    },
+    "Draw Calls Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 134105.0,
+      "p95": 135641,
+      "max": 135641
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 22700.0,
+      "p95": 38100,
+      "max": 203800
+    },
+    "AudioManager.Update": {
+      "median": 51300.0,
+      "p95": 92900,
+      "max": 273500
+    },
+    "GPU Frame Time": {
+      "median": 884736.0,
+      "p95": 1014783,
+      "max": 3037184
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3400.0,
+      "p95": 7400,
+      "max": 160200
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 1294850.0,
+      "p95": 3750900,
+      "max": 10184700
+    },
+    "Physics.Simulate": {
+      "median": 0.0,
+      "p95": 320600,
+      "max": 1078100
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 216500.0,
+      "p95": 510800,
+      "max": 1484600
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 43500.0,
+      "p95": 110100,
+      "max": 585500
+    },
+    "BehaviourUpdate": {
+      "median": 195850.0,
+      "p95": 398600,
+      "max": 1960300
+    },
+    "LateBehaviourUpdate": {
+      "median": 1813150.0,
+      "p95": 2954600,
+      "max": 6318700
+    },
+    "ParticleSystem.Update": {
+      "median": 39000.0,
+      "p95": 78400,
+      "max": 661300
+    },
+    "GC.Collect": {
+      "median": 0.0,
+      "p95": 0,
+      "max": 4112200
+    }
+  },
+  "enemies": {
+    "frames": 3977,
+    "avgFPS": 132.52654204728626,
+    "medianMs": 7.092499999998836,
+    "p95Ms": 11.268300000011777,
+    "p99Ms": 13.376299999976027,
+    "maxMs": 17.832300000009127,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 6983400,
+      "p95": 11543600,
+      "max": 18248400
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 1264700,
+      "p95": 1789200,
+      "max": 3073500
+    },
+    "GC Allocated In Frame": {
+      "median": 6626,
+      "p95": 9344,
+      "max": 14234
+    },
+    "Total Used Memory": {
+      "median": 354289263,
+      "p95": 355720418,
+      "max": 355976657
+    },
+    "Total Reserved Memory": {
+      "median": 749099240,
+      "p95": 749101900,
+      "max": 749169484
+    },
+    "Audio Used Memory": {
+      "median": 3405554,
+      "p95": 3405962,
+      "max": 3405962
+    },
+    "Draw Calls Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 137387,
+      "p95": 138923,
+      "max": 138925
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 25000,
+      "p95": 41800,
+      "max": 440300
+    },
+    "AudioManager.Update": {
+      "median": 52600,
+      "p95": 94600,
+      "max": 1041000
+    },
+    "GPU Frame Time": {
+      "median": 893952,
+      "p95": 1029120,
+      "max": 3085312
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3700,
+      "p95": 7300,
+      "max": 79400
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 1417100,
+      "p95": 3707500,
+      "max": 10732000
+    },
+    "Physics.Simulate": {
+      "median": 0,
+      "p95": 308700,
+      "max": 828700
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 221400,
+      "p95": 515500,
+      "max": 1306100
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 44200,
+      "p95": 112000,
+      "max": 810700
+    },
+    "BehaviourUpdate": {
+      "median": 192500,
+      "p95": 379100,
+      "max": 3502000
+    },
+    "LateBehaviourUpdate": {
+      "median": 1793800,
+      "p95": 3035700,
+      "max": 7761900
+    },
+    "ParticleSystem.Update": {
+      "median": 39100,
+      "p95": 77800,
+      "max": 524500
+    },
+    "GC.Collect": {
+      "median": 0,
+      "p95": 0,
+      "max": 4193100
+    }
+  },
+  "done": {
+    "frames": 1,
+    "avgFPS": 85.22170426355177,
+    "medianMs": 11.734100000012404,
+    "p95Ms": 11.734100000012404,
+    "p99Ms": 11.734100000012404,
+    "maxMs": 11.734100000012404,
+    "focusedFraction": 1.0,
+    "Main Thread": {
+      "median": 12765700,
+      "p95": 12765700,
+      "max": 12765700
+    },
+    "CPU Render Thread Frame Time": {
+      "median": 1471800,
+      "p95": 1471800,
+      "max": 1471800
+    },
+    "GC Allocated In Frame": {
+      "median": 6626,
+      "p95": 6626,
+      "max": 6626
+    },
+    "Total Used Memory": {
+      "median": 355121434,
+      "p95": 355121434,
+      "max": 355121434
+    },
+    "Total Reserved Memory": {
+      "median": 749101900,
+      "p95": 749101900,
+      "max": 749101900
+    },
+    "Audio Used Memory": {
+      "median": 3405146,
+      "p95": 3405146,
+      "max": 3405146
+    },
+    "Draw Calls Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Batches Count": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "Triangles Count": {
+      "median": 137389,
+      "p95": 137389,
+      "max": 137389
+    },
+    "AnimationClipPlayable.EvaluateClip": {
+      "median": 32900,
+      "p95": 32900,
+      "max": 32900
+    },
+    "AudioManager.Update": {
+      "median": 43100,
+      "p95": 43100,
+      "max": 43100
+    },
+    "GPU Frame Time": {
+      "median": 985088,
+      "p95": 985088,
+      "max": 985088
+    },
+    "Gfx.WaitForPresentOnGfxThread": {
+      "median": 3300,
+      "p95": 3300,
+      "max": 3300
+    },
+    "Gfx.WaitForRenderThread": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "WaitForTargetFPS": {
+      "median": 5330100,
+      "p95": 5330100,
+      "max": 5330100
+    },
+    "Physics.Simulate": {
+      "median": 279000,
+      "p95": 279000,
+      "max": 279000
+    },
+    "PreUpdate.AIUpdate": {
+      "median": 442300,
+      "p95": 442300,
+      "max": 442300
+    },
+    "PreLateUpdate.AIUpdatePostScript": {
+      "median": 73700,
+      "p95": 73700,
+      "max": 73700
+    },
+    "BehaviourUpdate": {
+      "median": 251600,
+      "p95": 251600,
+      "max": 251600
+    },
+    "LateBehaviourUpdate": {
+      "median": 2383900,
+      "p95": 2383900,
+      "max": 2383900
+    },
+    "ParticleSystem.Update": {
+      "median": 61000,
+      "p95": 61000,
+      "max": 61000
+    },
+    "GC.Collect": {
+      "median": 0,
+      "p95": 0,
+      "max": 0
+    }
+  }
+}

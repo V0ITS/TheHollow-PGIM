@@ -1,0 +1,564 @@
+{
+  "modified": [
+    "Assets/_Project/Editor/EnemyParryChecks.cs",
+    "Assets/_Project/Editor/HumanoidAnimationChecks.cs",
+    "Assets/_Project/Editor/Stage01Checks.cs",
+    "Assets/_Project/Prefabs/Enemies/ArcaneWisp.prefab",
+    "Assets/_Project/Prefabs/Enemies/LostSkeleton.prefab",
+    "Assets/_Project/Prefabs/Enemies/MireCrawler.prefab",
+    "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+    "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+    "Assets/_Project/Scripts/Combat/EncounterFeedback.cs",
+    ".planning/STATE.md",
+    "Docs/EXPO_PRESENTATION_ROADMAP.md",
+    "DEVELOPMENT_PROGRESS.md"
+  ],
+  "added": [
+    "Assets/_Project/Art/Monsters.meta",
+    "Assets/_Project/Art/Monsters/ArcaneWisp.meta",
+    "Assets/_Project/Art/Monsters/LastWarden.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler.meta",
+    "Assets/_Project/Art/Monsters/Unremembered.meta",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/ArcaneWisp_Weathered.mat",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/ArcaneWisp_Weathered.mat.meta",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/Atlas_Monsters.png",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/Atlas_Monsters.png.meta",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/Ghost_Skull.fbx",
+    "Assets/_Project/Art/Monsters/ArcaneWisp/Ghost_Skull.fbx.meta",
+    "Assets/_Project/Art/Monsters/LastWarden/Helmet1.fbx",
+    "Assets/_Project/Art/Monsters/LastWarden/Helmet1.fbx.meta",
+    "Assets/_Project/Art/Monsters/LastWarden/KnightCharacter.fbx",
+    "Assets/_Project/Art/Monsters/LastWarden/KnightCharacter.fbx.meta",
+    "Assets/_Project/Art/Monsters/LastWarden/LastWarden_Weathered.mat",
+    "Assets/_Project/Art/Monsters/LastWarden/LastWarden_Weathered.mat.meta",
+    "Assets/_Project/Art/Monsters/LastWarden/ShoulderPads.fbx",
+    "Assets/_Project/Art/Monsters/LastWarden/ShoulderPads.fbx.meta",
+    "Assets/_Project/Art/Monsters/LastWarden/Sword.fbx",
+    "Assets/_Project/Art/Monsters/LastWarden/Sword.fbx.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/LostSkeleton_Weathered.mat",
+    "Assets/_Project/Art/Monsters/LostSkeleton/LostSkeleton_Weathered.mat.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_General.fbx",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_General.fbx.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_MovementBasic.fbx",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_MovementBasic.fbx.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Blade.fbx",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Blade.fbx.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/skeleton_texture.png",
+    "Assets/_Project/Art/Monsters/LostSkeleton/skeleton_texture.png.meta",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Warrior.fbx",
+    "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Warrior.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Crawl.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Crawl.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Death.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Death.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Hit.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Hit.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Idle.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Idle.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Lunge.fbx",
+    "Assets/_Project/Art/Monsters/MireCrawler/Leech@Lunge.fbx.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/MireCrawler_Weathered.mat",
+    "Assets/_Project/Art/Monsters/MireCrawler/MireCrawler_Weathered.mat.meta",
+    "Assets/_Project/Art/Monsters/MireCrawler/T_Leech.png",
+    "Assets/_Project/Art/Monsters/MireCrawler/T_Leech.png.meta",
+    "Assets/_Project/Art/Monsters/Unremembered/Atlas_Monsters.png",
+    "Assets/_Project/Art/Monsters/Unremembered/Atlas_Monsters.png.meta",
+    "Assets/_Project/Art/Monsters/Unremembered/Demon.fbx",
+    "Assets/_Project/Art/Monsters/Unremembered/Demon.fbx.meta",
+    "Assets/_Project/Art/Monsters/Unremembered/Unremembered_Weathered.mat",
+    "Assets/_Project/Art/Monsters/Unremembered/Unremembered_Weathered.mat.meta",
+    "Assets/_Project/Editor/EnemyVisualChecks.cs",
+    "Assets/_Project/Editor/EnemyVisualChecks.cs.meta",
+    "Assets/_Project/Editor/EnemyVisualSetup.cs",
+    "Assets/_Project/Editor/EnemyVisualSetup.cs.meta",
+    "Assets/_Project/Scripts/Enemies/EnemyVisualAdapter.cs",
+    "Assets/_Project/Scripts/Enemies/EnemyVisualAdapter.cs.meta",
+    "Docs/PHASE12C2_ENEMY_VISUAL_OVERHAUL.md",
+    "Docs/Evidence/Phase12C2/baseline-result.json",
+    "Docs/Evidence/Phase12C2/binding-probes.tsv",
+    "Docs/Evidence/Phase12C2/Demon-attack.png",
+    "Docs/Evidence/Phase12C2/Demon-death.png",
+    "Docs/Evidence/Phase12C2/Demon-phase2.png",
+    "Docs/Evidence/Phase12C2/Demon-reset.png",
+    "Docs/Evidence/Phase12C2/Demon-windup.png",
+    "Docs/Evidence/Phase12C2/final-file-hashes.json",
+    "Docs/Evidence/Phase12C2/gate1-check-result.json",
+    "Docs/Evidence/Phase12C2/gate1-check.log",
+    "Docs/Evidence/Phase12C2/gate1-install-result.json",
+    "Docs/Evidence/Phase12C2/gate1-install.log",
+    "Docs/Evidence/Phase12C2/gate2-check-result.json",
+    "Docs/Evidence/Phase12C2/gate2-check-run2-result.json",
+    "Docs/Evidence/Phase12C2/gate2-check-run2.log",
+    "Docs/Evidence/Phase12C2/gate2-check.log",
+    "Docs/Evidence/Phase12C2/gate2-install-result.json",
+    "Docs/Evidence/Phase12C2/gate2-install.log",
+    "Docs/Evidence/Phase12C2/gate3-check-result.json",
+    "Docs/Evidence/Phase12C2/gate3-check.log",
+    "Docs/Evidence/Phase12C2/gate3-install-result.json",
+    "Docs/Evidence/Phase12C2/gate3-install.log",
+    "Docs/Evidence/Phase12C2/gate4-check-final-result.json",
+    "Docs/Evidence/Phase12C2/gate4-check-final.log",
+    "Docs/Evidence/Phase12C2/gate4-check-result.json",
+    "Docs/Evidence/Phase12C2/gate4-check-run2-result.json",
+    "Docs/Evidence/Phase12C2/gate4-check-run2.log",
+    "Docs/Evidence/Phase12C2/gate4-check.log",
+    "Docs/Evidence/Phase12C2/gate4-install-result.json",
+    "Docs/Evidence/Phase12C2/gate4-install-run2-result.json",
+    "Docs/Evidence/Phase12C2/gate4-install-run2.log",
+    "Docs/Evidence/Phase12C2/gate4-install.log",
+    "Docs/Evidence/Phase12C2/gate4-stage-regression-result.json",
+    "Docs/Evidence/Phase12C2/gate4-stage-regression.log",
+    "Docs/Evidence/Phase12C2/gate5-check-result.json",
+    "Docs/Evidence/Phase12C2/gate5-check.log",
+    "Docs/Evidence/Phase12C2/gate5-install-result.json",
+    "Docs/Evidence/Phase12C2/gate5-install.log",
+    "Docs/Evidence/Phase12C2/Ghost-attack.png",
+    "Docs/Evidence/Phase12C2/Ghost-death.png",
+    "Docs/Evidence/Phase12C2/Ghost-reset.png",
+    "Docs/Evidence/Phase12C2/Ghost-windup.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-backward.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-idle.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-jog.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-side-2.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-side-6.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-sword-1-impact.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-sword-2-impact.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-sword-3-impact.png",
+    "Docs/Evidence/Phase12C2/humanoid-runtime-walk.png",
+    "Docs/Evidence/Phase12C2/imports.tsv",
+    "Docs/Evidence/Phase12C2/integrated-final-result.json",
+    "Docs/Evidence/Phase12C2/integrated-final.log",
+    "Docs/Evidence/Phase12C2/integrated-run2-result.json",
+    "Docs/Evidence/Phase12C2/integrated-run2.log",
+    "Docs/Evidence/Phase12C2/integrated.log",
+    "Docs/Evidence/Phase12C2/integrity-manifest.json",
+    "Docs/Evidence/Phase12C2/knight-attachment-fix-result.json",
+    "Docs/Evidence/Phase12C2/knight-attachment-fix.log",
+    "Docs/Evidence/Phase12C2/Knight-attack.png",
+    "Docs/Evidence/Phase12C2/Knight-death.png",
+    "Docs/Evidence/Phase12C2/knight-fit-fix-result.json",
+    "Docs/Evidence/Phase12C2/knight-fit-fix.log",
+    "Docs/Evidence/Phase12C2/knight-geometry-result.json",
+    "Docs/Evidence/Phase12C2/knight-geometry-run2-result.json",
+    "Docs/Evidence/Phase12C2/knight-geometry-run2.log",
+    "Docs/Evidence/Phase12C2/knight-geometry.log",
+    "Docs/Evidence/Phase12C2/Knight-phase2.png",
+    "Docs/Evidence/Phase12C2/Knight-reset.png",
+    "Docs/Evidence/Phase12C2/Knight-windup.png",
+    "Docs/Evidence/Phase12C2/Leech-attack.png",
+    "Docs/Evidence/Phase12C2/Leech-death.png",
+    "Docs/Evidence/Phase12C2/Leech-reset.png",
+    "Docs/Evidence/Phase12C2/Leech-windup.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-backward.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-idle.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-jog.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-side-2.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-side-6.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-sword-1-impact.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-sword-2-impact.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-sword-3-impact.png",
+    "Docs/Evidence/Phase12C2/pre-routing-humanoid-runtime-walk.png",
+    "Docs/Evidence/Phase12C2/process-preflight.json",
+    "Docs/Evidence/Phase12C2/project-baseline.json",
+    "Docs/Evidence/Phase12C2/regression-CombatChecks-result.json",
+    "Docs/Evidence/Phase12C2/regression-CombatChecks.log",
+    "Docs/Evidence/Phase12C2/regression-DungeonPrototypeChecks-result.json",
+    "Docs/Evidence/Phase12C2/regression-DungeonPrototypeChecks.log",
+    "Docs/Evidence/Phase12C2/regression-EnemyParryChecks-result.json",
+    "Docs/Evidence/Phase12C2/regression-EnemyParryChecks.log",
+    "Docs/Evidence/Phase12C2/regression-PlayerMovementChecks-result.json",
+    "Docs/Evidence/Phase12C2/regression-PlayerMovementChecks.log",
+    "Docs/Evidence/Phase12C2/regression-SetupPlayModeCheck-result.json",
+    "Docs/Evidence/Phase12C2/regression-SetupPlayModeCheck.log",
+    "Docs/Evidence/Phase12C2/Skeleton-attack.png",
+    "Docs/Evidence/Phase12C2/Skeleton-death.png",
+    "Docs/Evidence/Phase12C2/Skeleton-reset.png",
+    "Docs/Evidence/Phase12C2/Skeleton-windup.png",
+    "Docs/Evidence/Phase12C2/source-baseline.json",
+    "Docs/Evidence/Phase12C2/AuditTools/baseline.ps1",
+    "Docs/Evidence/Phase12C2/AuditTools/integrity.py",
+    "Docs/Evidence/Phase12C2/AuditTools/run.ps1"
+  ],
+  "deleted": [],
+  "existingGUIDChanges": [],
+  "projectBaselineCount": 766,
+  "externalCount": 1334,
+  "externalMismatches": [],
+  "externalAdded": [],
+  "protectedFiles": 203,
+  "protectedMismatches": [],
+  "yamlGameplayViolations": [],
+  "yaml": [
+    {
+      "path": "Assets/_Project/Prefabs/Enemies/ArcaneWisp.prefab",
+      "originalObjects": 18,
+      "newObjects": 107,
+      "changes": [
+        {
+          "fileID": "897854022043926416",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "5382863993643401154",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "8300911686986235295",
+          "kind": "GameObject:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "3639343359292039414",
+          "kind": "Transform:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1606910324243596783",
+          "kind": "MonoBehaviour:",
+          "visualOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Enemies/LostSkeleton.prefab",
+      "originalObjects": 42,
+      "newObjects": 91,
+      "changes": [
+        {
+          "fileID": "1894971217996911105",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "5340398594158132478",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "5426938398772685647",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "5161609337401163747",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "5323462738675634764",
+          "kind": "GameObject:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "750863843945768702",
+          "kind": "Transform:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "6527489839618334759",
+          "kind": "MonoBehaviour:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "8398480254738289099",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "6303521981759848286",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "3593566282042321609",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "7628809375211570471",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Enemies/MireCrawler.prefab",
+      "originalObjects": 30,
+      "newObjects": 63,
+      "changes": [
+        {
+          "fileID": "8053675687828628461",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "2700172823028728728",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "8730884111476327980",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "2511772849369330814",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "7028823366319402852",
+          "kind": "GameObject:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "8793537120505148849",
+          "kind": "Transform:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1963326288197410704",
+          "kind": "MonoBehaviour:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "3211582140863209263",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "originalObjects": 493,
+      "newObjects": 113,
+      "changes": [
+        {
+          "fileID": "241259360",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "254736590",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "370097194",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "727518442",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "790778355",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "956871807",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1011675914",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1146915801",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1644683144",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1970068838",
+          "kind": "GameObject:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "1970068840",
+          "kind": "Transform:",
+          "visualOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "originalObjects": 511,
+      "newObjects": 130,
+      "changes": [
+        {
+          "fileID": "514062111",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "691713094",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "841493169",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "924526700",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "963320215",
+          "kind": "MeshRenderer:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "2035136225",
+          "kind": "GameObject:",
+          "visualOnly": true
+        },
+        {
+          "fileID": "2035136227",
+          "kind": "Transform:",
+          "visualOnly": true
+        }
+      ]
+    }
+  ],
+  "imports": [
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Anims/Leech@Crawl.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech@Crawl.fbx",
+      "sha256": "8D718C159DD429638C9D4002FB0A6C1FE462B9BE5D07061D2F61CA18A052B174",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Anims/Leech@Death.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech@Death.fbx",
+      "sha256": "A405AF896B857AEAAB041A3C92805D7DB835062B650D8B51741EB72D4863D21E",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Anims/Leech@Hit.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech@Hit.fbx",
+      "sha256": "FFA3CD44DFBD158469A2C359250BED39A6FBDBD7ED0439FC7AEB09A667BD030F",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Anims/Leech@Idle.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech@Idle.fbx",
+      "sha256": "A67D75C0631EE056F0FE7A7A10D3917BDF6F15CC57A6922694D7AE589E07E21C",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Anims/Leech@Lunge.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech@Lunge.fbx",
+      "sha256": "3BF524907687807653A91302A20BC3186F047BF7252430B4D498A9A18BC83A62",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Models/Leech.fbx",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/Leech.fbx",
+      "sha256": "0BAAA6D20D26DD694F9ACCFADB3BDAE8E5FE09C723E1874C1EE96E6BB88C024E",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Beasts/Textures/T_Leech.png",
+      "destination": "Assets/_Project/Art/Monsters/MireCrawler/T_Leech.png",
+      "sha256": "7624782187C0FE1CD7C1DC6E8BC451B29516F55F132E036A6ACD4FC748186E12",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/Animations/fbx/Rig_Medium/Rig_Medium_General.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_General.fbx",
+      "sha256": "0A3420D6CBBF00694E625D84E55C2AFBF0A7284C4280C46642F62F066DBD3950",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/Animations/fbx/Rig_Medium/Rig_Medium_MovementBasic.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LostSkeleton/Rig_Medium_MovementBasic.fbx",
+      "sha256": "6B0339D304A07D87AC0A02028D1822078E581924EDDF9C7C7F2049132AD89EC4",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/fbx(unity)/Skeleton_Blade.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Blade.fbx",
+      "sha256": "F73947192AFCF6F210622BE5A1915837382A34217D052B9181F777474ACD6D15",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/fbx/Skeleton_Warrior.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LostSkeleton/Skeleton_Warrior.fbx",
+      "sha256": "C542C9AD95051F004F73C0804877EF114FC89A82210D98C1EB3AC40ED74E1FAA",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/fbx/skeleton_texture.png",
+      "destination": "Assets/_Project/Art/Monsters/LostSkeleton/skeleton_texture.png",
+      "sha256": "15741A25C53E04FA9BF3BEAC3BC0DE442359404B1FF9BE863B892CB551AD3657",
+      "identical": true
+    },
+    {
+      "source": "Knight by @Quaternius-20261026T005218Z-1-001/Knight by @Quaternius/FBX/Helmet1.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LastWarden/Helmet1.fbx",
+      "sha256": "7F1F247B0F596D3673A9C1DB46EE25C4700659CC3D938BF0F1E0741889543372",
+      "identical": true
+    },
+    {
+      "source": "Knight by @Quaternius-20261026T005218Z-1-001/Knight by @Quaternius/FBX/KnightCharacter.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LastWarden/KnightCharacter.fbx",
+      "sha256": "41F2616FB4A42F9D35E242BBED1450EDEDC7537DEF4BF38CBB11B4E54FF2BF21",
+      "identical": true
+    },
+    {
+      "source": "Knight by @Quaternius-20261026T005218Z-1-001/Knight by @Quaternius/FBX/ShoulderPads.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LastWarden/ShoulderPads.fbx",
+      "sha256": "E294173F3598E9E909B4CF0EC816021E5F434AEA5717EC5AD194A06A661650A1",
+      "identical": true
+    },
+    {
+      "source": "Knight by @Quaternius-20261026T005218Z-1-001/Knight by @Quaternius/FBX/Sword.fbx",
+      "destination": "Assets/_Project/Art/Monsters/LastWarden/Sword.fbx",
+      "sha256": "6318F52DD847CC9C5CA4136A92ACC08FE38276261A0ADE8A1ADA42D9BA88F0EA",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Atlas_Monsters.png",
+      "destination": "Assets/_Project/Art/Monsters/ArcaneWisp/Atlas_Monsters.png",
+      "sha256": "B970ED1359CE749FD81A8395D58FF5F3044D843213E17FB94B97892D417C0AF9",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Atlas_Monsters.png",
+      "destination": "Assets/_Project/Art/Monsters/Unremembered/Atlas_Monsters.png",
+      "sha256": "B970ED1359CE749FD81A8395D58FF5F3044D843213E17FB94B97892D417C0AF9",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Big/FBX/Demon.fbx",
+      "destination": "Assets/_Project/Art/Monsters/Unremembered/Demon.fbx",
+      "sha256": "88CA081ED981E44E79DC9BB0CCCA58759848F70B300E4893C3A7A34A3EE4D5AF",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Flying/FBX/Ghost_Skull.fbx",
+      "destination": "Assets/_Project/Art/Monsters/ArcaneWisp/Ghost_Skull.fbx",
+      "sha256": "1F0C4BED4489AEF8927668E3FD7F63827DC3C99EC413694A62C8F12485D4F936",
+      "identical": true
+    }
+  ],
+  "restoredPriorGeneratedCaptures": []
+}

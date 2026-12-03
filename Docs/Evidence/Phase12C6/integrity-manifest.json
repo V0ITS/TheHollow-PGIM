@@ -1,0 +1,736 @@
+{
+  "modified": [
+    "Assets/_Project/Editor/AtmosphereAudit.cs",
+    "Assets/_Project/Editor/AtmosphereChecks.cs",
+    "Assets/_Project/Editor/CoreAcceptanceChecks.cs",
+    "Assets/_Project/Editor/LivingDungeonChecks.cs",
+    "Assets/_Project/Editor/Stage01Checks.cs",
+    "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+    "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+    "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+    "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+    "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+    "Assets/_Project/Scripts/Stage/StageTravel.cs",
+    "Docs/EXPO_PRESENTATION_ROADMAP.md",
+    ".planning/STATE.md",
+    "DEVELOPMENT_PROGRESS.md"
+  ],
+  "added": [
+    "Assets/_Project/Art/ConnectedWorld12C6.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/ArchiveMasonry.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/ArchiveMasonry.mat.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/CoreMasonry.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/CoreMasonry.mat.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/FloodworksMasonry.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/FloodworksMasonry.mat.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/FortressMasonry.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/FortressMasonry.mat.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/InlaidVerdigris.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/InlaidVerdigris.mat.meta",
+    "Assets/_Project/Art/ConnectedWorld12C6/SanctumMasonry.mat",
+    "Assets/_Project/Art/ConnectedWorld12C6/SanctumMasonry.mat.meta",
+    "Assets/_Project/Editor/ConnectedWorldChecks.cs",
+    "Assets/_Project/Editor/ConnectedWorldChecks.cs.meta",
+    "Assets/_Project/Editor/ConnectedWorldSetup.cs",
+    "Assets/_Project/Editor/ConnectedWorldSetup.cs.meta",
+    "Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs",
+    "Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs.meta",
+    "Docs/PHASE12C6_CONNECTED_WORLD.md",
+    "Docs/Evidence/Phase12C6/12C5-verified-results.json",
+    "Docs/Evidence/Phase12C6/AbyssalHorror-attack.png",
+    "Docs/Evidence/Phase12C6/AbyssalHorror-death.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage1-entry.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage1-exit.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage1-landmark.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage2-entry.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage2-exit.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage2-landmark.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage3-entry.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage3-exit.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage3-landmark.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage4-entry.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage4-exit.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage4-landmark.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage5-entry.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage5-exit.png",
+    "Docs/Evidence/Phase12C6/after-boundary-stage5-landmark.png",
+    "Docs/Evidence/Phase12C6/after-stage1-combat.png",
+    "Docs/Evidence/Phase12C6/after-stage1-corridor.png",
+    "Docs/Evidence/Phase12C6/after-stage1-room.png",
+    "Docs/Evidence/Phase12C6/after-stage2-combat.png",
+    "Docs/Evidence/Phase12C6/after-stage2-corridor.png",
+    "Docs/Evidence/Phase12C6/after-stage2-room.png",
+    "Docs/Evidence/Phase12C6/after-stage3-combat.png",
+    "Docs/Evidence/Phase12C6/after-stage3-corridor.png",
+    "Docs/Evidence/Phase12C6/after-stage3-projectile.png",
+    "Docs/Evidence/Phase12C6/after-stage3-room.png",
+    "Docs/Evidence/Phase12C6/after-stage4-boss-arena.png",
+    "Docs/Evidence/Phase12C6/after-stage4-combat.png",
+    "Docs/Evidence/Phase12C6/after-stage4-corridor.png",
+    "Docs/Evidence/Phase12C6/after-stage4-room.png",
+    "Docs/Evidence/Phase12C6/after-stage5-boss-arena.png",
+    "Docs/Evidence/Phase12C6/after-stage5-combat.png",
+    "Docs/Evidence/Phase12C6/after-stage5-corridor.png",
+    "Docs/Evidence/Phase12C6/after-stage5-room.png",
+    "Docs/Evidence/Phase12C6/ArcaneGuardian-attack.png",
+    "Docs/Evidence/Phase12C6/ArcaneGuardian-death.png",
+    "Docs/Evidence/Phase12C6/baseline-captures-result.json",
+    "Docs/Evidence/Phase12C6/baseline-captures.log",
+    "Docs/Evidence/Phase12C6/baseline-result.json",
+    "Docs/Evidence/Phase12C6/baseline.py",
+    "Docs/Evidence/Phase12C6/before-boundary-stage1-entry.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage1-exit.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage1-landmark.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage2-entry.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage2-exit.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage2-landmark.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage3-entry.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage3-exit.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage3-landmark.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage4-entry.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage4-exit.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage4-landmark.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage5-entry.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage5-exit.png",
+    "Docs/Evidence/Phase12C6/before-boundary-stage5-landmark.png",
+    "Docs/Evidence/Phase12C6/binding-probes.tsv",
+    "Docs/Evidence/Phase12C6/boundary-comparison.jpg",
+    "Docs/Evidence/Phase12C6/captures.tsv",
+    "Docs/Evidence/Phase12C6/CorruptedKnight-attack.png",
+    "Docs/Evidence/Phase12C6/CorruptedKnight-death.png",
+    "Docs/Evidence/Phase12C6/CursedSpirit-attack.png",
+    "Docs/Evidence/Phase12C6/CursedSpirit-death.png",
+    "Docs/Evidence/Phase12C6/Demon-attack.png",
+    "Docs/Evidence/Phase12C6/Demon-death.png",
+    "Docs/Evidence/Phase12C6/Demon-phase2.png",
+    "Docs/Evidence/Phase12C6/Demon-reset.png",
+    "Docs/Evidence/Phase12C6/Demon-windup.png",
+    "Docs/Evidence/Phase12C6/external-baseline.json",
+    "Docs/Evidence/Phase12C6/final-file-hashes.json",
+    "Docs/Evidence/Phase12C6/gate1-final-result.json",
+    "Docs/Evidence/Phase12C6/gate1-final.log",
+    "Docs/Evidence/Phase12C6/gate1-installation.tsv",
+    "Docs/Evidence/Phase12C6/gate1-refined-result.json",
+    "Docs/Evidence/Phase12C6/gate1-refined.log",
+    "Docs/Evidence/Phase12C6/gate1-result.json",
+    "Docs/Evidence/Phase12C6/gate1.log",
+    "Docs/Evidence/Phase12C6/gate2-installation.tsv",
+    "Docs/Evidence/Phase12C6/gate2-result.json",
+    "Docs/Evidence/Phase12C6/gate2.log",
+    "Docs/Evidence/Phase12C6/gate3-installation.tsv",
+    "Docs/Evidence/Phase12C6/gate3-result.json",
+    "Docs/Evidence/Phase12C6/gate3.log",
+    "Docs/Evidence/Phase12C6/gate4-installation.tsv",
+    "Docs/Evidence/Phase12C6/gate4-result.json",
+    "Docs/Evidence/Phase12C6/gate4.log",
+    "Docs/Evidence/Phase12C6/gate5-installation.tsv",
+    "Docs/Evidence/Phase12C6/gate5-result.json",
+    "Docs/Evidence/Phase12C6/gate5.log",
+    "Docs/Evidence/Phase12C6/Ghost-attack.png",
+    "Docs/Evidence/Phase12C6/Ghost-death.png",
+    "Docs/Evidence/Phase12C6/Ghost-reset.png",
+    "Docs/Evidence/Phase12C6/Ghost-windup.png",
+    "Docs/Evidence/Phase12C6/GiantSpider-attack.png",
+    "Docs/Evidence/Phase12C6/GiantSpider-death.png",
+    "Docs/Evidence/Phase12C6/HollowShade-attack.png",
+    "Docs/Evidence/Phase12C6/HollowShade-death.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-backward.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-idle.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-jog.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-side-2.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-side-6.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-sword-1-impact.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-sword-2-impact.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-sword-3-impact.png",
+    "Docs/Evidence/Phase12C6/humanoid-runtime-walk.png",
+    "Docs/Evidence/Phase12C6/install1-result.json",
+    "Docs/Evidence/Phase12C6/install1.log",
+    "Docs/Evidence/Phase12C6/install2-result.json",
+    "Docs/Evidence/Phase12C6/install2.log",
+    "Docs/Evidence/Phase12C6/install3-result.json",
+    "Docs/Evidence/Phase12C6/install3.log",
+    "Docs/Evidence/Phase12C6/install4-result.json",
+    "Docs/Evidence/Phase12C6/install4.log",
+    "Docs/Evidence/Phase12C6/install5-result.json",
+    "Docs/Evidence/Phase12C6/install5.log",
+    "Docs/Evidence/Phase12C6/integrated-final-result.json",
+    "Docs/Evidence/Phase12C6/integrated-final.log",
+    "Docs/Evidence/Phase12C6/integrated-result.json",
+    "Docs/Evidence/Phase12C6/integrated.log",
+    "Docs/Evidence/Phase12C6/integrity-manifest.json",
+    "Docs/Evidence/Phase12C6/integrity.py",
+    "Docs/Evidence/Phase12C6/Knight-attack.png",
+    "Docs/Evidence/Phase12C6/Knight-death.png",
+    "Docs/Evidence/Phase12C6/Knight-phase2.png",
+    "Docs/Evidence/Phase12C6/Knight-reset.png",
+    "Docs/Evidence/Phase12C6/Knight-windup.png",
+    "Docs/Evidence/Phase12C6/label-audit.tsv",
+    "Docs/Evidence/Phase12C6/Leech-attack.png",
+    "Docs/Evidence/Phase12C6/Leech-death.png",
+    "Docs/Evidence/Phase12C6/Leech-reset.png",
+    "Docs/Evidence/Phase12C6/Leech-windup.png",
+    "Docs/Evidence/Phase12C6/live-scene-preflight.tsv",
+    "Docs/Evidence/Phase12C6/marker-audit.tsv",
+    "Docs/Evidence/Phase12C6/preflight-result.json",
+    "Docs/Evidence/Phase12C6/preflight.log",
+    "Docs/Evidence/Phase12C6/process-final.json",
+    "Docs/Evidence/Phase12C6/project-baseline.json",
+    "Docs/Evidence/Phase12C6/refine-pair1-result.json",
+    "Docs/Evidence/Phase12C6/refine-pair1.log",
+    "Docs/Evidence/Phase12C6/regression-CombatChecks-result.json",
+    "Docs/Evidence/Phase12C6/regression-CombatChecks.log",
+    "Docs/Evidence/Phase12C6/regression-DungeonPrototypeChecks-result.json",
+    "Docs/Evidence/Phase12C6/regression-DungeonPrototypeChecks.log",
+    "Docs/Evidence/Phase12C6/regression-EnemyParryChecks-result.json",
+    "Docs/Evidence/Phase12C6/regression-EnemyParryChecks.log",
+    "Docs/Evidence/Phase12C6/regression-PlayerMovementChecks-result.json",
+    "Docs/Evidence/Phase12C6/regression-PlayerMovementChecks.log",
+    "Docs/Evidence/Phase12C6/regression-SetupPlayModeCheck-result.json",
+    "Docs/Evidence/Phase12C6/regression-SetupPlayModeCheck.log",
+    "Docs/Evidence/Phase12C6/repair-arch-result.json",
+    "Docs/Evidence/Phase12C6/repair-arch.log",
+    "Docs/Evidence/Phase12C6/run.ps1",
+    "Docs/Evidence/Phase12C6/scene-summary.json",
+    "Docs/Evidence/Phase12C6/Skeleton-attack.png",
+    "Docs/Evidence/Phase12C6/Skeleton-death.png",
+    "Docs/Evidence/Phase12C6/Skeleton-reset.png",
+    "Docs/Evidence/Phase12C6/Skeleton-windup.png",
+    "Docs/Evidence/Phase12C6/SkeletonArcher-attack.png",
+    "Docs/Evidence/Phase12C6/SkeletonArcher-death.png",
+    "Docs/Evidence/Phase12C6/SkeletonKnight-attack.png",
+    "Docs/Evidence/Phase12C6/SkeletonKnight-death.png",
+    "Docs/Evidence/Phase12C6/stage1-room0.png",
+    "Docs/Evidence/Phase12C6/stage1-room1.png",
+    "Docs/Evidence/Phase12C6/stage1-room2.png",
+    "Docs/Evidence/Phase12C6/stage1-room3.png",
+    "Docs/Evidence/Phase12C6/stage1-room4.png",
+    "Docs/Evidence/Phase12C6/stage1-room5.png",
+    "Docs/Evidence/Phase12C6/stage2-room0.png",
+    "Docs/Evidence/Phase12C6/stage2-room1.png",
+    "Docs/Evidence/Phase12C6/stage2-room2.png",
+    "Docs/Evidence/Phase12C6/stage2-room3.png",
+    "Docs/Evidence/Phase12C6/stage2-room4.png",
+    "Docs/Evidence/Phase12C6/stage3-room0.png",
+    "Docs/Evidence/Phase12C6/stage3-room1.png",
+    "Docs/Evidence/Phase12C6/stage3-room2.png",
+    "Docs/Evidence/Phase12C6/stage3-room3.png",
+    "Docs/Evidence/Phase12C6/stage3-room4.png",
+    "Docs/Evidence/Phase12C6/stage3-room5.png",
+    "Docs/Evidence/Phase12C6/stage4-room0.png",
+    "Docs/Evidence/Phase12C6/stage4-room1.png",
+    "Docs/Evidence/Phase12C6/stage4-room2.png",
+    "Docs/Evidence/Phase12C6/stage4-room3.png",
+    "Docs/Evidence/Phase12C6/stage5-room0.png",
+    "Docs/Evidence/Phase12C6/stage5-room1.png",
+    "Docs/Evidence/Phase12C6/stage5-room2.png",
+    "Docs/Evidence/Phase12C6/stage5-room3.png"
+  ],
+  "deleted": [],
+  "existingGUIDChanges": [],
+  "protectedFiles": 1476,
+  "protectedMismatches": [],
+  "externalFiles": 5219,
+  "externalMismatches": [],
+  "externalAdded": [],
+  "gameplayYamlViolations": [],
+  "scenePresentationChanges": [
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "64829290",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "138088993",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "199229883",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "843410313",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1169415467",
+      "type": "MonoBehaviour:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1339994242",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1623132069",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1662691797",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1869026833",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1980713104",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "11082826",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "279383607",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "441413029",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "443387556",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "485210159",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "722503023",
+      "type": "MonoBehaviour:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "882604733",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1059911559",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1122264475",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1297168561",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1350249281",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1584380832",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1734427949",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1935652352",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1936443879",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2130988473",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "71106103",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "83180808",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "100328724",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "153848430",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "244444245",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "325643404",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "526945342",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "612509266",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "993098799",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1078904090",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1122264475",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1546764492",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1574804203",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1630043504",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1655698334",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1710727309",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1935652352",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2053562184",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2134611612",
+      "type": "MonoBehaviour:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "83180808",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "479560633",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "723749076",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "742559092",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1059911559",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1122264475",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1347808518",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1574804203",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1585808726",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1606779203",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1716038214",
+      "type": "MonoBehaviour:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1717174007",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1761454365",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1935652352",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1936443879",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "311345366",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "325694369",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "479892226",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "636911765",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "678436749",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "893668163",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "900780628",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "916419016",
+      "type": "MonoBehaviour:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1046715799",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1062001755",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1329003468",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1495407970",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1553056664",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1615393970",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1625444697",
+      "type": "TextMesh:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1747367990",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1895933438",
+      "type": "MeshRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    }
+  ],
+  "newSceneRecordTypes": {
+    "PrefabInstance:": 110,
+    "Transform:": 128,
+    "MeshRenderer:": 88,
+    "GameObject:": 18
+  }
+}

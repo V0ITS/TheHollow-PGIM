@@ -1,0 +1,95 @@
+Mono path[0] = 'D:/the hollow/Builds/Phase20B2QA/TheHollowBelow_Phase20B2QA_Data/Managed'
+Mono config path = 'D:/the hollow/Builds/Phase20B2QA/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 2 interfaces on host : 0) 192.168.56.1 1) 172.20.9.247
+Player connection [9036]  Target information:
+
+Player connection [9036]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 1120398814 [EditorId] 2506167342 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [9036]  * "[IP] 172.20.9.247 [Port] 55000 [Flags] 2 [Guid] 1120398814 [EditorId] 2506167342 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [9036] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/the hollow/Builds/Phase20B2QA/TheHollowBelow_Phase20B2QA_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:   NVIDIA
+    VRAM:     5936 MB
+    Driver:   31.0.15.4618
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.016 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+UnloadTime: 1.411000 ms
+MENU20 startup scene=Assets/_Project/UI/MainMenu.unity menu=Home
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+TheHollowBelow.UI.MainMenuQAProbe/<Tests>d__18:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:79)
+TheHollowBelow.UI.MainMenuQAProbe/<Start>d__12:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:50)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+Direct3D: detected that IDXGISwapChain::GetFrameStatistics is broken (it does not return proper timestamps). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+MENU20 credits page=Credits pages=4 screen=1280x720 pointer=(300.00, 255.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+TheHollowBelow.UI.MainMenuQAProbe/<Tests>d__18:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:114)
+TheHollowBelow.UI.MainMenuQAProbe/<Start>d__12:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:50)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.972400 ms
+Unloading 11 unused Assets / (Unknown). Loaded Objects now: 4014.
+Memory consumption went from 152.2 MB to 152.2 MB.
+Total: 7.174100 ms (FindLiveObjects: 0.367800 ms CreateObjectMapping: 0.038100 ms MarkObjects: 6.350400 ms  DeleteObjects: 0.363100 ms)
+
+HOLLOW_20_MENU_QA_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+TheHollowBelow.UI.MainMenuQAProbe:Finish (bool) (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:136)
+TheHollowBelow.UI.MainMenuQAProbe/<Start>d__12:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/UI/MainMenuQAProbe.cs:54)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794843252821,"processId":13616,"allocatedMemory":50200,"memoryLabels":[{"Default":3832},{"Thread":768},{"Manager":15478},{"GfxDevice":72},{"GfxThread":2304},{"Serialization":17208},{"Input":2440},{"BaseObject":4512},{"String":455},{"PoolAlloc":192},{"ScriptManager":5696},{"CodeReload":440},{"CloudService":144},{"VR":1928},{"Video":144},{"NativeArray":900},{"Subsystems":96},{"Gui":343},{"CoreBusinessMetrics":128}]}

@@ -1,0 +1,14 @@
+{
+  "label": "stage15-fixed-2",
+  "events": [],
+  "timeBasis": "Cumulative wall time since observer measurement start, not exact UTC. Original recorder may lag wall interval by a frame: inspect neighbors.",
+  "gaps": [
+    "No CPU scheduler/context-switch stack trace",
+    "No per-call Physics query timing",
+    "AI loop does not isolate EnemyBrain or NavMesh requests",
+    "No exact asset-load or VFX/audio event timestamps",
+    "Original132/110ms capture has no thermal/power telemetry",
+    "GPU marker0 is unavailable, not proof GPU was idle",
+    "No timestamped Present/driver/DPC trace; OS scheduling vs CPU work unresolved"
+  ]
+}

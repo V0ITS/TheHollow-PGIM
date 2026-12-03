@@ -1,0 +1,142 @@
+{
+  "status": "INVALID",
+  "reasons": [
+    "initial_foreground_controls_absent",
+    "minimize_not_observed",
+    "restore_controls_absent",
+    "active_sample_window_not_verified",
+    "Unity_initial_focus_not_verified",
+    "runtime_output_incomplete_or_failed"
+  ],
+  "mode": "focus",
+  "wrapperExit": 2,
+  "playerExit": 1,
+  "termination": "ABORT_INVALID_FOREGROUND",
+  "error": null,
+  "seconds": 29.228492299997015,
+  "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "sourceFingerprintAfter": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "events": [
+    {
+      "event": "countersReady",
+      "utc": "2026-11-15T01:26:29.212814+00:00",
+      "unixSeconds": 1794705989.2128146,
+      "seconds": 10.227078800002346,
+      "mtimeUnix": 1794705989.0415916,
+      "note": "Not sample-active handshake:10s realtime warmup follows; must verify post-hoc using frames"
+    },
+    {
+      "event": "foregroundRequest",
+      "utc": "2026-11-15T01:26:42.209147+00:00",
+      "unixSeconds": 1794706002.2091475,
+      "seconds": 23.222995499992976,
+      "returned": false,
+      "before": {
+        "utc": "2026-11-15T01:26:42.206631+00:00",
+        "unixSeconds": 1794706002.2066317,
+        "pid": 28108,
+        "alive": true,
+        "windows": [
+          {
+            "hwnd": 7277784,
+            "class": "UnityWndClass",
+            "tid": 28904,
+            "visible": true
+          },
+          {
+            "hwnd": 19007904,
+            "class": "IME",
+            "tid": 28904,
+            "visible": false
+          },
+          {
+            "hwnd": 4394206,
+            "class": "MSCTFIME UI",
+            "tid": 28904,
+            "visible": false
+          }
+        ],
+        "ownedWindows": 1,
+        "hwnd": 7277784,
+        "foregroundHwnd": 1312894,
+        "foregroundPid": 8424,
+        "foregroundTid": 21576,
+        "visible": true,
+        "iconic": false,
+        "hung": false,
+        "responsive": true,
+        "responseError": 0,
+        "cpuSeconds": 40.0625,
+        "processCreationUnix": 1794705978.9661674,
+        "seconds": 23.211109700001543
+      }
+    },
+    {
+      "event": "externalTermination",
+      "utc": "2026-11-15T01:26:46.313141+00:00",
+      "unixSeconds": 1794706006.313142,
+      "seconds": 27.326709799992386,
+      "reason": "ABORT_INVALID_FOREGROUND",
+      "before": {
+        "utc": "2026-11-15T01:26:46.312126+00:00",
+        "unixSeconds": 1794706006.3121262,
+        "pid": 28108,
+        "alive": true,
+        "windows": [
+          {
+            "hwnd": 7277784,
+            "class": "UnityWndClass",
+            "tid": 28904,
+            "visible": true
+          },
+          {
+            "hwnd": 19007904,
+            "class": "IME",
+            "tid": 28904,
+            "visible": false
+          },
+          {
+            "hwnd": 4394206,
+            "class": "MSCTFIME UI",
+            "tid": 28904,
+            "visible": false
+          }
+        ],
+        "ownedWindows": 1,
+        "hwnd": 7277784,
+        "foregroundHwnd": 1312894,
+        "foregroundPid": 8424,
+        "foregroundTid": 21576,
+        "visible": true,
+        "iconic": false,
+        "hung": false,
+        "responsive": true,
+        "responseError": 0,
+        "cpuSeconds": 50.796875,
+        "processCreationUnix": 1794705978.9661674
+      }
+    },
+    {
+      "event": "processExit",
+      "utc": "2026-11-15T01:26:46.531860+00:00",
+      "unixSeconds": 1794706006.5318606,
+      "seconds": 27.54609459999483,
+      "exit": 1
+    }
+  ],
+  "samples": 96,
+  "journeyChecks": [],
+  "summary": null,
+  "timing": {},
+  "limitations": [
+    "No historical cause inferred from repeat",
+    "WM_NULL response is message-loop responsiveness, not proof of gameplay progress",
+    "No native stacks/ETW, Unity callbacks or live timeScale; no external suspension attribution",
+    "Focus and occlusion change together; polling250ms, response timeout150ms"
+  ],
+  "hashes": {
+    "Docs/Evidence/Phase19/191-focus-01/available-counters.tsv": "385e0e4c1dbe7499b5a0944e537dfe2b9aa9a25960df7370815f8f0716f9f2de",
+    "Docs/Evidence/Phase19/191-focus-01/external.jsonl": "da7174ddce232674e64751263e9a48f3130ccb8cde22321cf8e1818cf79f41a0",
+    "Docs/Evidence/Phase19/191-focus-01/Player.log": "99bdd4297ee8d2261836d6f7365580cfb685a56b3fd3ac67b8b85b2079d11633"
+  }
+}

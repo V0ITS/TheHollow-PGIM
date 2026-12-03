@@ -1,0 +1,170 @@
+path	line	source
+Assets/_Project/Editor/AnimationChecks.cs	46	var load=SceneManager.LoadSceneAsync(path); while(!load.isDone)yield return null;
+Assets/_Project/Editor/AnimationChecks.cs	50	var op=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath); while(!op.isDone)yield return null;
+Assets/_Project/Editor/AtmosphereAudit.cs	36	text.AppendLine(scene.name+"\t"+t.name+"\t"+c.GetType().Name+"\t"+t.position+"\t"+detail);
+Assets/_Project/Editor/AtmosphereChecks.cs	32	Time.timeScale=1;var load=EditorSceneManager.LoadSceneAsyncInPlayMode(EnemyVarietySetup.Scenes[stage-1],new LoadSceneParameters(LoadSceneMode.Single));while(!load.isDone)yield return null;
+Assets/_Project/Editor/AtmosphereChecks.cs	72	load=EditorSceneManager.LoadSceneAsyncInPlayMode(EnemyVarietySetup.Scenes[stage-1],new LoadSceneParameters(LoadSceneMode.Single));while(!load.isDone)yield return null;
+Assets/_Project/Editor/AtmosphereSetup.cs	89	var particleMat=new Material(AssetDatabase.LoadAssetAtPath<Material>(LivingDungeonSetup.Art+"/Motes.mat"));particleMat.name="SoftMotesStage"+stage;particleMat.SetTexture("_BaseMap",Texture("SoftParticle",true));AssetDatabase.CreateAsset(particleMat,Art+"/"+particleMat.name+".mat");
+Assets/_Project/Editor/AtmosphereSetup.cs	127	return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+Assets/_Project/Editor/CombatTestSceneGenerator.cs	24	var ethan = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab");
+Assets/_Project/Editor/CombatTestSceneGenerator.cs	25	if (ethan == null || AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot + "/StoneFloor.prefab") == null)
+Assets/_Project/Editor/CombatTestSceneGenerator.cs	64	var dummyPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(DummyPath);
+Assets/_Project/Editor/CombatTestSceneGenerator.cs	88	private static Material Material(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot + "/" + name + ".mat");
+Assets/_Project/Editor/CombatTestSceneGenerator.cs	97	var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot + "/" + name + ".prefab");
+Assets/_Project/Editor/ComboCombatChecks.cs	46	var load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<6;i++)yield return null;
+Assets/_Project/Editor/ComboCombatChecks.cs	167	load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<5;i++)yield return null;
+Assets/_Project/Editor/ComboCombatSetup.cs	31	var style=AssetDatabase.LoadAssetAtPath<WeaponStyleDefinition>(WeaponStylesSetup.Root+"/"+name+".asset");
+Assets/_Project/Editor/ConnectedWorldChecks.cs	32	Time.timeScale=1;var load=EditorSceneManager.LoadSceneAsyncInPlayMode(EnemyVarietySetup.Scenes[s-1],new LoadSceneParameters(LoadSceneMode.Single));while(!load.isDone)yield return null;
+Assets/_Project/Editor/ConnectedWorldSetup.cs	22	string path=Art+"/"+Themes[region-1]+"Masonry.mat";var m=AssetDatabase.LoadAssetAtPath<Material>(path);if(m!=null)return m;
+Assets/_Project/Editor/ConnectedWorldSetup.cs	23	m=new Material(Shader.Find("Universal Render Pipeline/Lit"));m.name=Themes[region-1]+"Masonry";m.SetColor("_BaseColor",Colors[region-1]);m.SetFloat("_Smoothness",region==2?.32f:.15f);
+Assets/_Project/Editor/ConnectedWorldSetup.cs	24	m.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/_Project/Art/Atmosphere12C5/StoneGrain.png"));m.enableInstancing=true;AssetDatabase.CreateAsset(m,path);return m;
+Assets/_Project/Editor/ConnectedWorldSetup.cs	34	var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(LivingDungeonSetup.Prefabs+"/"+id+".prefab");if(prefab==null)throw new Exception("Missing verified prefab "+id);
+Assets/_Project/Editor/ConnectedWorldSetup.cs	66	if(pair==4)Prop(g,"Graveyard_pillar-obelisk",new Vector3(x+1.65f,.68f,z+1.6f),new Vector3(.3f,.75f,.3f),AssetDatabase.LoadAssetAtPath<Material>(LivingDungeonSetup.Art+"/HollowCrystal.mat"));
+Assets/_Project/Editor/ConnectedWorldSetup.cs	150	string path=Art+"/InlaidVerdigris.mat";var m=AssetDatabase.LoadAssetAtPath<Material>(path);if(m!=null)return m;
+Assets/_Project/Editor/ConnectedWorldSetup.cs	151	m=new Material(Shader.Find("Universal Render Pipeline/Lit"));m.SetColor("_BaseColor",new Color(.28f,.43f,.41f));m.SetFloat("_Smoothness",.25f);m.EnableKeyword("_EMISSION");m.SetColor("_EmissionColor",new Color(.025f,.09f,.085f));m.enableInstancing=true;AssetDatabase.CreateAsset(m,path);return m;
+Assets/_Project/Editor/CoreAcceptanceChecks.cs	128	var load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath,LoadSceneMode.Single); while(!load.isDone) yield return null;
+Assets/_Project/Editor/CoreAcceptanceChecks.cs	215	var finalLoad=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath,LoadSceneMode.Single); while(!finalLoad.isDone) yield return null; for(int i=0;i<6;i++) yield return null;
+Assets/_Project/Editor/DungeonPrototypeGenerator.cs	54	var playerPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab");
+Assets/_Project/Editor/DungeonPrototypeGenerator.cs	173	var material = AssetDatabase.LoadAssetAtPath<Material>(path);
+Assets/_Project/Editor/DungeonPrototypeGenerator.cs	176	var shader = Shader.Find("Universal Render Pipeline/Lit");
+Assets/_Project/Editor/DungeonPrototypeGenerator.cs	191	var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+Assets/_Project/Editor/DungeonPrototypeGenerator.cs	279	var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(path);
+Assets/_Project/Editor/EnemyCombatTestGenerator.cs	66	var asset = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputPath);
+Assets/_Project/Editor/EnemyCombatTestGenerator.cs	81	var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+Assets/_Project/Editor/EnemyCombatTestGenerator.cs	91	var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path); if (existing != null) return existing;
+Assets/_Project/Editor/EnemyCombatTestGenerator.cs	130	var data = AssetDatabase.LoadAssetAtPath<NavMeshData>(path);
+Assets/_Project/Editor/EnemyCombatTestGenerator.cs	159	private static Material Material(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot + "/" + name + ".mat");
+Assets/_Project/Editor/EnemyParryChecks.cs	57	var input = AssetDatabase.LoadAssetAtPath<InputActionAsset>(EnemyCombatTestGenerator.InputPath);
+Assets/_Project/Editor/EnemyParryChecks.cs	282	var projectilePrefab = AssetDatabase.LoadAssetAtPath<GameObject>(EnemyCombatTestGenerator.Root + "/WispProjectile.prefab").GetComponent<MagicProjectile>();
+Assets/_Project/Editor/EnemyVarietyChecks.cs	27	static void Fixture(Scene scene,LoadSceneMode mode)
+Assets/_Project/Editor/EnemyVarietyChecks.cs	90	var load=EditorSceneManager.LoadSceneAsyncInPlayMode(EnemyVarietySetup.Scenes[stage-1],new LoadSceneParameters(LoadSceneMode.Single));while(!load.isDone)yield return null;
+Assets/_Project/Editor/EnemyVarietySetup.cs	48	{var g=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(path));PrefabUtility.UnpackPrefabInstance(g,PrefabUnpackMode.Completely,InteractionMode.AutomatedAction);g.transform.SetParent(parent,false);return g;}
+Assets/_Project/Editor/EnemyVarietySetup.cs	53	var g=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Enemies/"+template+".prefab"));g.name=name;
+Assets/_Project/Editor/EnemyVarietySetup.cs	70	static Material Mat(string name)=>AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Art/Monsters/"+name+"/"+name+"_Weathered.mat");
+Assets/_Project/Editor/EnemyVarietySetup.cs	86	var mat=new Material(Mat("MireCrawler"));mat.name="Spider";mat.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Import(C+"Insectoids/Textures/T_Spider.png")));AssetDatabase.CreateAsset(mat,Root+"/Spider.mat");
+Assets/_Project/Editor/EnemyVarietySetup.cs	120	pop.residents=points.Select((p,i)=>new DungeonPopulation.Resident{role=roles[i],prefab=AssetDatabase.LoadAssetAtPath<GameObject>(Prefabs+"/"+roles[i]+".prefab").GetComponent<EnemyBrain>(),position=p,group=groups[i],patrolOffset=i%2==0?Vector3.forward:Vector3.zero}).ToArray();
+Assets/_Project/Editor/EnemyVisualChecks.cs	77	var load = EditorSceneManager.LoadSceneAsyncInPlayMode(scene, new LoadSceneParameters(LoadSceneMode.Single)); while (!load.isDone) yield return null;
+Assets/_Project/Editor/EnemyVisualSetup.cs	51	var go = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(path));
+Assets/_Project/Editor/EnemyVisualSetup.cs	126	var mat = new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.name = Names[index] + "_Weathered";
+Assets/_Project/Editor/EnemyVisualSetup.cs	129	if (texture != null) mat.SetTexture("_BaseMap", AssetDatabase.LoadAssetAtPath<Texture2D>(texture));
+Assets/_Project/Editor/EnemyVisualSetup.cs	132	var existingMaterial = AssetDatabase.LoadAssetAtPath<Material>(matPath);
+Assets/_Project/Editor/EthanVisualSetup.cs	50	var skin = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/EthanSkin.mat");
+Assets/_Project/Editor/EthanVisualSetup.cs	51	var dark = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/EthanBoots.mat");
+Assets/_Project/Editor/EthanVisualSetup.cs	52	var steel = AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot + "/Iron.mat");
+Assets/_Project/Editor/EthanVisualSetup.cs	98	string path=Materials+"/"+name+".mat"; var mat=AssetDatabase.LoadAssetAtPath<Material>(path); if(mat!=null)return mat;
+Assets/_Project/Editor/EthanVisualSetup.cs	99	Directory.CreateDirectory(Materials); AssetDatabase.Refresh(); mat=new Material(Shader.Find("Universal Render Pipeline/Lit"));
+Assets/_Project/Editor/HumanoidAnimationChecks.cs	43	var load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;
+Assets/_Project/Editor/HumanoidAnimationSetup.cs	61	var player=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(EthanVisualSetup.PrefabPath));
+Assets/_Project/Editor/LivingDungeonAudit.cs	47	text.AppendLine(scene.name+"\t"+t.name+"\t"+c.GetType().Name+"\t"+t.position+"\t"+detail);
+Assets/_Project/Editor/LivingDungeonChecks.cs	55	var load=EditorSceneManager.LoadSceneAsyncInPlayMode(EnemyVarietySetup.Scenes[stage-1],new LoadSceneParameters(LoadSceneMode.Single));while(!load.isDone)yield return null;
+Assets/_Project/Editor/LivingDungeonSetup.cs	49	var container=new GameObject(name);var model=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(path),container.transform);
+Assets/_Project/Editor/LivingDungeonSetup.cs	74	m.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+"/Fantasy/T_Trim_"+kind+"_BaseColor.png"));
+Assets/_Project/Editor/LivingDungeonSetup.cs	75	m.SetTexture("_BumpMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+"/Fantasy/T_Trim_"+kind+"_Normal.png"));m.EnableKeyword("_NORMALMAP");EditorUtility.SetDirty(m);return m;
+Assets/_Project/Editor/LivingDungeonSetup.cs	79	var m=Mat(group+"Palette",new Color(.55f,.6f,.58f));m.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+"/"+group+"/"+(group=="Graveyard"?"colormap.png":"dungeon_texture.png")));EditorUtility.SetDirty(m);return m;
+Assets/_Project/Editor/LivingDungeonSetup.cs	87	string path=Art+"/"+name+".mat";var m=AssetDatabase.LoadAssetAtPath<Material>(path);if(m!=null)return m;
+Assets/_Project/Editor/LivingDungeonSetup.cs	88	m=new Material(Shader.Find("Universal Render Pipeline/Lit"));m.SetColor("_BaseColor",color);m.SetFloat("_Smoothness",smooth);m.enableInstancing=true;AssetDatabase.CreateAsset(m,path);return m;
+Assets/_Project/Editor/LivingDungeonSetup.cs	95	var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(Prefabs+"/"+id+".prefab");if(prefab==null)throw new Exception("Missing "+id);
+Assets/_Project/Editor/LivingDungeonSetup.cs	125	string path=Art+"/Motes.mat";var mat=AssetDatabase.LoadAssetAtPath<Material>(path);
+Assets/_Project/Editor/LivingDungeonSetup.cs	126	if(mat==null){mat=new Material(Shader.Find("Universal Render Pipeline/Particles/Unlit"));mat.SetFloat("_Surface",1);mat.SetFloat("_Blend",0);mat.SetFloat("_SrcBlend",5);mat.SetFloat("_DstBlend",10);mat.SetFloat("_ZWrite",0);mat.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");mat.renderQueue=3000;AssetDatabase.CreateAsset(mat,path);}
+Assets/_Project/Editor/LivingDungeonSetup.cs	134	stone=AssetDatabase.LoadAssetAtPath<Material>(Art+"/WeatheredLimestone.mat");wet=AssetDatabase.LoadAssetAtPath<Material>(Art+"/WetBasalt.mat");moss=AssetDatabase.LoadAssetAtPath<Material>(Art+"/Moss.mat");crystal=AssetDatabase.LoadAssetAtPath<Material>(Art+"/HollowCrystal.mat");metal=AssetDatabase.LoadAssetAtPath<Material>(Art+"/OldIron.mat");
+Assets/_Project/Editor/LivingDungeonSetup.cs	179	var floor=Mat("Stage"+stage+"WornFloor",colors[stage-1],stage==2?.36f:.14f);floor.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(texturePath));EditorUtility.SetDirty(floor);
+Assets/_Project/Editor/LivingDungeonSetup.cs	180	var wall=Mat("Stage"+stage+"Masonry",colors[stage-1]*.82f);wall.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(texturePath));wall.SetTextureScale("_BaseMap",new Vector2(4,3));EditorUtility.SetDirty(wall);
+Assets/_Project/Editor/MemoryStageSetup.cs	25	var definition = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(EchoPath);
+Assets/_Project/Editor/MemoryStageSetup.cs	58	var material = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/Dungeon/MagicalBlue.mat");
+Assets/_Project/Editor/ParryAnimationChecks.cs	49	var p=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(EthanVisualSetup.PrefabPath));
+Assets/_Project/Editor/ParryAnimationChecks.cs	87	var load=UnityEngine.SceneManagement.SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<15;i++)yield return null;
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	34	var stone = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/GreyboxStone.mat");
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	35	var floor = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/GreyboxFloor.mat");
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	36	var cloth = AssetDatabase.LoadAssetAtPath<Material>("Assets/_Project/Materials/EthanPlaceholder.mat");
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	55	var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath);
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	64	pi.actions = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputPath);
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	109	var source = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputPath);
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	170	var result = AssetDatabase.LoadAssetAtPath<Material>(path);
+Assets/_Project/Editor/PlayerTestSceneGenerator.cs	172	result = new Material(Shader.Find("Universal Render Pipeline/Lit"));
+Assets/_Project/Editor/ProjectCleanupChecks.cs	34	var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+Assets/_Project/Editor/ProjectCleanupChecks.cs	46	bool exists = AssetDatabase.LoadAssetAtPath<SceneAsset>(scene.path) != null;
+Assets/_Project/Editor/ProjectSetup.cs	55	var pipeline = AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>(PipelinePath);
+Assets/_Project/Editor/ProjectSetup.cs	59	var renderer = AssetDatabase.LoadAssetAtPath<UniversalRendererData>(rendererPath);
+Assets/_Project/Editor/ProjectSetup.cs	102	var material = AssetDatabase.LoadAssetAtPath<Material>(path);
+Assets/_Project/Editor/ProjectSetup.cs	104	var shader = Shader.Find("Universal Render Pipeline/Lit");
+Assets/_Project/Editor/ProjectSetup.cs	131	var tile = AssetDatabase.LoadAssetAtPath<GameObject>(tilePath);
+Assets/_Project/Editor/ProjectSetup.cs	173	serialized.FindProperty("inputActions").objectReferenceValue = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputPath);
+Assets/_Project/Editor/ProjectSetup.cs	196	var input = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputPath);
+Assets/_Project/Editor/PuzzlePolishChecks.cs	32	{ var operation=SceneManager.LoadSceneAsync(path); while(!operation.isDone) yield return null; for(int i=0;i<6;i++) yield return null; }
+Assets/_Project/Editor/PuzzlePolishSetup.cs	93	var bells=AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(Stage02Generator.CluePath);
+Assets/_Project/Editor/PuzzlePolishSetup.cs	123	obj.GetComponent<Renderer>().sharedMaterial=AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot+"/MagicalBlue.mat"); return obj;
+Assets/_Project/Editor/QuaterniusChecks.cs	37	var player=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(EthanVisualSetup.PrefabPath));
+Assets/_Project/Editor/QuaterniusSetup.cs	23	var model=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/MaleRanger.fbx"),visual);
+Assets/_Project/Editor/QuaterniusSetup.cs	36	var obj=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/"+source+".fbx"));
+Assets/_Project/Editor/QuaterniusSetup.cs	42	string path=Root+"/HeadNeckOnly.asset"; mesh=AssetDatabase.LoadAssetAtPath<Mesh>(path);
+Assets/_Project/Editor/QuaterniusSetup.cs	95	string path=Root+"/"+texture+".mat"; var mat=AssetDatabase.LoadAssetAtPath<Material>(path); if(mat!=null)return mat;
+Assets/_Project/Editor/QuaterniusSetup.cs	97	mat=new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"/"+texture+".png"));
+Assets/_Project/Editor/QuaterniusSetup.cs	112	var obj = UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(path));
+Assets/_Project/Editor/RpgChecks.cs	34	private static ItemDefinition Item(string name) => AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath + "/" + name + ".asset");
+Assets/_Project/Editor/RpgStageSetup.cs	51	var item = AssetDatabase.LoadAssetAtPath<ItemDefinition>(path); if (item != null) return item;
+Assets/_Project/Editor/Stage01Generator.cs	98	var enemy = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(EnemyCombatTestGenerator.Root + "/LostSkeleton.prefab"));
+Assets/_Project/Editor/Stage01Generator.cs	153	PrefabUtility.ConvertToPrefabInstance(player, AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab"),
+Assets/_Project/Editor/Stage01Generator.cs	180	var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot + "/" + name + ".prefab"));
+Assets/_Project/Editor/Stage01Generator.cs	186	obj.GetComponent<Renderer>().sharedMaterial = AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot + "/" + material + ".mat"); UnityEngine.Object.DestroyImmediate(obj.GetComponent<Collider>());
+Assets/_Project/Editor/Stage02Checks.cs	61	var guardian = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(MemoryStageSetup.EchoPath);
+Assets/_Project/Editor/Stage02Checks.cs	63	var carriedWeapon = AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath + "/GuardianBlade.asset");
+Assets/_Project/Editor/Stage02Checks.cs	170	var load = SceneManager.LoadSceneAsync(Stage02Generator.ScenePath, LoadSceneMode.Single);
+Assets/_Project/Editor/Stage02Generator.cs	55	Assign(stage, "player", player); Assign(stage, "ironSword", AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath + "/IronSword.asset"));
+Assets/_Project/Editor/Stage02Generator.cs	86	var enemy = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(EnemyCombatTestGenerator.Root + "/MireCrawler.prefab"));
+Assets/_Project/Editor/Stage02Generator.cs	123	PrefabUtility.ConvertToPrefabInstance(playerObject, AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab"),
+Assets/_Project/Editor/Stage02Generator.cs	131	var echo = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(CluePath); if (echo != null) return echo;
+Assets/_Project/Editor/Stage02Generator.cs	142	var mat = AssetDatabase.LoadAssetAtPath<Material>(path); if (mat != null) return mat;
+Assets/_Project/Editor/Stage02Generator.cs	143	mat = new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.SetColor("_BaseColor", new Color(.08f, .28f, .29f)); mat.SetFloat("_Smoothness", .75f);
+Assets/_Project/Editor/Stage02Generator.cs	170	private static Material Material(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot + "/" + name + ".mat");
+Assets/_Project/Editor/Stage02Generator.cs	173	var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot + "/" + name + ".prefab"));
+Assets/_Project/Editor/Stage03Checks.cs	31	var puzzle = AssetDatabase.LoadAssetAtPath<ArchiveReconstructionDefinition>(Stage03Generator.PuzzlePath); puzzle.Validate();
+Assets/_Project/Editor/Stage03Checks.cs	68	var guardian = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(MemoryStageSetup.EchoPath);
+Assets/_Project/Editor/Stage03Checks.cs	69	var bells = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(Stage02Generator.CluePath);
+Assets/_Project/Editor/Stage03Checks.cs	118	var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(EnemyCombatTestGenerator.Root+"/WispProjectile.prefab").GetComponent<MagicProjectile>();
+Assets/_Project/Editor/Stage03Checks.cs	235	var load = SceneManager.LoadSceneAsync(Stage03Generator.ScenePath,LoadSceneMode.Single); while(!load.isDone) yield return null;
+Assets/_Project/Editor/Stage03Generator.cs	104	var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(EnemyCombatTestGenerator.Root + "/ArcaneWisp.prefab"));
+Assets/_Project/Editor/Stage03Generator.cs	137	if (!PrefabUtility.IsPartOfPrefabInstance(playerObject)) PrefabUtility.ConvertToPrefabInstance(playerObject,AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab"),
+Assets/_Project/Editor/Stage03Generator.cs	145	var existing = AssetDatabase.LoadAssetAtPath<ArchiveReconstructionDefinition>(PuzzlePath); if (existing != null) return existing;
+Assets/_Project/Editor/Stage03Generator.cs	156	var echo = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(path);
+Assets/_Project/Editor/Stage03Generator.cs	194	var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path); if (existing != null) return existing;
+Assets/_Project/Editor/Stage03Generator.cs	222	{ string path = "Assets/_Project/Materials/Dungeon/"+name+".mat"; var mat = AssetDatabase.LoadAssetAtPath<Material>(path); if (mat != null) return mat;
+Assets/_Project/Editor/Stage03Generator.cs	223	mat = new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.SetColor("_BaseColor",color); AssetDatabase.CreateAsset(mat,path); return mat; }
+Assets/_Project/Editor/Stage03Generator.cs	224	private static Material Mat(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot+"/"+name+".mat");
+Assets/_Project/Editor/Stage03Generator.cs	226	{ var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot+"/"+name+".prefab")); obj.transform.SetParent(parent); obj.transform.position = p; return obj; }
+Assets/_Project/Editor/Stage04Checks.cs	64	memory.TryCollect(AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(MemoryStageSetup.EchoPath));
+Assets/_Project/Editor/Stage04Checks.cs	65	memory.TryCollect(AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(Stage02Generator.CluePath));
+Assets/_Project/Editor/Stage04Checks.cs	68	var iron = AssetDatabase.LoadAssetAtPath<ItemDefinition>("Assets/_Project/ScriptableObjects/Items/IronSword.asset"); Require(rpg.Inventory.TryAdd(iron,1) && rpg.TryEquip(2),"Carried Iron");
+Assets/_Project/Editor/Stage04Checks.cs	202	var load = SceneManager.LoadSceneAsync(Stage04Generator.ScenePath,LoadSceneMode.Single); while(!load.isDone) yield return null; for(int i=0;i<5;i++) yield return null;
+Assets/_Project/Editor/Stage04Checks.cs	208	load = SceneManager.LoadSceneAsync(Stage01Generator.ScenePath,LoadSceneMode.Single); while(!load.isDone) yield return null;
+Assets/_Project/Editor/Stage04Generator.cs	101	Assign(stage,"guardianBlade",AssetDatabase.LoadAssetAtPath<ItemDefinition>("Assets/_Project/ScriptableObjects/Items/GuardianBlade.asset"));
+Assets/_Project/Editor/Stage04Generator.cs	110	if (!PrefabUtility.IsPartOfPrefabInstance(playerObject)) PrefabUtility.ConvertToPrefabInstance(playerObject,AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab"),
+Assets/_Project/Editor/Stage04Generator.cs	139	const string path = "Assets/_Project/Materials/Dungeon/WardenTelegraph.mat"; var material = AssetDatabase.LoadAssetAtPath<Material>(path); if (material != null) return material;
+Assets/_Project/Editor/Stage04Generator.cs	140	material = new Material(Shader.Find("Universal Render Pipeline/Particles/Unlit")); AssetDatabase.CreateAsset(material,path); return material;
+Assets/_Project/Editor/Stage04Generator.cs	143	{ string path = "Assets/_Project/Materials/Dungeon/"+name+".mat"; var mat = AssetDatabase.LoadAssetAtPath<Material>(path); if (mat != null) return mat; mat = new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.SetColor("_BaseColor",color); AssetDatabase.CreateAsset(mat,path); return mat; }
+Assets/_Project/Editor/Stage04Generator.cs	144	private static Material Mat(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot+"/"+name+".mat");
+Assets/_Project/Editor/Stage04Generator.cs	146	{ var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot+"/"+name+".prefab")); obj.transform.SetParent(parent); obj.transform.position = p; obj.transform.rotation = Quaternion.Euler(0,yaw,0); return obj; }
+Assets/_Project/Editor/Stage05Checks.cs	35	{ var load = SceneManager.LoadSceneAsync(path,LoadSceneMode.Single); while(!load.isDone) yield return null; for(int i=0;i<6;i++) yield return null; }
+Assets/_Project/Editor/Stage05Checks.cs	44	memory.TryCollect(AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(MemoryStageSetup.EchoPath)); memory.TryCollect(AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(Stage02Generator.CluePath));
+Assets/_Project/Editor/Stage05Generator.cs	110	var echo = AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(EchoPath);
+Assets/_Project/Editor/Stage05Generator.cs	121	if (!PrefabUtility.IsPartOfPrefabInstance(playerObject)) PrefabUtility.ConvertToPrefabInstance(playerObject,AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Player/Ethan.prefab"),new ConvertToPrefabInstanceSettings { objectMatchMode = ObjectMatchMode.ByHierarchy,componentsNotMatchedBecomesOverride = true,gameObjectsNotMatchedBecomesOverride = true,recordPropertyOverridesOfMatches = true },InteractionMode.AutomatedAction);
+Assets/_Project/Editor/Stage05Generator.cs	135	{ string path = DungeonPrototypeGenerator.MaterialRoot+"/"+name+".mat"; var mat = AssetDatabase.LoadAssetAtPath<Material>(path); if(mat != null) return mat; mat = new Material(Shader.Find("Universal Render Pipeline/Lit")); mat.SetColor("_BaseColor",color); AssetDatabase.CreateAsset(mat,path); return mat; }
+Assets/_Project/Editor/Stage05Generator.cs	136	private static Material Mat(string name) => AssetDatabase.LoadAssetAtPath<Material>(DungeonPrototypeGenerator.MaterialRoot+"/"+name+".mat");
+Assets/_Project/Editor/Stage05Generator.cs	138	{ var obj = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DungeonPrototypeGenerator.PrefabRoot+"/"+name+".prefab")); obj.transform.SetParent(parent); obj.transform.position = p; obj.transform.rotation = Quaternion.Euler(0,yaw,0); return obj; }
+Assets/_Project/Editor/WeaponStylesChecks.cs	89	var load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<5;i++)yield return null;
+Assets/_Project/Editor/WeaponStylesChecks.cs	96	var item=AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath+"/"+name+".asset");int slot=Enumerable.Range(0,rpg.Inventory.Capacity).First(i=>rpg.Inventory[i].Item==item);
+Assets/_Project/Editor/WeaponStylesChecks.cs	140	var echo=AssetDatabase.FindAssets("t:MemoryEchoDefinition").Select(g=>AssetDatabase.LoadAssetAtPath<MemoryEchoDefinition>(AssetDatabase.GUIDToAssetPath(g))).First(e=>e.AbilityUnlockId==EchoEnergy.CounterAbility);
+Assets/_Project/Editor/WeaponStylesSetup.cs	23	var item=AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath+"/"+name+".asset");
+Assets/_Project/Editor/WeaponStylesSetup.cs	49	string path=Root+"/"+name+".asset";var style=AssetDatabase.LoadAssetAtPath<WeaponStyleDefinition>(path);if(style!=null)return style;
+Assets/_Project/Editor/WeaponStylesSetup.cs	54	string path=RpgStageSetup.ItemsPath+"/"+name+".asset";if(AssetDatabase.LoadAssetAtPath<ItemDefinition>(path)!=null)return;
+Assets/_Project/Editor/WeaponStylesSetup.cs	67	var item=AssetDatabase.LoadAssetAtPath<ItemDefinition>(RpgStageSetup.ItemsPath+"/"+name+".asset");
+Assets/_Project/Editor/WeaponVisualPolishChecks.cs	43	var load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<6;i++)yield return null;
+Assets/_Project/Editor/WeaponVisualPolishChecks.cs	109	var old=polish;load=SceneManager.LoadSceneAsync(Stage01Generator.ScenePath);while(!load.isDone)yield return null;for(int i=0;i<5;i++)yield return null;
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	40	var effect=AssetDatabase.LoadAssetAtPath<Material>(Root+"/SwingRibbon.mat");
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	43	effect=new Material(Shader.Find("Universal Render Pipeline/Particles/Unlit"));effect.SetColor("_BaseColor",Color.white);
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	58	string path=Root+"/Ethan_"+source[i].name+".mat";var copy=AssetDatabase.LoadAssetAtPath<Material>(path);
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	79	var path=Root+"/"+name+".mat";var m=AssetDatabase.LoadAssetAtPath<Material>(path);if(m!=null)return m;
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	80	m=new Material(Shader.Find("Universal Render Pipeline/Lit"));m.SetColor("_BaseColor",color);m.SetFloat("_Metallic",metallic);m.SetFloat("_Smoothness",smoothness);
+Assets/_Project/Editor/WeaponVisualPolishSetup.cs	122	string path=Root+"/"+name+".asset";var mesh=AssetDatabase.LoadAssetAtPath<Mesh>(path);if(mesh!=null)return mesh;
+Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs	21	private void Arrived(Scene scene,LoadSceneMode mode){arrived=true;}
+Assets/_Project/Scripts/Stage/StageTravel.cs	49	var load=SceneManager.LoadSceneAsync(path, LoadSceneMode.Single);
+Assets/_Project/Scripts/Stage/StageTravel.cs	58	private static void Arrived(Scene scene, LoadSceneMode mode)

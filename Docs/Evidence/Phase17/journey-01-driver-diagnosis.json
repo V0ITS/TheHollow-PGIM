@@ -1,0 +1,27 @@
+{
+  "failure": "GateInteraction current target null",
+  "playerLast": {
+    "frame": "1301",
+    "segment": "forsaken-route",
+    "region": "forsaken",
+    "x": "-0.008889716",
+    "y": "0.02999996",
+    "z": "43.1324654",
+    "gc0": "58",
+    "voices": "2",
+    "focused": "True",
+    "combatState": "0"
+  },
+  "gatePosition": [
+    0,
+    0,
+    45.5
+  ],
+  "distanceAtLastSample": 2.367741351340496,
+  "interactionRadius": 2.3,
+  "waypointZ": 43,
+  "stopTolerance": 0.3,
+  "rootCause": "Driver assumed fixed-step approach stance would remain inside production interaction radius. Actual variable-delta stopping position is out of range.",
+  "correction": "Use existing Approach NavMesh stance1.3m from target, then assert current target before virtual button. No production interaction change.",
+  "regression": "Repeat complete Windows journey must acquire key and unlock gate through input."
+}

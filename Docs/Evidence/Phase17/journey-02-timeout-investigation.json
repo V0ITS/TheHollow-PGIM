@@ -1,0 +1,60 @@
+{
+  "frame": {
+    "frame": "12170",
+    "wallMs": "104306.44420000001",
+    "Main Thread": "104285583500",
+    "GC Allocated In Frame": "8550",
+    "Total Used Memory": "292633321",
+    "Total Reserved Memory": "686127044",
+    "Audio Used Memory": "3406464",
+    "Draw Calls Count": "0",
+    "Batches Count": "0",
+    "Triangles Count": "109891",
+    "AnimationClipPlayable.EvaluateClip": "33000",
+    "AudioManager.Update": "25500",
+    "GPU Frame Time": "5295729"
+  },
+  "traceAroundGap": [
+    {
+      "frame": "12168",
+      "segment": "archive-puzzle",
+      "region": "archive",
+      "x": "10.3196192",
+      "y": "-5.97000027",
+      "z": "203.8584",
+      "gc0": "95",
+      "voices": "2",
+      "focused": "True",
+      "combatState": "0"
+    },
+    {
+      "frame": "12169",
+      "segment": "archive-puzzle",
+      "region": "archive",
+      "x": "10.3196192",
+      "y": "-5.97000027",
+      "z": "203.8584",
+      "gc0": "95",
+      "voices": "0",
+      "focused": "False",
+      "combatState": "0"
+    },
+    {
+      "frame": "12170",
+      "segment": "archive-puzzle",
+      "region": "archive",
+      "x": "10.3196192",
+      "y": "-5.97000027",
+      "z": "203.8584",
+      "gc0": "95",
+      "voices": "2",
+      "focused": "True",
+      "combatState": "0"
+    }
+  ],
+  "finding": "104.306s wall interval immediately follows unfocused frame; 45s absolute walk deadline expired on resume. Only ~4.64s Archive samples precede gap. Does not establish a blocked NavMesh path.",
+  "gc0DeltaAtGap": 0,
+  "gpu": "Intel UHD / D3D11; different from baseline RTX4050 / D3D12",
+  "cause": "Focus-correlated gap; OS suspension/window stall cause unproven. Historical1816ms hitch remains separately OPEN.",
+  "action": "Repeat same frozen build02 without source changes as journey03; retain failed run unfiltered."
+}

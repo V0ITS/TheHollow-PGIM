@@ -1,0 +1,30 @@
+{
+  "method": "Win32 EnumWindows restricted to newly launched PID, ShowWindow minimize/restore; foreground request logged",
+  "requestedHoldSeconds": 2,
+  "events": [
+    {
+      "event": "beforeMinimize",
+      "secondsSincePopen": 24.005051800006186,
+      "utc": "2026-11-15T00:40:26.527574+00:00",
+      "hwnd": 16122532,
+      "foreground": false,
+      "pid": 30140
+    },
+    {
+      "event": "minimized",
+      "secondsSincePopen": 24.03992890000518,
+      "utc": "2026-11-15T00:40:26.563053+00:00",
+      "isIconic": true,
+      "requestedHoldSeconds": 2
+    },
+    {
+      "event": "restored",
+      "secondsSincePopen": 26.074306599999545,
+      "utc": "2026-11-15T00:40:28.596780+00:00",
+      "isIconic": false,
+      "foregroundRequestSucceeded": true,
+      "foreground": true
+    }
+  ],
+  "limitation": "Minimize changes focus and occlusion together; no causal attribution to historical spontaneous stall; no user/other process window manipulated."
+}

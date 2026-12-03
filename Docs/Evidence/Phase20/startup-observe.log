@@ -1,0 +1,52 @@
+Mono path[0] = 'D:/the hollow/Builds/Phase20QA/TheHollowBelow_Phase20QA_Data/Managed'
+Mono config path = 'D:/the hollow/Builds/Phase20QA/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 2 interfaces on host : 0) 192.168.56.1 1) 10.60.240.112
+Player connection [17376]  Target information:
+
+Player connection [17376]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 4253269411 [EditorId] 2781297310 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [17376]  * "[IP] 10.60.240.112 [Port] 55000 [Flags] 2 [Guid] 4253269411 [EditorId] 2781297310 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [17376] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/the hollow/Builds/Phase20QA/TheHollowBelow_Phase20QA_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4050 Laptop GPU
+[D3D12 Device Filter] Driver Version: 31.0.15.4618
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 5936 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:          NVIDIA
+    VRAM:            5936 MB
+    App VRAM Budget: 5168 MB
+    Driver:          31.0.15.4618
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.012 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 2.080800 ms
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794790829771,"processId":35952,"allocatedMemory":60633,"memoryLabels":[{"Default":5368},{"Thread":8128},{"Manager":15545},{"GfxDevice":2448},{"GfxThread":1536},{"Serialization":17000},{"Input":2440},{"BaseObject":1128},{"String":383},{"PoolAlloc":192},{"ScriptManager":5696},{"CodeReload":440},{"CloudService":144},{"VR":1928},{"Video":144},{"NativeArray":372},{"Subsystems":96},{"Gui":149},{"CoreBusinessMetrics":128}]}

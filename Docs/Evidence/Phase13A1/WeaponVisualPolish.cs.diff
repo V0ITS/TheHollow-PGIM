@@ -1,0 +1,27 @@
+--- baseline/Assets/_Project/Scripts/Player/WeaponVisualPolish.cs
++++ Assets/_Project/Scripts/Player/WeaponVisualPolish.cs
+@@ -18,6 +18,7 @@
+         private Health health;
+         private QuaterniusPresentation rig;
+         private EthanVisualAnimator pose;
++        private HumanoidAnimation humanoid;
+         private LineRenderer arc;
+         private readonly LineRenderer[] sparks = new LineRenderer[8];
+         private readonly float[] sparkUntil = new float[8];
+@@ -35,6 +36,7 @@
+         private void Awake()
+         {
+             combat=GetComponent<PlayerCombat>();health=GetComponent<Health>();rig=GetComponent<QuaterniusPresentation>();pose=GetComponent<EthanVisualAnimator>();
++            humanoid=GetComponent<HumanoidAnimation>();
+             weapons=new Transform[2,3];originals=new Renderer[2][];
+             var legacy=new System.Collections.Generic.List<Renderer>();
+             foreach(Transform child in transform)
+@@ -106,7 +108,7 @@
+             if(combat==null)return;
+             PresentedStyle=combat.Style;
+             // Legacy parry cue is meaningful only during the parry pose, never an idle accessory.
+-            if(parryGuard!=null)parryGuard.enabled=parryGuardEnabled && (pose==null || !pose.enabled || pose.UsingFallback || combat.State==CombatState.Parrying);
++            if(parryGuard!=null)parryGuard.enabled=parryGuardEnabled && (pose==null || !pose.enabled || pose.UsingFallback || combat.State==CombatState.Parrying && !(humanoid!=null && humanoid.OwnsSkeleton && humanoid.Motion=="Sword_Block"));
+             if(Available)foreach(var r in legacyWeapons)if(r!=null)r.enabled=false;
+             for(int a=0;a<2;a++)
+             {

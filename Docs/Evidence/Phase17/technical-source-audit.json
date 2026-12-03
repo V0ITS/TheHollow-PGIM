@@ -1,0 +1,50 @@
+{
+  "sourceChecks": {
+    "combat": {
+      "Assets/_Project/Scripts/Player/PlayerCombat.cs": {
+        "sha256": "94ec011b1bb807ca637bd6ce9bdc7b9a713a9b596df1613065eb8eefb1b50814",
+        "baselineIdentical": true
+      },
+      "Assets/_Project/Scripts/Combat/ParrySystem.cs": {
+        "sha256": "7efbc5cb323df6fff915818aecafe87fc3ebe2d6622285418cff35419c27804a",
+        "baselineIdentical": true
+      }
+    },
+    "audio": {
+      "Assets/_Project/Scripts/UI/Stage01HUD.Audio.cs": {
+        "sha256": "3bb43145a30aad99951bae0d2fe047c32d3850cc36f23da2a6c731a31111b6ab",
+        "baselineIdentical": true
+      },
+      "Assets/_Project/Scripts/UI/Stage01HUD.CombatAudio.cs": {
+        "sha256": "8884dae415bb0db2f56b3d52ceee8471b483ff1aad82c9b16c6b80bb3914b85a",
+        "baselineIdentical": true
+      }
+    },
+    "visual": {
+      "Assets/_Project/Scripts/UI/Stage01HUD.cs": {
+        "sha256": "0ec473f40eff798c285cbebed6c8ff996008981f8a3e52b61cb9e69b5aa0da22",
+        "baselineIdentical": true
+      },
+      "Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs": {
+        "sha256": "a6ab9d2cfbca645b99b1b7246b83f5ab4d2cf6d436502795e3f64e88fae8a110",
+        "baselineIdentical": true
+      }
+    }
+  },
+  "parrySeconds": {
+    "buffer": 0.1,
+    "active": 0.2,
+    "recovery": 0.25,
+    "cooldown": 1
+  },
+  "audio": "Existing shared HUD6combat+3bed/impact+1UI maximum10; Pulse distinct dangerous cue; no audio architecture changes",
+  "humanVisual": "NOT TESTED",
+  "humanListening": "NOT TESTED",
+  "pendingAssets": [
+    "wet-specific footsteps",
+    "dedicated boss music",
+    "dedicated ending music"
+  ],
+  "clipCount": 16,
+  "probeOverhead": "Frame/counter arrays capacity180000, positions/strings/GC/voice/focus/state added. Managed totals include diagnostic buffer reservation; not comparable to16buffer footprint as gameplay growth."
+}

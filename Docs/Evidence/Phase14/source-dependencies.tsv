@@ -1,0 +1,121 @@
+path	line	source
+Assets/_Project/Scripts/AI/EncounterNavigation.cs	11	private void OnEnable() { if (data != null) instance = NavMesh.AddNavMeshData(data); }
+Assets/_Project/Scripts/AI/EncounterNavigation.cs	12	private void OnDisable() { if (instance.valid) instance.Remove(); }
+Assets/_Project/Scripts/Combat/Checkpoint.cs	12	var respawn = other.GetComponentInParent<PlayerRespawn>();
+Assets/_Project/Scripts/Combat/CombatFeedback.cs	27	private void OnDisable()
+Assets/_Project/Scripts/Combat/EncounterFeedback.cs	31	private void OnDisable()
+Assets/_Project/Scripts/Combat/IncomingHitResolver.cs	40	if (hit == null || target == null || target.IsDead || hit.Owner == null || hit.Owner.IsDead || target == hit.Owner || Time.timeScale <= 0)
+Assets/_Project/Scripts/Combat/ParrySystem.cs	21	public bool IsActive => isActiveAndEnabled && !health.IsDead && Time.timeScale > 0 &&
+Assets/_Project/Scripts/Combat/ParrySystem.cs	32	private void OnDisable() { combat.OnCombatReset -= ResetParry; health.OnDied -= Cancel; Cancel(); }
+Assets/_Project/Scripts/Combat/ParrySystem.cs	35	if (Time.timeScale <= 0 || health.IsDead) return;
+Assets/_Project/Scripts/Core/SetupInputProbe.cs	35	private void OnDisable()
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	25	public float arenaBoundary = 1000;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	36	player = FindAnyObjectByType<PlayerCombat>(); playerHealth=player.GetComponent<Health>();respawn=player.GetComponent<PlayerRespawn>();
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	38	var s1=FindAnyObjectByType<Stage01Progress>(); var s2=FindAnyObjectByType<Stage02Progress>();var s3=FindAnyObjectByType<Stage03Progress>();var s4=FindAnyObjectByType<Stage04Progress>();var s5=FindAnyObjectByType<Stage05Progress>();
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	46	private void OnDestroy(){if(respawn!=null)respawn.OnRespawned-=Respawn;unsubscribe?.Invoke();}
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	64	if(player==null || Time.timeScale<=0 || Time.time<nextScan)return;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	71	bool refuge=player.transform.position.z>=arenaBoundary || playerHealth.IsDead;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	75	if(playerHealth.IsDead || Time.time<graceUntil || player.transform.position.z>=arenaBoundary)return;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	88	var patrol=r.actor.gameObject.AddComponent<ResidentPatrol>();patrol.home=r.position;patrol.offset=r.patrolOffset;patrol.maximumZ=arenaBoundary-1;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	101	public float maximumZ=999;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	106	if(Time.timeScale<=0 || !agent.enabled || !agent.isOnNavMesh || brain.Health.IsDead)return;
+Assets/_Project/Scripts/Enemies/DungeonPopulation.cs	107	if(transform.position.z>maximumZ){agent.Warp(home);return;}
+Assets/_Project/Scripts/Enemies/EnemyBrain.cs	48	colliders = GetComponentsInChildren<Collider>(); spawn = transform.position; spawnRotation = transform.rotation;
+Assets/_Project/Scripts/Enemies/EnemyBrain.cs	55	var player = FindAnyObjectByType<PlayerCombat>(); if (player != null) target = player.GetComponent<Health>();
+Assets/_Project/Scripts/Enemies/EnemyBrain.cs	59	private void OnDisable()
+Assets/_Project/Scripts/Enemies/EnemyBrain.cs	93	if (Time.timeScale <= 0) return;
+Assets/_Project/Scripts/Enemies/EnemyVisualAdapter.cs	63	private void OnDisable()
+Assets/_Project/Scripts/Enemies/LastWarden.cs	33	[SerializeField] private Vector2 arenaMin = new Vector2(-9,23), arenaMax = new Vector2(9,42);
+Assets/_Project/Scripts/Enemies/LastWarden.cs	67	colliders = GetComponentsInChildren<Collider>(); spawn = transform.position; rotation = transform.rotation;
+Assets/_Project/Scripts/Enemies/LastWarden.cs	72	private void OnDisable() { health.OnDied -= Die; stagger.OnStaggered -= Interrupt; Stop(); hit = null; if (telegraph != null) telegraph.enabled = false; }
+Assets/_Project/Scripts/Enemies/LastWarden.cs	75	private bool Inside(Vector3 p) => p.x >= arenaMin.x && p.x <= arenaMax.x && p.z >= arenaMin.y && p.z <= arenaMax.y;
+Assets/_Project/Scripts/Enemies/LastWarden.cs	98	if (Time.timeScale <= 0 || health.IsDead) return;
+Assets/_Project/Scripts/Enemies/MagicProjectile.cs	21	private void OnDisable() => Active.Remove(this);
+Assets/_Project/Scripts/Enemies/MagicProjectile.cs	33	if (finished || Time.timeScale <= 0) return;
+Assets/_Project/Scripts/Memory/EchoEnergy.cs	42	private void OnDisable()
+Assets/_Project/Scripts/Memory/EchoEnergy.cs	50	if (!health.IsDead && Time.timeScale > 0) Current = (int)System.Math.Min(Maximum, (long)Current + Mathf.Max(0, parryReward));
+Assets/_Project/Scripts/Memory/MemoryEchoPickup.cs	18	private void OnDisable() { if (recipient != null) recipient.OnChanged -= RefreshVisual; }
+Assets/_Project/Scripts/Memory/PlayerMemory.cs	29	private void OnDisable() { if (Stage != null) Stage.OnRestarting -= ResetSession; }
+Assets/_Project/Scripts/Memory/PlayerMemory.cs	33	Time.timeScale <= 0 || combat.State != CombatState.Normal || !ids.Add(echo.Id)) return false;
+Assets/_Project/Scripts/Player/EthanVisualAnimator.cs	68	private void OnDisable()
+Assets/_Project/Scripts/Player/EthanVisualAnimator.cs	100	if (UsingFallback || Time.timeScale <= 0) return;
+Assets/_Project/Scripts/Player/HumanoidAnimation.cs	88	private void OnDisable(){Release();if(graph.IsValid())graph.Destroy();}
+Assets/_Project/Scripts/Player/HumanoidAnimation.cs	89	private void OnDestroy(){if(parry!=null){parry.OnStarted-=BeginParry;parry.OnSucceeded-=ParrySucceeded;parry.OnFailed-=ParryFailed;}if(graph.IsValid())graph.Destroy();}
+Assets/_Project/Scripts/Player/HumanoidAnimation.cs	99	if(Time.timeScale<=0 && OwnsSkeleton)return true;
+Assets/_Project/Scripts/Player/HumanoidAnimation.cs	107	if(Time.timeScale>0)
+Assets/_Project/Scripts/Player/HumanoidPolish.cs	43	private void OnDisable()=>Restore();
+Assets/_Project/Scripts/Player/PlayerCombat.cs	101	private void OnDisable()
+Assets/_Project/Scripts/Player/PlayerCombat.cs	110	if (Time.timeScale <= 0) { InvalidateCombo(); return; }
+Assets/_Project/Scripts/Player/PlayerCombat.cs	150	Time.timeScale > 0 && suppressedFrame != Time.frameCount && !health.IsDead && State == CombatState.Normal && (stagger==null || !stagger.IsStaggered);
+Assets/_Project/Scripts/Player/PlayerCombat.cs	156	if(!isActiveAndEnabled || !movement.isActiveAndEnabled || !input.isActiveAndEnabled || Time.timeScale<=0 || health.IsDead || ActionsSuppressedThisFrame ||
+Assets/_Project/Scripts/Player/PlayerController.cs	52	if (movementCamera == null && Camera.main != null) movementCamera = Camera.main.transform;
+Assets/_Project/Scripts/Player/PlayerController.cs	69	if (!controller.enabled || movementCamera == null || Time.timeScale <= 0) return;
+Assets/_Project/Scripts/Player/PlayerController.cs	93	private void OnDisable()
+Assets/_Project/Scripts/Player/PlayerInputHandler.cs	39	private void OnDisable()
+Assets/_Project/Scripts/Player/PlayerRespawn.cs	36	if (Camera.main != null) Camera.main.GetComponent<IsometricCameraFollow>()?.SnapToTarget();
+Assets/_Project/Scripts/Player/QuaterniusPresentation.cs	28	private void OnDisable() { if(animation!=null)animation.Release();Show(false); }
+Assets/_Project/Scripts/Player/WeaponStyleVisual.cs	37	private void OnDisable()
+Assets/_Project/Scripts/Player/WeaponVisualPolish.cs	67	private void OnDisable()
+Assets/_Project/Scripts/Player/WeaponVisualPolish.cs	120	if(Time.timeScale<=0)return;
+Assets/_Project/Scripts/RPG/EnemyExperienceReward.cs	14	private void OnDisable() => health.OnDied -= Reward;
+Assets/_Project/Scripts/RPG/PlayerRpg.cs	79	if (Time.timeScale <= 0 || stats.Health.IsDead || stats.Health.CurrentHP >= stats.MaxHP ||
+Assets/_Project/Scripts/RPG/Stage01RpgSession.cs	13	private void OnDisable() => stage.OnRestarting -= ResetSession;
+Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs	20	view=Camera.main;var p=FindAnyObjectByType<PlayerCombat>();if(p!=null)player=p.transform;
+Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs	24	if(Time.timeScale<=0||Time.time<nextTick)return;nextTick=Time.time+.1f;
+Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs	26	if(actors==null||Time.time>=nextActors){actors=FindObjectsByType<Health>();nextActors=Time.time+.5f;}
+Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs	48	private void OnDisable()=>Restore();
+Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs	49	private void OnDestroy()=>Restore();
+Assets/_Project/Scripts/Stage/LivingDungeonAtmosphere.cs	31	private void OnDisable()
+Assets/_Project/Scripts/Stage/SealInterpretation.cs	27	private void OnDisable() { if (stage != null) Status.OnRestarting -= ResetReading; }
+Assets/_Project/Scripts/Stage/SealInterpretation.cs	32	if (!CanRead || Solved || Time.timeScale <= 0 || player.GetComponent<Health>().IsDead || player.State != CombatState.Normal ||
+Assets/_Project/Scripts/Stage/Stage01Progress.cs	36	private bool CanProgress => !health.IsDead && Time.timeScale > 0 && !IsComplete;
+Assets/_Project/Scripts/Stage/Stage01Progress.cs	37	private void Awake() { health = player.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); }
+Assets/_Project/Scripts/Stage/Stage01Progress.cs	39	private void OnDisable() { respawn.OnRespawning -= BeforeRespawn; respawn.OnRespawned -= AfterRespawn; }
+Assets/_Project/Scripts/Stage/Stage01Progress.cs	68	CompletionCount++; Advance(StageObjective.Complete); player.SuppressActionsThisFrame(); Time.timeScale = 0; return true;
+Assets/_Project/Scripts/Stage/Stage01Progress.cs	77	Time.timeScale = 1; restarting = true;
+Assets/_Project/Scripts/Stage/Stage02Lever.cs	17	private void OnDisable() => stage.OnPuzzleChanged -= Refresh;
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	43	public bool CanProgress => entry != null && Time.timeScale > 0 && !health.IsDead && !IsComplete;
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	44	private void Awake() { health = player.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); }
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	46	private void OnDisable() { respawn.OnRespawning -= BeforeRespawn; respawn.OnRespawned -= AfterRespawn; }
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	53	entry = new PlayerStageSnapshot(player); Time.timeScale = 1;
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	100	CompletionCount++; objective = 5; player.SuppressActionsThisFrame(); Time.timeScale = 0;
+Assets/_Project/Scripts/Stage/Stage02Progress.cs	108	Time.timeScale = 1; restarting = true; OnRestarting?.Invoke();
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	43	public bool CanProgress => entry != null && Time.timeScale > 0 && !health.IsDead && !IsComplete;
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	44	private void Awake() { health = player.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); memory = player.GetComponent<PlayerMemory>(); }
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	46	private void OnDisable() { respawn.OnRespawning -= BeforeRespawn; respawn.OnRespawned -= AfterRespawn; }
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	51	entry = new PlayerStageSnapshot(player); Time.timeScale = 1;
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	78	CompletionCount++; player.SuppressActionsThisFrame(); Time.timeScale = 0; Notify(Revelation, 30); return true;
+Assets/_Project/Scripts/Stage/Stage03Progress.cs	85	Time.timeScale = 1; restarting = true; OnRestarting?.Invoke();
+Assets/_Project/Scripts/Stage/Stage03Symbol.cs	18	private void OnDisable() => stage.OnPuzzleChanged -= Refresh;
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	34	public bool CanProgress => entry != null && Time.timeScale > 0 && !health.IsDead && !IsComplete;
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	36	private void Awake() { health = player.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); bossHealth = boss.GetComponent<Health>(); }
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	38	private void OnDisable()
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	47	entry = new PlayerStageSnapshot(player); Time.timeScale = 1; respawn.SetCheckpoint(startingCheckpoint);
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	63	CompletionCount++; player.SuppressActionsThisFrame(); Time.timeScale = 0; Notify(Revelation,25); return true;
+Assets/_Project/Scripts/Stage/Stage04Progress.cs	70	Time.timeScale = 1; OnRestarting?.Invoke(); BossDefeated = SwordCollected = false; CompletionCount = 0;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	54	private void Awake() { health = player.GetComponent<Health>(); bossHealth = boss.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); }
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	56	private void OnDisable()
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	62	if (ChoicePending || IsComplete) Time.timeScale = 1;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	67	entry = new PlayerStageSnapshot(player); Time.timeScale = 1; respawn.SetCheckpoint(startingCheckpoint); AfterRespawn(); UpdateCore();
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	75	if (entry == null || !BossDefeated || !gate.IsOpen || IsComplete || ChoicePending || health.IsDead || Time.timeScale <= 0 || player.State != CombatState.Normal || (choice != HollowEnding.Seal && choice != HollowEnding.Release)) return false;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	76	PendingEnding = choice; previewFrame = Time.frameCount; confirmationArmed = false; player.SuppressActionsThisFrame(); Time.timeScale = 0; return true;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	85	player.SuppressActionsThisFrame(); Time.timeScale = 0; UpdateCore(); return true;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	90	PendingEnding = HollowEnding.None; confirmationArmed = false; player.SuppressActionsThisFrame(); Time.timeScale = IsComplete ? 0 : 1;
+Assets/_Project/Scripts/Stage/Stage05Progress.cs	98	CancelChoice(); Time.timeScale = 1; OnRestarting?.Invoke(); Ending = PendingEnding = HollowEnding.None; CompletionCount = 0; BossDefeated = false;
+Assets/_Project/Scripts/Stage/StageClue.cs	19	if (Time.timeScale <= 0 || status.Player.GetComponent<Combat.Health>().IsDead) return;
+Assets/_Project/Scripts/Stage/StageGate.cs	20	if (!opening || Time.timeScale <= 0) return;
+Assets/_Project/Scripts/Stage/StageInteraction.cs	18	private bool CanInteract => Time.timeScale > 0 && !health.IsDead && combat.State == CombatState.Normal && !combat.ActionsSuppressedThisFrame;
+Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs	18	DontDestroyOnLoad(view.gameObject);view.operation=load;view.title=nextTitle;
+Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs	19	load.allowSceneActivation=false;SceneManager.sceneLoaded+=view.Arrived;view.StartCoroutine(view.Present());
+Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs	43	private void OnDestroy()
+Assets/_Project/Scripts/Stage/StageTransitionPresentation.cs	45	SceneManager.sceneLoaded-=Arrived;
+Assets/_Project/Scripts/Stage/StageTravel.cs	48	SceneManager.sceneLoaded += Arrived;
+Assets/_Project/Scripts/Stage/StageTravel.cs	49	var load=SceneManager.LoadSceneAsync(path, LoadSceneMode.Single);
+Assets/_Project/Scripts/Stage/StageTravel.cs	55	SceneManager.sceneLoaded -= Arrived; Clear(); throw;
+Assets/_Project/Scripts/Stage/StageTravel.cs	60	SceneManager.sceneLoaded -= Arrived;
+Assets/_Project/Scripts/Stage/StageTravel.cs	65	var result = SceneManager.GetActiveScene().path == destination ? pending : null; Clear(); return result;
+Assets/_Project/Scripts/UI/CombatHUD.cs	31	if (value) { previousTimeScale = Time.timeScale; Time.timeScale = 0; }
+Assets/_Project/Scripts/UI/CombatHUD.cs	32	else Time.timeScale = previousTimeScale;
+Assets/_Project/Scripts/UI/CombatHUD.cs	48	private void OnDisable() { if (IsPaused) SetPaused(false); }
+Assets/_Project/Scripts/UI/Stage01HUD.cs	107	IsPaused = value; player.SuppressActionsThisFrame(); Time.timeScale = value ? 0 : 1;
+Assets/_Project/Scripts/UI/Stage01HUD.cs	111	private void OnDisable() { if (IsPaused || (stage != null && Status.IsComplete)) Time.timeScale = 1; }

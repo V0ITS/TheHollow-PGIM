@@ -1,0 +1,2658 @@
+{
+  "schema": 1,
+  "status": "awaiting_human_verify",
+  "canonicalSource": ".planning/phases/14d-broken-sanctum/14d-SOURCE-AUDIT.md",
+  "scope": "Ten automated gates passed; art/control feel/physical DS4/Windows acceptance remains manual-pending. STOP14D.",
+  "evidenceFields": [
+    "id",
+    "gates",
+    "fixtureType",
+    "assertion",
+    "runLabel",
+    "method",
+    "exit",
+    "logPath",
+    "logSHA256",
+    "sourceFingerprint",
+    "status"
+  ],
+  "gates": [
+    {
+      "id": "D1",
+      "name": "audit/preservation",
+      "researchObligations": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D2",
+      "name": "ownership/preload",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S01",
+          "14D-S02",
+          "14D-S03",
+          "14D-S04",
+          "14D-S12"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D3",
+      "name": "spatial/navigation",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S05",
+          "14D-S06",
+          "14D-S09",
+          "14D-S10",
+          "14D-S13"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D4",
+      "name": "actual traversal",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S07",
+          "14D-S08",
+          "14D-S11"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D5",
+      "name": "boss encounter",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S14",
+          "14D-S15",
+          "14D-S16",
+          "14D-S17",
+          "14D-S21"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D6",
+      "name": "shared combat/parry",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S27",
+          "14D-S28",
+          "14D-S29",
+          "14D-S30",
+          "14D-S31"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D7",
+      "name": "defeat/reward",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S17",
+          "14D-S22",
+          "14D-S23",
+          "14D-S24",
+          "14D-S25"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D8",
+      "name": "timeline/reload",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S12",
+          "14D-S19",
+          "14D-S20",
+          "14D-S21",
+          "14D-S26",
+          "14D-S32"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D9",
+      "name": "earlier content/UI",
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S04",
+          "14D-S13",
+          "14D-S18",
+          "14D-S31"
+        ],
+        "preservation": "PASS",
+        "documents": "not applicable"
+      }
+    },
+    {
+      "id": "D10",
+      "name": "regression/handoff",
+      "researchObligations": [
+        "R37",
+        "R38"
+      ],
+      "status": "PASS",
+      "subchecks": {
+        "scenarios": [
+          "14D-S33",
+          "14D-S34",
+          "14D-S35",
+          "14D-S36",
+          "14D-S37",
+          "14D-S38"
+        ],
+        "preservation": "PASS",
+        "documents": {
+          "pages": 6,
+          "embeddedImages": 1,
+          "textCharacters": 16931,
+          "flowchartPixels": [
+            1680,
+            1470
+          ],
+          "files": {
+            "Game-Design-Document-The-Hollow-Below.pdf": "22c2cd7436f4a5b2788a1e99dd9295b499ce004ff0321e3b6a20086e9973227d",
+            "Docs/GDD_FLOWCHART.png": "cf31e450f1dbc9f66bbb18a3f48d9b7ccd111d0091a6f64791b894d1aabbdb2c",
+            "Docs/GAME_DESIGN_DOCUMENT.md": "74fc53fe20c3d64893105ecea1e8a886f95287d2f9da9307534a7b43f773e41c",
+            "Docs/build_gdd.py": "61a5259758a4942014bf80a56095aa541ea762d75ec0d333ce8ff4758c78c757"
+          }
+        }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "14D-S01",
+      "gates": [
+        "D2"
+      ],
+      "fixtureType": "S",
+      "research": [
+        4,
+        5,
+        6
+      ],
+      "assertion": "Four initialize, five loaded scenes, no missing scripts, preload not arrival",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S02",
+      "gates": [
+        "D2"
+      ],
+      "fixtureType": "T/S",
+      "research": [
+        4
+      ],
+      "assertion": "One identical player throughout route/reloads",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S03",
+      "gates": [
+        "D2"
+      ],
+      "fixtureType": "T",
+      "research": [
+        4,
+        8,
+        13
+      ],
+      "assertion": "One identical camera/listener; continuous tracking",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S04",
+      "gates": [
+        "D2",
+        "D9"
+      ],
+      "fixtureType": "T/S",
+      "research": [
+        4,
+        33,
+        34
+      ],
+      "assertion": "One input/HUD/session; correct current status/targets/slots/journal",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-dark-ui",
+          "method": "DarkUIChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-dark-ui.log",
+          "logSHA256": "611c124be1adcaf2562a5bb12a4fc577a4e009c72bdcb45d6fced9e36e14820a",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_UI15A_RUNTIME_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-focused",
+          "method": "AttackParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-focused.log",
+          "logSHA256": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_15B_FOCUSED_OK",
+            "15B_STYLE_PASS RustySword",
+            "15B_STYLE_PASS Greatsword",
+            "15B_STYLE_PASS BattleAxe",
+            "15B_STYLE_PASS GuardianBlade",
+            "15B_BUFFER_PASS consume",
+            "15B_BUFFER_PASS early-expired",
+            "15B_BUFFER_PASS stall-expired",
+            "15B_BUFFER_PASS pause",
+            "15B_BUFFER_PASS stun",
+            "15B_BUFFER_PASS death",
+            "15B_BUFFER_PASS reset",
+            "15B_BUFFER_PASS disable",
+            "15B_BUFFER_PASS input-disable",
+            "15B_BUFFER_PASS suppression",
+            "15B_BUFFER_PASS weapon-switch",
+            "15B_LIFECYCLE_PASS",
+            "15B_EXTENDED_PASS buffered=4 rejected=4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S05",
+      "gates": [
+        "D3"
+      ],
+      "fixtureType": "T",
+      "research": [
+        10,
+        11
+      ],
+      "assertion": "Walk Archive to Sanctum through correctly gated connector",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S06",
+      "gates": [
+        "D3"
+      ],
+      "fixtureType": "T",
+      "research": [
+        12,
+        13
+      ],
+      "assertion": "Walk Sanctum to Archive without state loss",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S07",
+      "gates": [
+        "D4"
+      ],
+      "fixtureType": "T",
+      "research": [
+        11,
+        31
+      ],
+      "assertion": "Full Forsaken to Drowned to Archive to Sanctum approach by movement input",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S08",
+      "gates": [
+        "D4"
+      ],
+      "fixtureType": "T",
+      "research": [
+        12,
+        31
+      ],
+      "assertion": "Uninterrupted reverse to Forsaken; identity/progress retained",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S09",
+      "gates": [
+        "D3"
+      ],
+      "fixtureType": "S/T",
+      "research": [
+        2,
+        7
+      ],
+      "assertion": "First roots fixed; bounds/home/patrol translated once; no obstructive overlap",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S10",
+      "gates": [
+        "D3"
+      ],
+      "fixtureType": "S/T",
+      "research": [
+        8,
+        9
+      ],
+      "assertion": "No gaps/falling/blocked seams; clearance/bidirectional complete NavMesh",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S11",
+      "gates": [
+        "D4"
+      ],
+      "fixtureType": "T",
+      "research": [
+        11,
+        12,
+        13
+      ],
+      "assertion": "No player placement/direct controller movement/warp/fade/Single-load in traversal; stable hysteresis",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S12",
+      "gates": [
+        "D2",
+        "D8"
+      ],
+      "fixtureType": "S",
+      "research": [
+        5,
+        6,
+        28,
+        29,
+        30
+      ],
+      "assertion": "Paused preload/reentry/disable/two reloads preserve all sentinels; safe unload/subscriptions",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S13",
+      "gates": [
+        "D3",
+        "D9"
+      ],
+      "fixtureType": "T/S",
+      "research": [
+        9,
+        10,
+        31,
+        32
+      ],
+      "assertion": "Earlier puzzles/rewards/checkpoints and resident IDs/patrol/EXP intact; seals/endcap/noRegion5",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S14",
+      "gates": [
+        "D5"
+      ],
+      "fixtureType": "B",
+      "research": [
+        14
+      ],
+      "assertion": "Idle/invulnerable outside arena, activation only current permitted region; retreat reset",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S15",
+      "gates": [
+        "D5"
+      ],
+      "fixtureType": "B",
+      "research": [
+        15
+      ],
+      "assertion": "Trial pattern/damage/windup/recovery/range match baseline",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S16",
+      "gates": [
+        "D5"
+      ],
+      "fixtureType": "B",
+      "research": [
+        16
+      ],
+      "assertion": "Threshold50% once,1.5s transition cancels hit, exact LastStand pattern/recoveries",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S17",
+      "gates": [
+        "D5",
+        "D7"
+      ],
+      "fixtureType": "B/S",
+      "research": [
+        22
+      ],
+      "assertion": "Defeat once; no postdeath hit/telegraph/collider/nav; gate/revelation/EXP25 once",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S18",
+      "gates": [
+        "D9"
+      ],
+      "fixtureType": "S",
+      "research": [
+        33
+      ],
+      "assertion": "Shared boss HUD name/phase/HP/visibility on entry/pause/inventory/death/defeat/reentry",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-dark-ui",
+          "method": "DarkUIChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-dark-ui.log",
+          "logSHA256": "611c124be1adcaf2562a5bb12a4fc577a4e009c72bdcb45d6fced9e36e14820a",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_UI15A_RUNTIME_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-focused",
+          "method": "AttackParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-focused.log",
+          "logSHA256": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_15B_FOCUSED_OK",
+            "15B_STYLE_PASS RustySword",
+            "15B_STYLE_PASS Greatsword",
+            "15B_STYLE_PASS BattleAxe",
+            "15B_STYLE_PASS GuardianBlade",
+            "15B_BUFFER_PASS consume",
+            "15B_BUFFER_PASS early-expired",
+            "15B_BUFFER_PASS stall-expired",
+            "15B_BUFFER_PASS pause",
+            "15B_BUFFER_PASS stun",
+            "15B_BUFFER_PASS death",
+            "15B_BUFFER_PASS reset",
+            "15B_BUFFER_PASS disable",
+            "15B_BUFFER_PASS input-disable",
+            "15B_BUFFER_PASS suppression",
+            "15B_BUFFER_PASS weapon-switch",
+            "15B_LIFECYCLE_PASS",
+            "15B_EXTENDED_PASS buffered=4 rejected=4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S19",
+      "gates": [
+        "D8"
+      ],
+      "fixtureType": "S",
+      "research": [
+        26,
+        29,
+        30
+      ],
+      "assertion": "Committed defeated state survives backtracking/death/two reloads without replay",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S20",
+      "gates": [
+        "D8"
+      ],
+      "fixtureType": "S",
+      "research": [
+        25,
+        27
+      ],
+      "assertion": "Uncommitted victory rolls back inventory/EXP/gate, including earlier-region restart",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S21",
+      "gates": [
+        "D5",
+        "D8"
+      ],
+      "fixtureType": "B/S",
+      "research": [
+        17,
+        30
+      ],
+      "assertion": "Pause/death in windup/phase2, disable/noncurrent/unload quiesce safely",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S22",
+      "gates": [
+        "D7"
+      ],
+      "fixtureType": "S",
+      "research": [
+        23
+      ],
+      "assertion": "Guardian inaccessible before victory; actual E/Square pickup after defeat",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S23",
+      "gates": [
+        "D7"
+      ],
+      "fixtureType": "S",
+      "research": [
+        23,
+        33
+      ],
+      "assertion": "Full inventory leaves collectible; free slot permits one item, correct slot/UI",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S24",
+      "gates": [
+        "D7"
+      ],
+      "fixtureType": "B/S",
+      "research": [
+        24
+      ],
+      "assertion": "Equip exact+4/no stacking; actual damage; completion needs defeat+loot+gate",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S25",
+      "gates": [
+        "D7"
+      ],
+      "fixtureType": "S",
+      "research": [
+        22,
+        23,
+        29
+      ],
+      "assertion": "Spam/reentry/new boss instance cannot duplicate item/EXP/revelation",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S26",
+      "gates": [
+        "D8"
+      ],
+      "fixtureType": "S",
+      "research": [
+        25,
+        26,
+        29
+      ],
+      "assertion": "Loot/equip/EXP follow checkpoint timeline; rollback permits earning again",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S27",
+      "gates": [
+        "D6"
+      ],
+      "fixtureType": "B/R",
+      "research": [
+        18,
+        21
+      ],
+      "assertion": "F/L1 Slash/Sweep parry/Judgment rejection; four-weapon recovery/.1 buffer/exact timers",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-focused",
+          "method": "AttackParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-focused.log",
+          "logSHA256": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_15B_FOCUSED_OK",
+            "15B_STYLE_PASS RustySword",
+            "15B_STYLE_PASS Greatsword",
+            "15B_STYLE_PASS BattleAxe",
+            "15B_STYLE_PASS GuardianBlade",
+            "15B_BUFFER_PASS consume",
+            "15B_BUFFER_PASS early-expired",
+            "15B_BUFFER_PASS stall-expired",
+            "15B_BUFFER_PASS pause",
+            "15B_BUFFER_PASS stun",
+            "15B_BUFFER_PASS death",
+            "15B_BUFFER_PASS reset",
+            "15B_BUFFER_PASS disable",
+            "15B_BUFFER_PASS input-disable",
+            "15B_BUFFER_PASS suppression",
+            "15B_BUFFER_PASS weapon-switch",
+            "15B_LIFECYCLE_PASS",
+            "15B_EXTENDED_PASS buffered=4 rejected=4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S28",
+      "gates": [
+        "D6"
+      ],
+      "fixtureType": "B",
+      "research": [
+        18,
+        20,
+        21
+      ],
+      "assertion": "Echo damage/cost50/cooldown4,+25 parry energy; forbidden cancel states rejected",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S29",
+      "gates": [
+        "D6"
+      ],
+      "fixtureType": "B",
+      "research": [
+        15,
+        19,
+        20
+      ],
+      "assertion": "Basic/heavy/combo/Counter/incoming damage, dodge i-frames, LOS unchanged",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S30",
+      "gates": [
+        "D6"
+      ],
+      "fixtureType": "B",
+      "research": [
+        15,
+        19
+      ],
+      "assertion": "Extra colliders/repeated frames cause no duplicate hit",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S31",
+      "gates": [
+        "D6",
+        "D9"
+      ],
+      "fixtureType": "B/S",
+      "research": [
+        17,
+        21,
+        34
+      ],
+      "assertion": "Death/stun/pause/disable/reset suppress queued attacks/parry; no replay",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-dark-ui",
+          "method": "DarkUIChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-dark-ui.log",
+          "logSHA256": "611c124be1adcaf2562a5bb12a4fc577a4e009c72bdcb45d6fced9e36e14820a",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_UI15A_RUNTIME_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-focused",
+          "method": "AttackParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-focused.log",
+          "logSHA256": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_15B_FOCUSED_OK",
+            "15B_STYLE_PASS RustySword",
+            "15B_STYLE_PASS Greatsword",
+            "15B_STYLE_PASS BattleAxe",
+            "15B_STYLE_PASS GuardianBlade",
+            "15B_BUFFER_PASS consume",
+            "15B_BUFFER_PASS early-expired",
+            "15B_BUFFER_PASS stall-expired",
+            "15B_BUFFER_PASS pause",
+            "15B_BUFFER_PASS stun",
+            "15B_BUFFER_PASS death",
+            "15B_BUFFER_PASS reset",
+            "15B_BUFFER_PASS disable",
+            "15B_BUFFER_PASS input-disable",
+            "15B_BUFFER_PASS suppression",
+            "15B_BUFFER_PASS weapon-switch",
+            "15B_LIFECYCLE_PASS",
+            "15B_EXTENDED_PASS buffered=4 rejected=4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S32",
+      "gates": [
+        "D8"
+      ],
+      "fixtureType": "S",
+      "research": [
+        25,
+        26,
+        27,
+        28,
+        30
+      ],
+      "assertion": "Four-region checkpoint rollback atomic; ground/pin/engagement/projectile guards",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-four-region",
+          "method": "FourRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-four-region.log",
+          "logSHA256": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_RUNTIME_GATES_OK",
+            "HOLLOW_14D_INITIALIZATION_GEOMETRY_OK",
+            "HOLLOW_14D_CONTINUOUS_ROUTE_OK",
+            "HOLLOW_14D_B_COMBAT_OK",
+            "HOLLOW_14D_B_BASIC_ONLY_VICTORY_OK",
+            "HOLLOW_14D_UNLOAD_GUARDS_OK",
+            "HOLLOW_14D_TWO_TIMELINES_RELOAD_OK",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=False",
+            "HOLLOW_14D_ACTUAL_RELOAD_OK defeated=True",
+            "HOLLOW_14D_WEAPON_CANCEL_OK RustySword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK Greatsword",
+            "HOLLOW_14D_WEAPON_CANCEL_OK BattleAxe",
+            "HOLLOW_14D_WEAPON_CANCEL_OK GuardianBlade",
+            "HOLLOW_14D_BUFFER_SAFETY_OK early-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stall-expired",
+            "HOLLOW_14D_BUFFER_SAFETY_OK pause",
+            "HOLLOW_14D_BUFFER_SAFETY_OK stun",
+            "HOLLOW_14D_BUFFER_SAFETY_OK death",
+            "HOLLOW_14D_BUFFER_SAFETY_OK reset",
+            "HOLLOW_14D_BUFFER_SAFETY_OK disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK input-disable",
+            "HOLLOW_14D_BUFFER_SAFETY_OK suppression",
+            "HOLLOW_14D_BUFFER_SAFETY_OK weapon-switch"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-lifecycle",
+          "method": "FourRegionChecks.RunLifecycle",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log",
+          "logSHA256": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14D_LIFECYCLE_OK",
+            "HOLLOW_14D_PRELOAD_SENTINELS_OK",
+            "HOLLOW_14D_WARDEN_PERMISSION_OK",
+            "HOLLOW_14D_STAGE_TIMELINE_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S33",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        35
+      ],
+      "assertion": "Fresh14A exit0 and positive marker",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-foundation",
+          "method": "WorldFoundationChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-foundation.log",
+          "logSHA256": "a4200db2f673e4fe11e31b4ba6957f79346aea73188b3a8545ad5f377b6b024a",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_ONE_WORLD_14A_POSITIVE_GATES_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S34",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        35
+      ],
+      "assertion": "Fresh14B exit0 and runtime marker",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-connection",
+          "method": "FirstConnectionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-connection.log",
+          "logSHA256": "c24b14006d32f63b4e300c2d115b93c00d51d75ae3099b2cd16e1321003dd22f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14B_RUNTIME_GATES_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S35",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        35
+      ],
+      "assertion": "Fresh14C exit0 and runtime marker",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-three-region",
+          "method": "ThreeRegionChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-three-region.log",
+          "logSHA256": "25dda3b1bbdf4c3d3c42606129f862f8ace728c71d4bbd44969c716a93186c58",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_14C_RUNTIME_GATES_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S36",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        36
+      ],
+      "assertion": "Fresh15A exit0 and UI marker",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-dark-ui",
+          "method": "DarkUIChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-dark-ui.log",
+          "logSHA256": "611c124be1adcaf2562a5bb12a4fc577a4e009c72bdcb45d6fced9e36e14820a",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_UI15A_RUNTIME_OK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S37",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        36
+      ],
+      "assertion": "Fresh15B exit0, four style markers/all11 buffer-safety cases",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-focused",
+          "method": "AttackParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-focused.log",
+          "logSHA256": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_15B_FOCUSED_OK",
+            "15B_STYLE_PASS RustySword",
+            "15B_STYLE_PASS Greatsword",
+            "15B_STYLE_PASS BattleAxe",
+            "15B_STYLE_PASS GuardianBlade",
+            "15B_BUFFER_PASS consume",
+            "15B_BUFFER_PASS early-expired",
+            "15B_BUFFER_PASS stall-expired",
+            "15B_BUFFER_PASS pause",
+            "15B_BUFFER_PASS stun",
+            "15B_BUFFER_PASS death",
+            "15B_BUFFER_PASS reset",
+            "15B_BUFFER_PASS disable",
+            "15B_BUFFER_PASS input-disable",
+            "15B_BUFFER_PASS suppression",
+            "15B_BUFFER_PASS weapon-switch",
+            "15B_LIFECYCLE_PASS",
+            "15B_EXTENDED_PASS buffered=4 rejected=4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14D-S38",
+      "gates": [
+        "D10"
+      ],
+      "fixtureType": "R",
+      "research": [
+        36
+      ],
+      "assertion": "Fresh Combat/EnemyParry/integrated13A.1legacy exits0 and gameplay/pose markers",
+      "status": "PASS",
+      "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+      "proofs": [
+        {
+          "runLabel": "acceptance-02-combat",
+          "method": "CombatChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-combat.log",
+          "logSHA256": "bc938552b93d7b5040e42a5de8cc360d1653a2d909f801fc89ea5bbe79eacdc5",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_COMBAT_CHECKS_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-enemy-parry",
+          "method": "EnemyParryChecks.Run",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-enemy-parry.log",
+          "logSHA256": "c1d5366b238f04b0310f85428dd433886120ce649490fac076d471f73e30c032",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_ENEMY_PARRY_CHECKS_OK"
+          ]
+        },
+        {
+          "runLabel": "acceptance-02-integrated-legacy",
+          "method": "ParryAnimationChecks.RunIntegrated",
+          "exit": 0,
+          "logPath": "Docs/Evidence/Phase14D/acceptance-02-integrated-legacy.log",
+          "logSHA256": "5a2aeb82a4a8faeff53cfde3d24159119a1643b74aad720902d67ac13ceb51e4",
+          "sourceFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+          "requiredMarkers": [
+            "HOLLOW_PARRY_ANIMATION_13A1_CHECKS_OK",
+            "HOLLOW_PARRY_PRESENTATION_ASSERTIONS_OK captures=skipped",
+            "HOLLOW_COMBO_COMBAT_CHECKS_OK",
+            "HOLLOW_WEAPON_STYLES_CHECKS_OK",
+            "HOLLOW_CORE_ACCEPTANCE_CHECKS_OK",
+            "HOLLOW_CONNECTED_WORLD_12C6_CHECKS_OK",
+            "HOLLOW_RPG_CHECKS_OK",
+            "HOLLOW_MEMORY_CHECKS_OK",
+            "HOLLOW_STAGE01_CHECKS_OK",
+            "HOLLOW_STAGE02_CHECKS_OK",
+            "HOLLOW_STAGE03_CHECKS_OK",
+            "HOLLOW_STAGE04_CHECKS_OK",
+            "HOLLOW_STAGE05_CHECKS_OK"
+          ]
+        }
+      ]
+    }
+  ],
+  "manualPending": [
+    "art/readability/camera/audio",
+    "motion/control feel",
+    "physical DS4 USB/Bluetooth",
+    "Windows build and profiling"
+  ],
+  "aggregation": "Frozen actual processes, unchanged assertion sources, full logs, timings and continuous trace validated.",
+  "freezeLabel": "acceptance-02",
+  "trace": {
+    "path": "Docs/Evidence/Phase14D/acceptance-02-four-region/continuous-traversal.tsv",
+    "sha256": "ca4f4aa79863feed406ff903951a51ac59cfefe6d9c00cf0a7a47421c6864272",
+    "rows": 9155,
+    "crossings": [
+      "forsaken",
+      "drowned",
+      "archive",
+      "sanctum",
+      "archive",
+      "drowned",
+      "forsaken"
+    ]
+  },
+  "verifierAmendment": {
+    "reason": "Correct == false positive; retain assignment/direct-motion rejection. Authorize only optional narrative document.",
+    "originalFingerprint": "e117f1f883f04505a72a969f9e1e690925c791ef6af180b094d2499f8d1eb340",
+    "currentVerifierFingerprint": "01e04ed9ad6e440cd0baf19112ae1a64d5cb73bd781500fbe813fd87e23fb278",
+    "changes": {
+      "Docs/Evidence/Phase14D/allowlist.json": {
+        "before": "3df8e873815ca2df3941c4ae18206864c3aedbe2f76cdf13e76c52df5b2a11a3",
+        "after": "6234e54f876ce56be9675710a038c9583988ce66980a290ab1b062aeb9cc2581"
+      },
+      "Docs/Evidence/Phase14D/verify.py": {
+        "before": "33454e0c0a1161b801e209b6e469910cfacc990f463840289d22b1f8cab38dff",
+        "after": "607d879390d972170144a50dbe9ac58b92fc20fda318a9ab4044837bb7093efa"
+      }
+    },
+    "originalEvidenceHashes": {
+      "Docs/Evidence/Phase14D/acceptance-02-freeze-check.json": "1a684e89e6c73b40c5eb5eae728eff48ecf4e67087ebdcff2463691712a0e543",
+      "Docs/Evidence/Phase14D/acceptance-02-regression-check.json": "bdbe3cb812f1fe7cfb6c0e86fa03c36ba8a0011ffefe2c0919a417da20432a1a",
+      "Docs/Evidence/Phase14D/acceptance-02-four-region-launch.json": "4bb923895a84fb1da56544f8fa963005110ab5c9ccc6f1a96d0be5db81c09532",
+      "Docs/Evidence/Phase14D/acceptance-02-four-region-result.json": "980d2cdf7743e1496a0b3a1a253d9d879aa0c4faeb34fd48f2b1aabc9058bb86",
+      "Docs/Evidence/Phase14D/acceptance-02-four-region.log": "565e2c6eca39178c07de6cc6da2d3d5ab2e72a384a3722090558c1f92dd55182",
+      "Docs/Evidence/Phase14D/acceptance-02-lifecycle-launch.json": "36ff6c5cb081f94ce4b45606cc1f8e6b6f05512fe3cb25fe3f06a398249ec4bc",
+      "Docs/Evidence/Phase14D/acceptance-02-lifecycle-result.json": "a9bb961378676386bd34f352ef2aef4388cf1d83360dd1426dd18b0695d42f2b",
+      "Docs/Evidence/Phase14D/acceptance-02-lifecycle.log": "e367a7922d5b94758b3ab88477caa77ca00caf97f8dc4cb500b4284611135412",
+      "Docs/Evidence/Phase14D/acceptance-02-foundation-launch.json": "1d021ee4ba63554a6c09e7fa8831db6401c6312f86d206dc6d40f2db21e8a100",
+      "Docs/Evidence/Phase14D/acceptance-02-foundation-result.json": "023691441b81251a3e36443fea9c7c83386e76ed7e141c1327096436b83197c9",
+      "Docs/Evidence/Phase14D/acceptance-02-foundation.log": "a4200db2f673e4fe11e31b4ba6957f79346aea73188b3a8545ad5f377b6b024a",
+      "Docs/Evidence/Phase14D/acceptance-02-connection-launch.json": "0e4952b051cbcb3787119f084c8c61f9d9a0bfccb3a68704c1f51a7dcf230c04",
+      "Docs/Evidence/Phase14D/acceptance-02-connection-result.json": "40b822d2f8fe1b6620410c4ac7642f351734faf5be56ed29a3ebca20d7d85be5",
+      "Docs/Evidence/Phase14D/acceptance-02-connection.log": "c24b14006d32f63b4e300c2d115b93c00d51d75ae3099b2cd16e1321003dd22f",
+      "Docs/Evidence/Phase14D/acceptance-02-three-region-launch.json": "514c69bd62b8b162c126772047f5c1f5ce1f9b67f487ade4038c0fa945b2ca08",
+      "Docs/Evidence/Phase14D/acceptance-02-three-region-result.json": "ef36218820cb8374adebc59fd85576efefa5f90c3eceb3351a41a04e81df7644",
+      "Docs/Evidence/Phase14D/acceptance-02-three-region.log": "25dda3b1bbdf4c3d3c42606129f862f8ace728c71d4bbd44969c716a93186c58",
+      "Docs/Evidence/Phase14D/acceptance-02-dark-ui-launch.json": "0cc2fef72409f127fe1bf59ed9dc9e429bf1e1dfeaab660cec807d1620a788e1",
+      "Docs/Evidence/Phase14D/acceptance-02-dark-ui-result.json": "3a8359d9831b189b31ede8a488423500f7a36c6f5e247e5ac367ff947d8b80d4",
+      "Docs/Evidence/Phase14D/acceptance-02-dark-ui.log": "611c124be1adcaf2562a5bb12a4fc577a4e009c72bdcb45d6fced9e36e14820a",
+      "Docs/Evidence/Phase14D/acceptance-02-focused-launch.json": "601a28c69c644e3aabe8cc8cf412853834463b29717828d606b79aa5601bbdd0",
+      "Docs/Evidence/Phase14D/acceptance-02-focused-result.json": "ad74b89e0d084742f4f5c0fd1bcd085ffcbbf4f481ba21bcf3494fd14ae42264",
+      "Docs/Evidence/Phase14D/acceptance-02-focused.log": "1c7b664cd440ca4dbf3f7a923c22bae11270d85093de658bc1dbde4474b2132f",
+      "Docs/Evidence/Phase14D/acceptance-02-combat-launch.json": "ba4f4989e8d8bfd7eb838e2975c891a649d724eadd9fd2b29d5c71d8acafea03",
+      "Docs/Evidence/Phase14D/acceptance-02-combat-result.json": "53e78cb613660543321dff984633ff893174e7109ff5be6272b7bd5cab68c932",
+      "Docs/Evidence/Phase14D/acceptance-02-combat.log": "bc938552b93d7b5040e42a5de8cc360d1653a2d909f801fc89ea5bbe79eacdc5",
+      "Docs/Evidence/Phase14D/acceptance-02-enemy-parry-launch.json": "2cb4cab172a0fd9c595eb2a522112a428f79b94ceeb6b6927e0fd05737543efe",
+      "Docs/Evidence/Phase14D/acceptance-02-enemy-parry-result.json": "87ab45b69eb790f99bb896674425fe8f5904066a543836e2d762f5d5d1a576a5",
+      "Docs/Evidence/Phase14D/acceptance-02-enemy-parry.log": "c1d5366b238f04b0310f85428dd433886120ce649490fac076d471f73e30c032",
+      "Docs/Evidence/Phase14D/acceptance-02-integrated-legacy-launch.json": "489860fea921eee615049d825d7b9354ded33248900083c5b83cb8bb1e5283f7",
+      "Docs/Evidence/Phase14D/acceptance-02-integrated-legacy-result.json": "f76f83b2da5252af02a930491a01ba3a750f8b040e18b2a80332c25ac72092ac",
+      "Docs/Evidence/Phase14D/acceptance-02-integrated-legacy.log": "5a2aeb82a4a8faeff53cfde3d24159119a1643b74aad720902d67ac13ceb51e4",
+      "Docs/Evidence/Phase14D/acceptance-02-four-region/continuous-traversal.tsv": "ca4f4aa79863feed406ff903951a51ac59cfefe6d9c00cf0a7a47421c6864272",
+      "Docs/Evidence/Phase14D/acceptance-02-focused/timings-extended.tsv": "7936423f9bd92ce0ad5be71a5ba62f0c7cad2303628558a0d4fd8af4ec25f6b6",
+      "Docs/Evidence/Phase14D/acceptance-02-focused/timings.tsv": "7be6a059434347ab151c637524643a4c3e270a98fa0881006b0fbf808381cac7"
+    },
+    "runtimeAssetsSettingsRunners": "byte-identical to original freeze"
+  }
+}

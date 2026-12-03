@@ -1,0 +1,28 @@
+{
+  "status": "OPEN_UNATTRIBUTED",
+  "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "timeoutSeconds": 1350,
+  "terminatedPlayerExit": 1,
+  "completedNormally": false,
+  "successfulChecks": [
+    "startup ownership/input/audio observer active",
+    "Forsaken key/gate physical traversal",
+    "Drowned input puzzle/reward/traversal",
+    "Archive memory/puzzle physical traversal"
+  ],
+  "exceptionInLog": false,
+  "missingEvidence": [
+    "runtime-summary.json",
+    "runtime-trace.tsv",
+    "frames.tsv",
+    "process-memory samples (old runner did not persist on timeout)",
+    "window/focus samples"
+  ],
+  "conclusion": "Reached Sanctum arrival after Archive puzzle; no further check or exception logged before external timeout. No evidence distinguishing suspension, hang or another cause. Not a PASS. No speculative source/settings fix. Retry same executable with read-only external owned-window observation; retain this failure.",
+  "hashes": {
+    "Docs/Evidence/Phase19/qa-journey-02-launch.json": "c79e809a3ff02fdde2e284e0aaf50bca5d42e55485aa45ec964caa4c1ecd468c",
+    "Docs/Evidence/Phase19/qa-journey-02-timeout.json": "160e59d9626e2abc4798d48cae78d24c86b34a5843076b2de9f8a35d0f990fbc",
+    "Docs/Evidence/Phase19/qa-journey-02/Player.log": "2cf476da75b9ce07bfcfcd1dba659531a39f4a1e025df87e40c312815b4ef8a5",
+    "Docs/Evidence/Phase19/qa-journey-02/available-counters.tsv": "5407d5cdcd50c790089c2c5324b8780e6867c3a1863793a6d069cdb9628a7c2f"
+  }
+}

@@ -1,0 +1,11 @@
+--- baseline/Assets/_Project/Editor/AtmosphereAudit.cs
++++ Assets/_Project/Editor/AtmosphereAudit.cs
+@@ -12,7 +12,7 @@
+ {
+     public static class AtmosphereAudit
+     {
+-        public static string Evidence=>System.Environment.GetCommandLineArgs().Contains("-hollowConnected")?ConnectedWorldChecks.Evidence:"D:/HollowAtmosphere12C5/Evidence";
++        public static string Evidence=>ParryAnimationChecks.Active?ParryAnimationChecks.Evidence:System.Environment.GetCommandLineArgs().Contains("-hollowConnected")?ConnectedWorldChecks.Evidence:"D:/HollowAtmosphere12C5/Evidence";
+         public static void Run()
+         {
+             var text=new StringBuilder("scene\tobject\ttype\tposition\tdetail\n");int total=0;

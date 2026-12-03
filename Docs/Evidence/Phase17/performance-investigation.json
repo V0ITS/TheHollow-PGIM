@@ -1,0 +1,135 @@
+{
+  "runs": {
+    "baseline-start-01": {
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "graphicsAPI": "Direct3D12",
+      "seconds": 30.006754000000004,
+      "frames": 4227,
+      "averageFPS": 140.86828585324488,
+      "p95Ms": 7.711300000003973,
+      "p99Ms": 13.94040000000274,
+      "maxMs": 61.55979999999772,
+      "focused": true,
+      "initialLoadMs": [
+        716.8242797851562,
+        780.344970703125,
+        68.45045471191406,
+        39.32809829711914,
+        41.9011116027832
+      ],
+      "result": {
+        "playerExit": 0,
+        "wrapperExit": 0,
+        "logSHA256": "17c0dc4e4ad9fccb3cf7b3d7c4deccdf10b3842d5d271758135d1e3a0ae24ae8",
+        "sourceFingerprint": "7395a4ee7ae1d12b50c3f0bafec925050adc59061c18c0d85e4a2b65aad0b875"
+      },
+      "performanceSHA256": "d2f1958bf1181ad1750502de2ddcb6ef0696905dd78c704a7ff4ebb7500c9176"
+    },
+    "journey-02": {
+      "gpu": "Intel(R) UHD Graphics",
+      "graphicsAPI": "Direct3D11",
+      "seconds": 189.5598131,
+      "frames": 12171,
+      "averageFPS": 64.20664697310782,
+      "p95Ms": 7.796700000000101,
+      "p99Ms": 9.014499999992154,
+      "maxMs": 104306.44420000001,
+      "focused": false,
+      "initialLoadMs": [
+        702.5940551757812,
+        734.852294921875,
+        63.0040168762207,
+        39.11304473876953,
+        42.01221466064453
+      ],
+      "result": {
+        "playerExit": 3,
+        "wrapperExit": 1,
+        "logSHA256": "9b041cc2ffe1d0942cd1d625b83876aa31b4e002425f56b373850e0696409714",
+        "sourceFingerprint": "eed5fc3e71fb0886649e24ad451ed56b11364fc8d854857fe59c3e044b44ee56"
+      },
+      "performanceSHA256": "a0f8f0937fe67c600860bdf94b761013d4ccd9cbd17d059898d90d232e05e390"
+    },
+    "journey-03": {
+      "gpu": "Intel(R) UHD Graphics",
+      "graphicsAPI": "Direct3D11",
+      "seconds": 401.8842113,
+      "frames": 55323,
+      "averageFPS": 137.6590531413096,
+      "p95Ms": 8.905800000036379,
+      "p99Ms": 14.095900000000938,
+      "maxMs": 97.86850000000413,
+      "focused": true,
+      "initialLoadMs": [
+        689.8715209960938,
+        782.0386962890625,
+        61.994075775146484,
+        39.25371170043945,
+        49.407958984375
+      ],
+      "result": {
+        "playerExit": 0,
+        "wrapperExit": 0,
+        "logSHA256": "402f4c0da3a7c985215ef0c9a9e84a0c77e6397a13350ad02948a75f778ba694",
+        "sourceFingerprint": "eed5fc3e71fb0886649e24ad451ed56b11364fc8d854857fe59c3e044b44ee56"
+      },
+      "performanceSHA256": "5dae999a0cf3cbc27b5fb987aa5a48822f5329dc7799f2c54cc3b5e256ec9ace"
+    },
+    "idle-01": {
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "graphicsAPI": "Direct3D12",
+      "seconds": 30.000135200000003,
+      "frames": 4183,
+      "averageFPS": 139.43270495660965,
+      "p95Ms": 8.784900000009088,
+      "p99Ms": 11.340999999994494,
+      "maxMs": 14.974999999999739,
+      "focused": true,
+      "initialLoadMs": [
+        4501.8173828125,
+        583.2805786132812,
+        134.3097686767578,
+        120.05329132080078,
+        80.64842224121094
+      ],
+      "result": {
+        "playerExit": 0,
+        "wrapperExit": 0,
+        "logSHA256": "3adf709087797c3cc4e942fdb7568b09038d7f300613cc3f57c1b49878c11a60",
+        "sourceFingerprint": "eed5fc3e71fb0886649e24ad451ed56b11364fc8d854857fe59c3e044b44ee56"
+      },
+      "performanceSHA256": "bfec1d3321139a4a55e008cdf184ca1e3f12c59e29f563185761b1f28307e315"
+    }
+  },
+  "historicalHitchMs": 1816.26,
+  "historicalHitchStatus": "OPEN_UNATTRIBUTED",
+  "acceptedJourneyOver100ms": 0,
+  "postJourneyMemoryWindow": {
+    "Total Used Memory": {
+      "first": 293508923,
+      "last": 293186346
+    },
+    "Total Reserved Memory": {
+      "first": 695470968,
+      "last": 695440868
+    },
+    "Audio Used Memory": {
+      "first": 3657074,
+      "last": 3656114
+    }
+  },
+  "conclusions": [
+    "Accepted journey03 and idle01 did not reproduce historical1816ms hitch",
+    "Interrupted journey02 has104306ms focus-correlated wall interval with GC0delta0; cause unknown, not established as same historical defect",
+    "Journey03max97.87ms Archive outlier has GC0delta0; no causal attribution from counters",
+    "Idle01preload4501.82ms is startup load latency outside measured postwarmup frames",
+    "Different automatically selected GPUs/APIs and uncontrolled cache/power/thermal state prevent direct cross-run performance comparison",
+    "No EditorFPS used; Mono process memory zero readings replaced by external Windows sampler",
+    "DrawCalls/Batches zero counters invalid; no rendering removal",
+    "Six-minute fixture journey plus120s stationary observation does not establish freeform long-session leak acceptance"
+  ],
+  "coldCache": "NOT TESTED",
+  "humanLongSession": "NOT TESTED",
+  "rtx4050FullJourney": "NOT TESTED",
+  "sourceFingerprint": "eed5fc3e71fb0886649e24ad451ed56b11364fc8d854857fe59c3e044b44ee56"
+}

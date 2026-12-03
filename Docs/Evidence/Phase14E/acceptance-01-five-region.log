@@ -1,0 +1,818 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 24736)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 7592)
+VBCSCompiler prewarm took 29.90 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-07T03:38:11Z
+[Licensing::IpcConnector] Channel LicenseClient-acer doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 11912)
+
+COMMAND LINE ARGUMENTS:
+D:\Folder Installs Unity\6000.6.4f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:/the hollow
+-executeMethod
+TheHollowBelow.Editor.FiveRegionChecks.Run
+-logFile
+D:/the hollow/Docs/Evidence/Phase14E/acceptance-01-five-region.log
+-hollow14E
+-hollow14D
+-hollow15B
+-hollowRun
+acceptance-01-five-region
+-hollow15BNoCapture
+Successfully changed project path to: D:/the hollow
+D:/the hollow
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [25268]  Target information:
+
+Player connection [25268]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1117096844 [EditorId] 1117096844 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25268]  * "[IP] 192.168.0.213 [Port] 55504 [Flags] 2 [Guid] 1117096844 [EditorId] 1117096844 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25268] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25268] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-11-07T03:38:11.6601043Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11912, path: "D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-40340" after 0.5 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              03da6e1df67248db9dc74c8ea9c3e90c
+  Correlation Id:          378ff28599b95e9e0654b960009ddc10
+  External correlation Id: 3984662826002873481
+  Machine Id:              unj86IMAOKAaetBzTec+NwaLdG4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 0.58s, validation: 0.27s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-11-07T03:38:12.0007208Z"
+[Licensing::Module] Connected to LicensingClient (PId: 11912, launch time: 0.02, total connection time: 0.92s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968518852836-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.01s
+[Licensing::Module] Licensing is initialized (took 0.24s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/the hollowUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/the hollow/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:          NVIDIA
+    VRAM:            5936 MB
+    App VRAM Budget: 5168 MB
+    Driver:          31.0.15.4618
+Initialize mono
+Mono path[0] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56340
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Folder Installs Unity/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001954 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.528 seconds
+Domain Reload Profiling: 2512ms
+	BeginReloadAssembly (267ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (111ms)
+	LoadAllAssembliesAndSetupDomain (568ms)
+		LoadAssemblies (257ms)
+		TypeCache.Refresh (385ms)
+			TypeCache.ScanAssembly (362ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1530ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (219ms)
+			ProcessInitializeOnLoadAttributes (344ms)
+			ProcessInitializeOnLoadMethodAttributes (469ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 54 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: D:\the hollow\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.ide.rider@3.0.38 (location: D:\the hollow\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\the hollow\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.searcher@4.9.5 (location: D:\the hollow\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\the hollow\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\the hollow\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal@b0678dfc9e21)
+    com.unity.modules.accessibility@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.8.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: D:\the hollow\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.core@285af6b8c83f)
+    com.unity.shadergraph@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.shadergraph@58bcb150677d)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 5s285ms
+[551/691    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[687/691    2s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[688/691    0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll, with 146 defines and 340 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[689/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[690/691    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (5.21 seconds), 5 items updated, 691 evaluated
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Editor\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 198690728
+Total cache size after purge 198690728, took 00:00:00.5862334
+AssetDatabase: script compilation time: 7.529073s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.580 seconds
+Domain Reload Profiling: 4219ms
+	BeginReloadAssembly (566ms)
+		DisableScriptedObjects (99ms)
+		CreateAndSetChildDomain (70ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (942ms)
+		LoadAssemblies (646ms)
+		TypeCache.Refresh (162ms)
+			TypeCache.ScanAssembly (147ms)
+		AnalyzeDomain (78ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (2581ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (275ms)
+			ProcessInitializeOnLoadAttributes (427ms)
+			ProcessInitializeOnLoadMethodAttributes (1275ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (70ms)
+Starting new worker id: 0 with log in D:/the hollow/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=d335e4c63b346ee48b51ac3073b4915d): Total: 13.330 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3562 ms
+		Asset DB Callback time: managed=338 ms, native=52 ms
+		Scripting: domain reloads=1, domain reload time=1725 ms, compile time=7532 ms, other=119 ms
+		Project Asset Count: scripts=896, non-scripts=1950
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 45.221ms
+	ApplyChangesToAssetFolders: 1.174ms
+	Scan: 408.660ms
+	Collect global state as custom dependencies: 43.930ms
+	OnSourceAssetsModified: 0.982ms
+	CategorizeScriptCompilationAssets: 34.970ms
+	ProcessAssetsWithTransientArtifactChanges: 82.418ms
+	CategorizeAssets: 77.065ms
+	CompileScripts: 7531.955ms
+	ImportOutOfDateAssets: 2612.427ms (2585.253ms without children)
+		UnloadImportedAssets: 3.791ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.950ms
+		ImportSchedulerStart: 22.380ms
+	PostProcessAllAssets: 340.647ms
+		VCAutoAddAssetPostprocess 1.725ms
+		XRBuildSystem.XRAssetImported 0.099ms
+		PostProcessCallbackCreateDeferredMaterials 0.058ms
+		MonoPostProcessAllAssets: 337.956ms
+			AssetPostprocessor.OnPostprocessAllAssets 180.999ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 40.459ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 37.061ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.053ms
+			SyncVS.PostprocessSyncProject 6.760ms
+			AssetChangedListener.OnPostprocessAllAssets 5.939ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.846ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.211ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.889ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.893ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.323ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.698ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.646ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.144ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.070ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.008ms
+			PostProcessor.OnPostprocessAllAssets 0.932ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.874ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.861ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.718ms
+			AssetEvents.OnPostprocessAllAssets 0.597ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.508ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.462ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.434ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.433ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.420ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.348ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.342ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.335ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.272ms
+	PostAssetChangesProfiler: 7.942ms
+	UnloadStreamsBegin: 3.013ms
+	PersistCurrentRevisions: 0.188ms
+	GenerateScriptTypeHashes: 2.542ms
+	GenerateScriptTypeSerializationHashes: 5.283ms
+	Untracked: 2084.369ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 1.413ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-THE HOLLOW BELOW
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3523 unused Assets / (11.0 MB). Loaded Objects now: 4442.
+Memory consumption went from 355.7 MB to 344.7 MB.
+Total: 18.542900 ms (FindLiveObjects: 0.941200 ms CreateObjectMapping: 0.239900 ms MarkObjects: 11.503000 ms  DeleteObjects: 5.505300 ms)
+
+Opening scene 'Assets/_Project/World14E/FiveRegions.unity'
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/World14E/FiveRegions.unity'
+	Deserialize:            35.434 ms
+	Integration:            171.485 ms
+	Integration of assets:  0.060 ms
+	Thread Wait Time:       0.061 ms
+	Total Operation Time:   207.040 ms
+Unloading 7 unused Assets / (30.6 KB). Loaded Objects now: 7542.
+Memory consumption went from 354.0 MB to 353.9 MB.
+Total: 9.893600 ms (FindLiveObjects: 0.634100 ms CreateObjectMapping: 0.155500 ms MarkObjects: 8.648100 ms  DeleteObjects: 0.052000 ms)
+
+[Project] Loading completed in 21.947 seconds
+	Project init time: 				21.168 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.719 seconds
+		Asset Database init time: 		1.256 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			2.582 seconds
+		Unity extensions init time: 	0.019 seconds
+		Asset Database refresh time: 	13.331 seconds
+	Scene opening time: 			0.475 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1794022712965,"processId":40340,"projectLoad":21.947290600000002,"projectInit":21.168342,"templateInit":0.0,"packageManagerInit":0.7193667,"assetDatabaseInit":1.2561102,"globalIlluminationInit":0.0029319,"assembliesLoad":2.5818281,"unityExtensionsInit":0.0194008,"assetDatabaseRefresh":13.3307541,"sceneOpening":0.4745827}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1794022712965,"processId":40340,"editorVersion":"6000.6.4f1 (12bfff696524)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Worker ready: AssetImportWorkerHW0 0
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.636 seconds
+Domain Reload Profiling: 2639ms
+	BeginReloadAssembly (488ms)
+		DisableScriptedObjects (57ms)
+		CreateAndSetChildDomain (97ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (373ms)
+		LoadAssemblies (285ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (47ms)
+			ResolveRequiredComponents (42ms)
+	FinalizeReload (1637ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (256ms)
+			ProcessInitializeOnLoadAttributes (331ms)
+			ProcessInitializeOnLoadMethodAttributes (242ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (123ms)
+No restricted APIs configured; Validation skipped.
+Checking 7 assemblies for restricted APIs found 0 usage(s) in 8 ms
+
+Asset Pipeline Refresh (id=f46321610fbf27c4da525052cb9e2fac): Total: 5.186 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1970 ms
+		Asset DB Callback time: managed=1988 ms, native=151 ms
+		Scripting: domain reloads=1, domain reload time=1071 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=896, non-scripts=1950
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.306ms
+	ApplyChangesToAssetFolders: 0.357ms
+	Collect global state as custom dependencies: 5.840ms
+	ProcessAssetsWithTransientArtifactChanges: 138.996ms
+	CategorizeAssets: 74.052ms
+	CompileScripts: 3.173ms
+	ImportOutOfDateAssets: 1646.536ms (1641.504ms without children)
+		CollectScriptTypesHashes: 2.310ms
+		ReloadNativeAssets: 1.684ms
+		UnloadImportedAssets: 2.410ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.631ms
+		ImportSchedulerStart: 0.281ms
+	PostProcessAllAssets: 2136.342ms
+		PostProcessCallbackCreateDeferredMaterials 27.573ms
+		ShaderAssetModifiedCallback 14.618ms
+		AssemblyValidation.PostprocessAllAssets 12.554ms
+		ComputeShaderImportPostprocess 7.887ms
+		RaytracingShaderImportPostprocess 7.832ms
+		SpeedTreeImporter.PostprocessAllAssets 5.569ms
+		BlockShaderImporter.PostprocessAllAssets 3.188ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.134ms
+		XRBuildSystem.XRAssetImported 0.097ms
+		MonoPostProcessAllAssets: 1986.881ms
+			SyncVS.PostprocessSyncProject 679.554ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 519.098ms
+			PostProcessor.OnPostprocessAllAssets 142.684ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 102.608ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 102.594ms
+			MaterialPostprocessor.OnPostprocessAllAssets 99.571ms
+			AssetPostprocessor.OnPostprocessAllAssets 58.661ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 33.863ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 27.419ms
+			AssetChangedListener.OnPostprocessAllAssets 19.662ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 19.612ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.212ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 10.492ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.365ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 8.557ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.848ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.285ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.131ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.083ms
+			ThemePostprocessor.OnPostprocessAllAssets 1.009ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.978ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.800ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.637ms
+			AssetEvents.OnPostprocessAllAssets 0.600ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.488ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.429ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.428ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.420ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.411ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.219ms
+	PostAssetChangesProfiler: 3.501ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.171ms
+	UnloadStreamsBegin: 0.693ms
+	PersistCurrentRevisions: 0.151ms
+	GenerateScriptTypeHashes: 5.846ms
+	GenerateScriptTypeSerializationHashes: 9.962ms
+	Untracked: 1121.219ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            49.852 ms
+	Integration:            143.652 ms
+	Integration of assets:  4.592 ms
+	Thread Wait Time:       22.232 ms
+	Total Operation Time:   220.328 ms
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/acer/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.020s, timestamps: [27.718 - 27.738]
+[Licensing::Client] Successfully resolved entitlement details
+Loaded scene 'Assets/_Project/World14B/ForsakenRegion.unity'
+	Deserialize:            158.840 ms
+	Integration:            50.391 ms
+	Integration of assets:  0.192 ms
+	Thread Wait Time:       875.364 ms
+	Total Operation Time:   1084.788 ms
+Loaded scene 'Assets/_Project/World14C/DrownedThroughRegion.unity'
+	Deserialize:            101.509 ms
+	Integration:            30.493 ms
+	Integration of assets:  17.393 ms
+	Thread Wait Time:       28.582 ms
+	Total Operation Time:   177.977 ms
+Loaded scene 'Assets/_Project/World14D/ArchiveThroughRegion.unity'
+	Deserialize:            82.310 ms
+	Integration:            39.721 ms
+	Integration of assets:  5.991 ms
+	Thread Wait Time:       6.714 ms
+	Total Operation Time:   134.737 ms
+Loaded scene 'Assets/_Project/World14E/SanctumThroughRegion.unity'
+	Deserialize:            71.232 ms
+	Integration:            27.774 ms
+	Integration of assets:  2.199 ms
+	Thread Wait Time:       36.539 ms
+	Total Operation Time:   137.744 ms
+Loaded scene 'Assets/_Project/World14E/HeartRegion.unity'
+	Deserialize:            91.422 ms
+	Integration:            25.533 ms
+	Integration of assets:  6.864 ms
+	Thread Wait Time:       7.751 ms
+	Total Operation Time:   131.571 ms
+HOLLOW_14E_SCENARIO_OK initialization-single-authority-preload
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<Initialization>d__12:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.World.cs:34)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK geometry-floor-clearance-navigation
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<Initialization>d__12:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.World.cs:42)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK five-region-forward-traversal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<WorldTests>d__16:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.World.cs:88)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+TrimDiskCacheJob: Current cache size 0mb
+HOLLOW_14E_SCENARIO_OK five-region-reverse-no-teleport-no-duplicate-reward
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<WorldTests>d__16:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.World.cs:93)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Unremembered-balance-gates-target
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:39)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Unremembered-pattern-damage-HUD-pause
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:43)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Unremembered-parry-Pulse-dodge-Echo
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:56)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Heart-weapon-cancel-RustySword
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:68)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Heart-weapon-cancel-Greatsword
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:68)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Heart-weapon-cancel-BattleAxe
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:68)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Heart-weapon-cancel-GuardianBlade
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:68)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Unremembered-phase2-death-reset
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Unremembered-basic-only-two-phase-defeat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<BossTests>d__7:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Boss.cs:82)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Seal-preview-cancel-confirm-repeat-UI
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:44)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK uncommitted-ending-restart-rollback
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:45)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Release-confirm-repeat-UI
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:46)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK committed-ending-checkpoint-death-restart
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:51)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+Loaded scene 'Assets/_Project/World14E/HeartRegion.unity'
+	Deserialize:            25.872 ms
+	Integration:            18.504 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       1.398 ms
+	Total Operation Time:   45.776 ms
+HOLLOW_14E_SCENARIO_OK Heart-reload-preload-sentinels-ending-no-duplicate-EXP
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:61)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_SCENARIO_OK Heart-death-respawn-authority-checkpoint
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Pass (string) (at Assets/_Project/Editor/FiveRegionChecks.cs:72)
+TheHollowBelow.Editor.FiveRegionChecks/<LifecycleTests>d__11:MoveNext () (at Assets/_Project/Editor/FiveRegionChecks.Lifecycle.cs:65)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 72)
+
+HOLLOW_14E_RUNTIME_GATES_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.FiveRegionChecks:Finish (bool) (at Assets/_Project/Editor/FiveRegionChecks.cs:68)
+TheHollowBelow.Editor.FiveRegionChecks:Advance () (at Assets/_Project/Editor/FiveRegionChecks.cs:62)
+
+(Filename: Assets/_Project/Editor/FiveRegionChecks.cs Line: 68)
+
+MonoPathRemapper: Attempts to remap: 20320; Successful remaps: 10384
+Serialized file version minimum: 23, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-acer-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-acer channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794022766652,"processId":40340,"allocatedMemory":15494611,"memoryLabels":[{"Default":199861},{"Permanent":15516},{"NewDelete":77487},{"Thread":4205600},{"Manager":34973},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":847194},{"Material":132},{"GfxDevice":58008},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":33728},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1284992},{"BaseObject":49936},{"Resource":1444},{"Renderer":2504},{"Transform":4685},{"File":22282},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":620521},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2264},{"AI":80},{"TypeTree":14869},{"ScriptManager":18984},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7440},{"WebRequest":7250},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":768},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":246383},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4487673},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3598},{"Windowing":456},{"Licensing":1264},{"AssetReference":32},{"IPCStream":32}]}

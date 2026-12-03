@@ -1,0 +1,168 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using TheHollowBelow.Combat;
+using TheHollowBelow.Enemies;
+using TheHollowBelow.Player;
+using TheHollowBelow.RPG;
+using TheHollowBelow.Stage;
+using TheHollowBelow.UI;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.LowLevel;
+using UnityEngine.SceneManagement;
+using UnityEngine.Rendering;
+using Object=UnityEngine.Object;
+
+namespace TheHollowBelow.Editor
+{
+    // Isolated negative feasibility probe. Never generates a production world or success marker.
+    public static class OneWorld14Audit
+    {
+        const string Evidence="D:/HollowOneWorld14/Evidence", Running="Hollow.OneWorld14.Audit";
+        const string Region="Assets/_Project/Scenes/OneWorld14_InactiveProbe.unity";
+        static IEnumerator routine; static int frame; static double deadline;
+        static readonly List<string> observations=new List<string>();
+        public static void Run()
+        {
+            Directory.CreateDirectory(Evidence);
+            var details=new StringBuilder("scene\thierarchy\ttype\tposition\tdetail\n");
+            var refs=new StringBuilder("scene\towner\tproperty\ttarget\ttargetScene\n");
+            var summary=new StringBuilder("scene\tplayers\tcameras\tlisteners\teventSystems\thuds\tdirectionals\tpointLights\tvolumes\tparticles\tenemiesAuthored\tresidents\tambient\n");
+            foreach(var path in EnemyVarietySetup.Scenes)
+            {
+                var scene=EditorSceneManager.OpenScene(path);
+                var all=scene.GetRootGameObjects().SelectMany(r=>r.GetComponentsInChildren<Component>(true)).Where(c=>c!=null).ToArray();
+                foreach(var c in all)
+                {
+                    Require(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(c.gameObject)==0,"No missing scripts");
+                    string detail=c is Collider col?"bounds="+col.bounds+" trigger="+col.isTrigger:
+                        c is Renderer r?"bounds="+r.bounds+" materials="+string.Join(",",r.sharedMaterials.Select(m=>m==null?"NULL":m.name)):
+                        c is MonoBehaviour || c is Light || c is Camera?EditorJsonUtility.ToJson(c):"";
+                    details.AppendLine(scene.name+"\t"+Hierarchy(c.transform)+"\t"+c.GetType().Name+"\t"+c.transform.position+"\t"+detail);
+                    if(!(c is MonoBehaviour))continue;
+                    var so=new SerializedObject(c);var p=so.GetIterator();
+                    while(p.Next(true)) if(p.propertyType==SerializedPropertyType.ObjectReference && p.objectReferenceValue!=null)
+                    {
+                        var target=p.objectReferenceValue;var tc=target as Component;var tg=target as GameObject;
+                        refs.AppendLine(scene.name+"\t"+Hierarchy(c.transform)+":"+c.GetType().Name+"\t"+p.propertyPath+"\t"+target.name+"\t"+(tc!=null?tc.gameObject.scene.name:tg!=null?tg.scene.name:AssetDatabase.GetAssetPath(target)));
+                    }
+                }
+                var pop=all.OfType<DungeonPopulation>().Single();
+                summary.AppendLine(scene.name+"\t"+all.OfType<PlayerCombat>().Count()+"\t"+all.OfType<Camera>().Count()+"\t"+all.OfType<AudioListener>().Count()+"\t"+all.Count(c=>c.GetType().Name=="EventSystem")+"\t"+all.OfType<Stage01HUD>().Count()+"\t"+all.OfType<Light>().Count(l=>l.type==LightType.Directional)+"\t"+all.OfType<Light>().Count(l=>l.type==LightType.Point)+"\t"+all.OfType<Volume>().Count()+"\t"+all.OfType<ParticleSystem>().Count()+"\t"+(all.OfType<EnemyBrain>().Count()+all.OfType<LastWarden>().Count())+"\t"+pop.residents.Length+"\t"+RenderSettings.ambientLight);
+            }
+            File.WriteAllText(Evidence+"/live-scenes.tsv",details.ToString());File.WriteAllText(Evidence+"/serialized-references.tsv",refs.ToString());File.WriteAllText(Evidence+"/scene-summary.tsv",summary.ToString());
+            var second=EditorSceneManager.OpenScene(EnemyVarietySetup.Scenes[1]);
+            foreach(var root in second.GetRootGameObjects()) root.SetActive(false);
+            Require(EditorSceneManager.SaveScene(second,Region),"Save isolated inactive probe");
+            EditorSceneManager.OpenScene(EnemyVarietySetup.Scenes[0]);
+            SessionState.SetBool(Running,true);Attach();EditorApplication.EnterPlaymode();
+        }
+        static string Hierarchy(Transform t)=>t.parent==null?t.name:Hierarchy(t.parent)+"/"+t.name;
+        static void Require(bool ok,string label){if(!ok)throw new Exception("PROBE_FAILED: "+label);}
+        [InitializeOnLoadMethod] static void Attach()
+        {
+            if(!SessionState.GetBool(Running,false))return;
+            deadline=EditorApplication.timeSinceStartup+240;
+            EditorApplication.playModeStateChanged-=State;EditorApplication.playModeStateChanged+=State;
+            EditorApplication.update-=Watch;EditorApplication.update+=Watch;
+        }
+        static void Watch(){if(EditorApplication.timeSinceStartup>deadline)Finish(false,"Timeout");}
+        static void State(PlayModeStateChange state)
+        {
+            if(state!=PlayModeStateChange.EnteredPlayMode)return;
+            observations.Clear();frame=-1;routine=Probe();
+            var loop=PlayerLoop.GetCurrentPlayerLoop();
+            for(int i=0;i<loop.subSystemList.Length;i++) if(loop.subSystemList[i].type==typeof(UnityEngine.PlayerLoop.Update))
+            {
+                var list=loop.subSystemList[i].subSystemList.ToList();list.Add(new PlayerLoopSystem{type=typeof(OneWorld14Audit),updateDelegate=Advance});loop.subSystemList[i].subSystemList=list.ToArray();
+            }
+            PlayerLoop.SetPlayerLoop(loop);
+        }
+        static void Advance()
+        {
+            if(!SessionState.GetBool(Running,false)||frame==Time.frameCount)return;frame=Time.frameCount;
+            try{if(!routine.MoveNext())Finish(true,"Expected architecture conflicts reproduced; Gate A NOT passed");}
+            catch(Exception e){Debug.LogException(e);Finish(false,e.ToString());}
+        }
+        static void Record(string message){observations.Add(message);Debug.Log("ONE_WORLD_14_PROBE: "+message);}
+        static void Finish(bool ok,string message)
+        {
+            if(!SessionState.GetBool(Running,false))return;SessionState.SetBool(Running,false);
+            observations.Add(message);File.WriteAllLines(Evidence+"/feasibility-observations.txt",observations);
+            Debug.Log(ok?"HOLLOW_ONE_WORLD_14_BLOCKERS_REPRODUCED":"HOLLOW_ONE_WORLD_14_PROBE_FAILED");EditorApplication.Exit(ok?0:1);
+        }
+        static IEnumerator Probe()
+        {
+            for(int i=0;i<10;i++)yield return null;
+            var first=Object.FindAnyObjectByType<Stage01Progress>();var player=first.Player;
+            var respawn=player.GetComponent<PlayerRespawn>();var checkpoint=respawn.ActiveCheckpoint;
+            var identity=player.GetEntityId();var position=player.transform.position;
+            var bootstrap=SceneManager.CreateScene("IsolatedPersistentOwnershipProbe");
+            SceneManager.MoveGameObjectToScene(player.transform.root.gameObject,bootstrap);
+            SceneManager.MoveGameObjectToScene(Camera.main.transform.root.gameObject,bootstrap);
+            SceneManager.MoveGameObjectToScene(Object.FindAnyObjectByType<Stage01HUD>().transform.root.gameObject,bootstrap);
+            var load=EditorSceneManager.LoadSceneAsyncInPlayMode(Region,new LoadSceneParameters(LoadSceneMode.Additive));while(!load.isDone)yield return null;
+            var scene=SceneManager.GetSceneByPath(Region);var roots=scene.GetRootGameObjects();
+            var components=roots.SelectMany(r=>r.GetComponentsInChildren<Component>(true)).Where(c=>c!=null).ToArray();
+            var duplicate=components.OfType<PlayerCombat>().Single();
+            // Rebind serialized player component references while region roots remain inactive.
+            foreach(var c in components.OfType<MonoBehaviour>())
+            {
+                foreach(var field in c.GetType().GetFields(System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic))
+                {
+                    if(!field.IsPublic&&!Attribute.IsDefined(field,typeof(SerializeField)))continue;
+                    var value=field.GetValue(c);var old=value as Component;
+                    if(old!=null && old.gameObject==duplicate.gameObject)field.SetValue(c,player.GetComponent(old.GetType()));
+                    else if(value is GameObject go && go==duplicate.gameObject)field.SetValue(c,player.gameObject);
+                }
+            }
+            var removed=new HashSet<GameObject>{duplicate.transform.root.gameObject};
+            foreach(var camera in components.OfType<Camera>())removed.Add(camera.transform.root.gameObject);
+            foreach(var hud in components.OfType<Stage01HUD>())removed.Add(hud.transform.root.gameObject);
+            foreach(var go in removed)Object.DestroyImmediate(go);
+            // No layout migration: this negative probe intentionally leaves source coordinates untouched.
+            // Disable regional collision/AI/rendering to isolate lifecycle/state from overlapping geometry.
+            foreach(var root in roots)if(root!=null)
+            {
+                foreach(var c in root.GetComponentsInChildren<Collider>(true))c.enabled=false;
+                foreach(var c in root.GetComponentsInChildren<Renderer>(true))c.enabled=false;
+                foreach(var c in root.GetComponentsInChildren<Light>(true))c.enabled=false;
+                foreach(var c in root.GetComponentsInChildren<TheHollowBelow.AI.EncounterNavigation>(true))c.enabled=false;
+                foreach(var c in root.GetComponentsInChildren<EnemyBrain>(true))c.enabled=false;
+                foreach(var c in root.GetComponentsInChildren<UnityEngine.AI.NavMeshAgent>(true))c.enabled=false;
+            }
+            Time.timeScale=0;
+            foreach(var root in roots)if(root!=null)root.SetActive(true);
+            for(int i=0;i<5;i++)yield return null;
+            var second=components.OfType<Stage02Progress>().Single();
+            Require(player.GetEntityId()==identity&&Object.FindObjectsByType<PlayerCombat>().Length==1&&Object.FindObjectsByType<Camera>().Length==1&&Object.FindObjectsByType<Stage01HUD>().Length==1,"Single shared player/camera/HUD");
+            Require(second.Player==player,"Region uses persistent player");
+            Record("ownership: one player/camera/HUD; same player instance; loaded scenes="+SceneManager.sceneCount+"; playerDisplacement="+Vector3.Distance(position,player.transform.position));
+            Require(respawn.ActiveCheckpoint!=checkpoint&&respawn.ActiveCheckpoint.gameObject.scene==scene,"Background initialization steals checkpoint");
+            Require(Time.timeScale==1,"Background initialization overrides pause");
+            Record("BLOCKER: background Stage02.Start overwrote Stage01 checkpoint and changed paused timeScale 0 -> 1 before entry.");
+            var population=components.OfType<DungeonPopulation>().Single();population.residents[0].defeated=true;
+            // Real puzzle/reward methods; direct method calls are state probes, not traversal/combat acceptance.
+            player.ResetCombat();yield return null;Require(second.ActivateLever(2),"Lever II");yield return null;
+            Require(second.ActivateLever(1),"Lever I");yield return null;Require(second.ActivateLever(3),"Lever III");yield return null;
+            Require(second.TryCollectSword(),"Iron sword reward");
+            var rpg=player.GetComponent<PlayerRpg>();Require(rpg.Inventory.Count("weapon.iron-sword")==1,"Reward held before restart");
+            first.RestartStage();
+            Require(second.SwordCollected&&second.PuzzleSolved&&rpg.Inventory.Count("weapon.iron-sword")==0,"Cross-region reward lost but source stays consumed");
+            Require(!population.residents[0].defeated,"Population cross-subscribed to earlier stage restart");
+            Record("BLOCKER: Stage01 restart removed Iron Sword while Stage02.SwordCollected and PuzzleSolved remained true; Stage02 resident defeat ledger reset by Stage01 event.");
+            foreach(var cp in Object.FindObjectsByType<Checkpoint>())foreach(var col in cp.GetComponents<Collider>())col.enabled=false;
+            yield return null;
+            respawn.SetCheckpoint(components.OfType<Checkpoint>().First());
+            Require(respawn.ActiveCheckpoint.gameObject.scene==scene,"Probe checkpoint belongs to unloading region");
+            var unload=SceneManager.UnloadSceneAsync(scene);while(!unload.isDone)yield return null;
+            Require(respawn.ActiveCheckpoint==null,"Checkpoint destroyed on region unload");
+            Record("BLOCKER: unloading checkpoint-owning region destroyed active checkpoint reference. No persistent checkpoint DTO exists.");
+        }
+    }
+}

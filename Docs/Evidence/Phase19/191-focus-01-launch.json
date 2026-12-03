@@ -1,0 +1,125 @@
+{
+  "utc": "2026-11-15T01:26:18.953613+00:00",
+  "command": [
+    "D:\\the hollow\\Builds\\Phase19QA\\TheHollowBelow_Phase19QA.exe",
+    "-screen-fullscreen",
+    "0",
+    "-screen-width",
+    "1280",
+    "-screen-height",
+    "720",
+    "-logFile",
+    "D:\\the hollow\\Docs\\Evidence\\Phase19\\191-focus-01\\Player.log",
+    "-hollowQAOutput",
+    "D:\\the hollow\\Docs\\Evidence\\Phase19\\191-focus-01",
+    "-force-d3d11",
+    "-force-device-index",
+    "0",
+    "-hollowSeconds",
+    "45"
+  ],
+  "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "exeSHA256": "437691663c5fb21231524f4886e60a10b1841f13e42fbbc93ee39fbd827930cd",
+  "scriptSHA256": "eef02d3105a7d651e969ce53086523f08726069547d8b90af69bc0efe24198cf",
+  "inventory": {
+    "command": "@(Get-CimInstance Win32_Process | Where-Object {$_.Name -match '^(Unity|TheHollowBelow.*)\\.exe$'} | Select-Object ProcessId,Name,CommandLine) | ConvertTo-Json -Compress",
+    "exit": 0,
+    "processes": []
+  },
+  "nativeSignatures": {
+    "EnumWindows": {
+      "args": [
+        "<class 'ctypes.WINFUNCTYPE.<locals>.WinFunctionType'>",
+        "<class 'ctypes.c_longlong'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "GetForegroundWindow": {
+      "args": [],
+      "return": "<class 'ctypes.c_void_p'>"
+    },
+    "GetWindowThreadProcessId": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.wintypes.LP_c_ulong'>"
+      ],
+      "return": "<class 'ctypes.c_ulong'>"
+    },
+    "IsWindowVisible": {
+      "args": [
+        "<class 'ctypes.c_void_p'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "IsIconic": {
+      "args": [
+        "<class 'ctypes.c_void_p'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "IsHungAppWindow": {
+      "args": [
+        "<class 'ctypes.c_void_p'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "IsWindow": {
+      "args": [
+        "<class 'ctypes.c_void_p'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "GetClassNameW": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.c_wchar_p'>",
+        "<class 'ctypes.c_long'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "ShowWindowAsync": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.c_long'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "SetForegroundWindow": {
+      "args": [
+        "<class 'ctypes.c_void_p'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "SendMessageTimeoutW": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.c_ulong'>",
+        "<class 'ctypes.c_ulonglong'>",
+        "<class 'ctypes.c_longlong'>",
+        "<class 'ctypes.c_ulong'>",
+        "<class 'ctypes.c_ulong'>",
+        "<class 'ctypes.wintypes.LP_c_ulonglong'>"
+      ],
+      "return": "<class 'ctypes.c_longlong'>"
+    },
+    "GetProcessTimes": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.wintypes.LP_FILETIME'>",
+        "<class 'ctypes.wintypes.LP_FILETIME'>",
+        "<class 'ctypes.wintypes.LP_FILETIME'>",
+        "<class 'ctypes.wintypes.LP_FILETIME'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    },
+    "GetProcessHandleCount": {
+      "args": [
+        "<class 'ctypes.c_void_p'>",
+        "<class 'ctypes.wintypes.LP_c_ulong'>"
+      ],
+      "return": "<class 'ctypes.c_long'>"
+    }
+  },
+  "pointerBytes": 8,
+  "scope": "foreground/minimize2s/restore idle45s; no hitch requirement"
+}

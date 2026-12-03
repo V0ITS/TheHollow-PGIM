@@ -1,0 +1,66 @@
+{
+  "status": "INVESTIGATION_BOUNDED_COMPLETE_GATES_REMAIN_BLOCKED",
+  "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "historicalJourney02": "OPEN_UNATTRIBUTED",
+  "focusExperiment": "INVALID_FOREGROUND_NOT_ACQUIRED",
+  "scopedJourney": "PROGRESS_OBSERVED_NOT_HISTORICAL_RESOLUTION",
+  "historical1816ms": "OPEN_UNATTRIBUTED",
+  "journey03frame22125": "OPEN_UNATTRIBUTED",
+  "recommendedGates": {
+    "runtimeStability": "BLOCKED",
+    "performanceInvestigation": "BLOCKED"
+  },
+  "verifiedReferencedHashes": 32,
+  "processInventory": {
+    "command": "@(Get-CimInstance Win32_Process | Where-Object {$_.Name -match '^(Unity|TheHollowBelow.*)\\.exe$'} | Select-Object ProcessId,Name,CommandLine) | ConvertTo-Json -Compress",
+    "exit": 0,
+    "processes": []
+  },
+  "preservation": {
+    "status": "PASS",
+    "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+    "identicalSourceFiles": 1282,
+    "changed": {},
+    "added": {},
+    "builds": {
+      "Development": {
+        "identical": true,
+        "payloads": 315,
+        "bytes": 207793761
+      },
+      "Phase19QA": {
+        "identical": true,
+        "payloads": 316,
+        "bytes": 209910288
+      }
+    },
+    "historicalEvidencePreserved": true,
+    "priorClosingSHA256": "81545e43632c75476c5335ef07fe510ce3bae66d6c8cde82c18ba9b4cc63ffb6"
+  },
+  "finalScriptRuntimeRerun": false,
+  "finalScriptPredicateTests": 13,
+  "globalDocsGDD": "parent owned; technical work changes no design",
+  "phase20Started": false,
+  "hashes": {
+    "Docs/Evidence/Phase19/191-analyze.py": "8ed217e2c92365f12a711aad5c3b1f143d5599090689b2ece89841e9ce9c1728",
+    "Docs/Evidence/Phase19/191-baseline.json": "c2727939ae4d98efae8e0d69a476af6dd75e3c49e9c125f2d7598a478e01ab2a",
+    "Docs/Evidence/Phase19/191-focus-01-launch.json": "a1a5de9d649977bd45ac98255c0e400816ebac0f4ae942d0b4b3c2e9f605baac",
+    "Docs/Evidence/Phase19/191-focus-01-result.json": "d5c9964df167a2be860a44752356a447b15229a90e1b0e19f9455426ad895622",
+    "Docs/Evidence/Phase19/191-harness-selftest-final.json": "52c3a07338fde73838187161e03219ec6bb69a33f26c67872b47b7996b50e8f6",
+    "Docs/Evidence/Phase19/191-harness-selftest.json": "d2ab061e319f7b5b6fd5803f600d40f4772dba2533ab89b7bc95602094590e75",
+    "Docs/Evidence/Phase19/191-preservation-final.json": "cc80ed81349d019dbb3d823cb05ff8e1b00622823aa3aa7bfc6ae0a6fe1a0d6e",
+    "Docs/Evidence/Phase19/191-runtime-diagnostic.py": "807a40d5833e0188790185ded2aabef2c813d8ba77e92ef0ff6c4355a80841d7",
+    "Docs/Evidence/Phase19/191-sanctum-01-launch.json": "ce7774219eb63d7fa947e9d7b8fbf59cc74bd45c261024514bd1a72f478128c9",
+    "Docs/Evidence/Phase19/191-sanctum-01-result.json": "26b38f2c1a11f00d7e2a6e640f44938301fa065e17c2fb5ecd521707f5af86eb",
+    "Docs/Evidence/Phase19/191-technical-analysis.json": "f25cbcf17f7a3c5954b7df9d2b0706f38b263953cc3d63398011f2de9e1b593b",
+    "Docs/Evidence/Phase19/191-technical-close.py": "3807abfe1eaeb864e6d36122c3fa1bc6c5e8aa7710c848c52c33e6962f9f542d",
+    "Docs/Evidence/Phase19/191-technical-report.md": "c962f77461379ef2e67f3be50f2cb6ae63a1297b1c6e6cefa7791c888908afb8",
+    "Docs/Evidence/Phase19/191_preservation.py": "41b9fba0a06d3bc3f5192eedb2edc21bb6a96631b8aa12053eff8c684845d4c9",
+    "Docs/Evidence/Phase19/191-focus-01/available-counters.tsv": "385e0e4c1dbe7499b5a0944e537dfe2b9aa9a25960df7370815f8f0716f9f2de",
+    "Docs/Evidence/Phase19/191-focus-01/external.jsonl": "da7174ddce232674e64751263e9a48f3130ccb8cde22321cf8e1818cf79f41a0",
+    "Docs/Evidence/Phase19/191-focus-01/Player.log": "99bdd4297ee8d2261836d6f7365580cfb685a56b3fd3ac67b8b85b2079d11633",
+    "Docs/Evidence/Phase19/191-sanctum-01/available-counters.tsv": "81781fa04fa5d3dffe14664c379d1fae1106b5b36831030ca2bf419d97412de6",
+    "Docs/Evidence/Phase19/191-sanctum-01/external.jsonl": "f8c9f2ffdce3e0e876f404eacf9d7e5b3388f6d306349952c5026d4ee5100906",
+    "Docs/Evidence/Phase19/191-sanctum-01/Player.log": "1871cfd608a75f112845272fbc3356f0821d2d1b067095536e6995b74dcbc333"
+  }
+}

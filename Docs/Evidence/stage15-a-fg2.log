@@ -1,0 +1,62 @@
+Mono path[0] = 'C:/Users/acer/AppData/Local/Temp/opencode/HollowQA/TheHollowBelow_QA_Data/Managed'
+Mono config path = 'C:/Users/acer/AppData/Local/Temp/opencode/HollowQA/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 2 interfaces on host : 0) 192.168.56.1 1) 10.60.241.20
+Player connection [14424]  Target information:
+
+Player connection [14424]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 2670278905 [EditorId] 3766798387 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [14424]  * "[IP] 10.60.241.20 [Port] 55000 [Flags] 2 [Guid] 2670278905 [EditorId] 3766798387 [Version] 1048832 [Id] WindowsPlayer(2,LAPTOP-GAHOAA26) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] THE HOLLOW BELOW" 
+
+Player connection [14424] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/acer/AppData/Local/Temp/opencode/HollowQA/TheHollowBelow_QA_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:   Intel
+    VRAM:     8043 MB
+    Driver:   32.0.101.6874
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.019 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 1.712000 ms
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.269100 ms
+Unloading 13 unused Assets / (Unknown). Loaded Objects now: 4013.
+Memory consumption went from 150.7 MB to 150.7 MB.
+Total: 3.849800 ms (FindLiveObjects: 0.233000 ms CreateObjectMapping: 0.043600 ms MarkObjects: 3.158300 ms  DeleteObjects: 0.358800 ms)
+
+HOLLOW_16_RUNTIME_SMOKE_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+TheHollowBelow.World.DevelopmentBuildProbe/<Start>d__36:MoveNext () (at D:/the hollow/Assets/_Project/Scripts/World/DevelopmentBuildProbe.cs:105)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794975138464,"processId":23232,"allocatedMemory":52732,"memoryLabels":[{"Default":3832},{"Thread":1536},{"Manager":15478},{"GfxDevice":72},{"GfxThread":4608},{"Serialization":17208},{"Input":2440},{"BaseObject":11280},{"String":403},{"PoolAlloc":192},{"ScriptManager":5696},{"CodeReload":440},{"CloudService":144},{"VR":1928},{"Video":144},{"NativeArray":528},{"Subsystems":96},{"Gui":227},{"CoreBusinessMetrics":128}]}

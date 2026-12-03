@@ -1,0 +1,25 @@
+import ctypes,datetime,json,pathlib,re,runpy,subprocess,sys
+V=runpy.run_path(str(pathlib.Path(__file__).with_name('verify.py')));E=V['E'];R=V['R'];save=V['save'];fingerprint=V['fingerprint']
+SUITES=[('FiveRegionChecks.RunPresentation','focused','HOLLOW_15F_FOCUSED_OK')]+runpy.run_path(str(R/'Docs/Evidence/Phase15E/run.py'))['SUITES']
+# Narrative remains its own suite; avoid a duplicate label with this phase's focused checks.
+SUITES[1]=(SUITES[1][0],'narrative',SUITES[1][2])
+def run(method,label,marker):
+    assert re.fullmatch('[a-z0-9-]+',label)
+    for suffix in ('','-launch.json','-result.json','.log'):assert not (E/(label+suffix)).exists(),'Refuse overwrite'
+    V['process_check']();before=fingerprint();(E/label).mkdir()
+    args=['D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe','-batchmode','-projectPath',str(R),'-executeMethod','TheHollowBelow.Editor.'+method,'-logFile',str(E/(label+'.log')),'-hollow15F','-hollow15E','-hollow15D2','-hollow15D1','-hollow15D','-hollow14E','-hollow14D','-hollow15B','-hollow15BNoCapture','-hollowRun',label]
+    if method=='ParryAnimationChecks.RunIntegrated':args+=['-hollowParry13A1']
+    started=datetime.datetime.now(datetime.timezone.utc);save(label+'-launch.json',{'method':method,'command':args,'sourceFingerprint':before,'started':started.isoformat()})
+    process=subprocess.run(args,cwd=R);after=fingerprint();text=(E/(label+'.log')).read_text(errors='replace')
+    ok=process.returncode==0 and marker in text and not re.search(r'Exception:|error CS\d+|HOLLOW_\w+_FAILED|Assertion failed|Aborting batchmode',text,re.I) and before==after
+    data={'method':method,'label':label,'exit':process.returncode,'wrapperExit':0 if ok else 1,'sourceFingerprint':before,'sourceFingerprintAfter':after,'logSHA256':V['sha'](E/(label+'.log')),'marker':marker,'seconds':(datetime.datetime.now(datetime.timezone.utc)-started).total_seconds()}
+    save(label+'-result.json',data);print(json.dumps(data),flush=True);assert ok,'Unity/marker/source check failed'
+if __name__=='__main__':
+    kernel=ctypes.WinDLL('kernel32',use_last_error=True);kernel.CreateMutexW.restype=ctypes.c_void_p;kernel.CreateMutexW.argtypes=[ctypes.c_void_p,ctypes.c_bool,ctypes.c_wchar_p];kernel.WaitForSingleObject.argtypes=[ctypes.c_void_p,ctypes.c_uint32]
+    mutex=kernel.CreateMutexW(None,False,'Local\\Hollow14DRunner');assert mutex and kernel.WaitForSingleObject(mutex,0) in (0,128),'Unity runner already active'
+    if sys.argv[1]=='regress':
+        frozen=fingerprint()
+        for method,suffix,marker in SUITES:
+            assert fingerprint()==frozen,'Source changed during batch'
+            run(method,sys.argv[2]+'-'+suffix,marker)
+    else:run(*sys.argv[1:4])

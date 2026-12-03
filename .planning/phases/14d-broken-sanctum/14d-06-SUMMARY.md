@@ -1,0 +1,13 @@
+# Plan06 — encounter, timeline and unified verification
+
+Follow-up 2026-11-07: first frozen14A regression rejected Restoring=true during observer callbacks. Preserve its unchanged contract with private publishingRestore mutation guard; Restoring=false during publication. foundation-guard-02 and acceptance-02-four-region/lifecycle all actual exit0. Source refrozen as acceptance-02; acceptance-01 is superseded diagnostic evidence, not current acceptance.
+
+Completed 2026-10-31. `four-unified-04` Unity/wrapper/verifier exit0 executes uninterrupted actual-input route BEFORE isolated combat/state fixtures. `lifecycle-final-01` exit0 separately validates inactive translated binding/preload/restored-dead Start and permission. Earlier focused `boss-world-06`, `timeline-world-03`, `timeline-guards-03` passed; retained failures are not acceptance evidence.
+
+Boss assertions: unchanged authored balance/patterns, basic-only two-phase victory, actual F/virtual DS4 L1 parries, Echo, Judgment, dodge, LOS, collider dedup, combo, all four weapon cancels and buffer safety, HUD pause/inventory/death/phase, Guardian pickup/full-inventory retry/+4/damage. Fixture placement is explicitly separate from traversal; injected damage only threshold/timeline fixtures.
+
+Timeline assertions: fresh independent checkpoint snapshot after route; all four region snapshots coherent at health/memory/region observers; precommit death and earlier-region restart rollback; postcommit restart/death persistence; same checkpoint no autosave; alive and defeated actual unload/reloads with paused sentinels; paused reentry/disable; current/pinned/engaged/projectile guards; missing/ungrounded checkpoint rejection; resident translation/nav/subscriptions and boss-first teardown.
+
+Diagnosed deviation: `timeline-guards-02` failed because WorldSession cleared Restoring before publication. Narrow reviewed WorldSession change keeps mutation guard through observer batch, with finally cleanup retained. `timeline-guards-03` passes recursive restart/commit/enter/unload rejection. Added exact runtime hash to allowlist; old scenes/assets/settings untouched. This shared fix requires all prior regressions in07. `four-unified-01` exposed guard fixture left player physically in deactivated Sanctum while current Archive; repositioning the isolated fixture to Archive before yielding fixed it. `four-unified-03` compile error used private HUD Status; inspection switched test to existing stage field. No production UI changes.
+
+`timeline-guards-01` host exit255 produced no Unity result/log (empty reservation retained), not a gameplay result. No HTTP429 observed. Final38/gates remain pending frozen regressions and PDF. Next07; no14E/F.

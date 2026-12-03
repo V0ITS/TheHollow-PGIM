@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "policy": "Default deny. No deletions. Old metas/scenes/assets/Packages/ProjectSettings/input/combat/animation/UI and historical evidence remain immutable. Exact runtime exceptions below are plan02/03 only, not permission to rebalance. Generated new metas must pair with exact new Assets paths and have unique GUIDs.",
+  "baselineSHA256": "c00238d2f1329189e38d093e657106bef9fa896aa2568b72df16695ed5c4bd93",
+  "baselineCount": 4973,
+  "immutableAdded": {
+    "Assets/_Project/Editor/SanctumWorldAudit.cs": "d1d6602467588ca43464b335780c514ec69ab50846eaa7e41de43ccc12f7d6e7",
+    "Assets/_Project/Editor/SanctumWorldAudit.cs.meta": "b9fe06d796d465c90aaf9a40910bd3a2ba532d482eab2f7954584d62822b10d1",
+    "Docs/Evidence/Phase14D/baseline.json": "c00238d2f1329189e38d093e657106bef9fa896aa2568b72df16695ed5c4bd93",
+    "Docs/Evidence/Phase14D/initial-preservation.json": "b550fcd4ef98faad7903e74c5f077126df9dbf8e4a55ea5b24c55db3d2bce2cc",
+    "Docs/Evidence/Phase14D/initial-scene-audit-result.json": "dd590ff2694347adc70cfce4a52f7b404cf0511be96196312f804d26c23541f6",
+    "Docs/Evidence/Phase14D/initial-scene-audit.log": "e190d1432353b8115b42c649fc0e3fbd865ae3058fccc7365999f863d41d85b9",
+    "Docs/Evidence/Phase14D/initial-scene-audit.tsv": "765c9f2f17046dfef29ec57213cbd0c6ed3b645bcae0bf1d27bd8c5495652171",
+    "Docs/Evidence/Phase14D/research-questions.json": "31f84972554a658b44b246ce429b52f36ff37058d808b952fd9f0f3e6e51aa85"
+  },
+  "generatedProjects": {
+    "the hollow.slnx": "738a77e1525b1ae38053bff206c8fd54ccff3500759ae0c9c201512188171b71",
+    "Assembly-CSharp-Editor.csproj": "272515d27deade1353c3b82dcef1a33d16b9b995bab8d89d9a09e84089b91d85",
+    "Assembly-CSharp.csproj": "cb6486be1a80a8f31df3d442d70744dfb8ab7954e1cd89d266882efd99bd2675"
+  },
+  "generatedProjectPolicy": "Pinned to reviewed audit-time values. After later Unity imports, review and record exact generated-only deltas before updating these hashes; never blanket allow csproj edits.",
+  "routingOnly": ["ParryAnimationChecks", "AttackParryChecks", "DarkUIChecks", "FirstConnectionChecks", "ThreeRegionChecks", "ComboCombatChecks"],
+  "runtimeEditsLater": [
+    "Assets/_Project/Scripts/World/WorldSession.cs",
+    "Assets/_Project/Scripts/Stage/Stage04Progress.cs",
+    "Assets/_Project/Scripts/World/WorldRegion.cs",
+    "Assets/_Project/Scripts/Enemies/LastWarden.cs"
+  ],
+  "reviewedRuntimeHashes": {
+    "Assets/_Project/Scripts/World/WorldSession.cs": "c82cb62448ade236480d71782b92ccf8d6fb77d117daeb5b77f795b1f262827f",
+    "Assets/_Project/Scripts/Enemies/LastWarden.cs": "3811924edc05188693134532b740173f809f9776aba7cb040eb2109d3145e8b7",
+    "Assets/_Project/Scripts/Stage/Stage04Progress.cs": "4056c69ca043881aaf71fdf3992826b09060f3ed0e17cad5b02b21d9f2e432eb",
+    "Assets/_Project/Scripts/World/WorldRegion.cs": "b35de76faf9d0bcb56e371b1eb1371d4cd03d209c54799ef670cde1baf5adb75"
+  },
+  "runtimePolicy": "Later owning tasks must record reviewed post-edit SHA256 in reviewedRuntimeHashes; default rejects changes now. Preserve standalone behavior and exact balance/timings.",
+  "newAssetsLater": [
+    "Assets/_Project/Scripts/Stage/Stage04WorldBinding.cs",
+    "Assets/_Project/Scripts/World/SanctumProductionRegion.cs",
+    "Assets/_Project/Scripts/World/FourRegionWorld.cs",
+    "Assets/_Project/Scripts/World/SanctumNavigationLinks.cs",
+    "Assets/_Project/Editor/FourRegionLifecycleChecks.cs",
+    "Assets/_Project/Editor/FourRegionSetup.cs",
+    "Assets/_Project/Editor/FourRegionChecks.cs",
+    "Assets/_Project/Editor/FourRegionChecks.World.cs",
+    "Assets/_Project/Editor/FourRegionChecks.Boss.cs",
+    "Assets/_Project/Editor/FourRegionChecks.Timeline.cs",
+    "Assets/_Project/World14D/FourRegions.unity",
+    "Assets/_Project/World14D/ArchiveThroughRegion.unity",
+    "Assets/_Project/World14D/SanctumRegion.unity",
+    "Assets/_Project/World14D/ArchiveThroughNav.asset",
+    "Assets/_Project/World14D/SanctumNav.asset",
+    "Assets/_Project/World14D/SanctumPassageNav.asset"
+  ],
+  "newDirectoriesLater": ["Assets/_Project/World14D"],
+  "docs": [
+    "Docs/ECHOES_OF_WISDOM_NARRATIVE.md",
+    ".planning/STATE.md",
+    "Docs/PHASE14D_FOUR_REGIONS_WARDEN.md",
+    "DEVELOPMENT_PROGRESS.md",
+    "Docs/GAME_DESIGN_DOCUMENT.md",
+    "Docs/build_gdd.py",
+    "Docs/GDD_FLOWCHART.png",
+    "Game-Design-Document-The-Hollow-Below.pdf"
+  ],
+  "planning": [
+    "14D-CONTEXT.md", "14D-RESEARCH.md", "14d-SOURCE-AUDIT.md", "14d-VALIDATION.md",
+    "14d-01-PLAN.md", "14d-02-PLAN.md", "14d-03-PLAN.md", "14d-04-PLAN.md", "14d-05-PLAN.md", "14d-06-PLAN.md", "14d-07-PLAN.md", "14d-08-PLAN.md",
+    "14d-01-SUMMARY.md", "14d-02-SUMMARY.md", "14d-03-SUMMARY.md", "14d-04-SUMMARY.md", "14d-05-SUMMARY.md", "14d-06-SUMMARY.md", "14d-07-SUMMARY.md", "14d-08-SUMMARY.md", "deferred-items.md"
+  ],
+  "evidenceAuthored": ["run.ps1", "verify.py", "acceptance.json", "allowlist.json", "regress.ps1"],
+  "evidencePolicy": "Only Phase14D new outputs: unique safe label .log/-launch.json/-result.json/-check.json, and files within a reserved launch-label folder. Initial files pinned above. No captures/archive in NoCapture runs. Existing runs must never overwrite. Exact census emitted by preserve.",
+  "evidenceLeafExtensions": [".tsv", ".json", ".txt", ".log"],
+  "rootTemplateProtected": "Game-Design-Document-Template.pdf"
+}

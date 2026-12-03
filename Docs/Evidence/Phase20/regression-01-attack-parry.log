@@ -1,0 +1,1184 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 29968)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 26520)
+VBCSCompiler prewarm took 29.14 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Channel LicenseClient-acer doesn't exist
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-16T00:52:19Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 11620)
+
+COMMAND LINE ARGUMENTS:
+D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe
+-batchmode
+-projectPath
+D:\the hollow
+-executeMethod
+TheHollowBelow.Editor.AttackParryChecks.Run
+-logFile
+D:\the hollow\Docs\Evidence\Phase20\regression-01-attack-parry.log
+-hollow15F
+-hollow15E
+-hollow15D2
+-hollow15D1
+-hollow15D
+-hollow14E
+-hollow14D
+-hollow15B
+-hollow15BNoCapture
+-hollowRun
+../Phase20/regression-01-attack-parry
+Successfully changed project path to: D:\the hollow
+D:/the hollow
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [18160]  Target information:
+
+Player connection [18160]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2688993880 [EditorId] 2688993880 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18160]  * "[IP] 10.60.240.112 [Port] 55504 [Flags] 2 [Guid] 2688993880 [EditorId] 2688993880 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-GAHOAA26) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18160] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18160] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-11-16T00:52:19.7282324Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11620, path: "D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-33360" after 0.5 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              dca77feae93e4f33a537035c8815fe6d
+  Correlation Id:          1dfab4366f26a8592b67ef8257e276ba
+  External correlation Id: 4714497973983711903
+  Machine Id:              unj86IMAOKAaetBzTec+NwaLdG4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 0.57s, validation: 0.08s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-11-16T00:52:19.8812647Z"
+[Licensing::Module] Connected to LicensingClient (PId: 11620, launch time: 0.01, total connection time: 0.72s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968518852836-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.80s
+[Licensing::Module] Licensing is initialized (took 0.09s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/the hollowUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/the hollow/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8043 MB
+    App VRAM Budget: 7385 MB
+    Driver:          32.0.101.6874
+    Unified Memory Architecture
+    Cache Coherent UMA
+d3d12: ERROR D3D12PipelineLibrary must be recreated due to invalid disk cache
+Initialize mono
+Mono path[0] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Folder Installs Unity/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56360
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Folder Installs Unity/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002778 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.503 seconds
+Domain Reload Profiling: 2659ms
+	BeginReloadAssembly (320ms)
+		CreateAndSetChildDomain (11ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (43ms)
+	initialDomainReloadingComplete (135ms)
+	LoadAllAssembliesAndSetupDomain (644ms)
+		LoadAssemblies (308ms)
+		TypeCache.Refresh (456ms)
+			TypeCache.ScanAssembly (431ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1506ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (290ms)
+			ProcessInitializeOnLoadMethodAttributes (483ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 54 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: D:\the hollow\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.ide.rider@3.0.38 (location: D:\the hollow\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\the hollow\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.searcher@4.9.5 (location: D:\the hollow\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\the hollow\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\the hollow\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal@b0678dfc9e21)
+    com.unity.modules.accessibility@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.8.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: D:\the hollow\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.core@285af6b8c83f)
+    com.unity.shadergraph@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.shadergraph@58bcb150677d)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: D:\the hollow\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: D:\the hollow\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.07 seconds
+Starting: D:\Folder Installs Unity\6000.6.4f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/the hollow
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s544ms
+[552/691    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.44 seconds), 1 items updated, 691 evaluated
+AssetDatabase: script compilation time: 1.668830s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.815 seconds
+Domain Reload Profiling: 3511ms
+	BeginReloadAssembly (627ms)
+		DisableScriptedObjects (54ms)
+		CreateAndSetChildDomain (182ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (118ms)
+	LoadAllAssembliesAndSetupDomain (892ms)
+		LoadAssemblies (649ms)
+		TypeCache.Refresh (166ms)
+			TypeCache.ScanAssembly (154ms)
+		AnalyzeDomain (83ms)
+			BuildScriptInfoCaches (69ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (1819ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (421ms)
+			ProcessInitializeOnLoadMethodAttributes (560ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (62ms)
+Starting new worker id: 0 with log in D:/the hollow/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=a5b2fbf14e98007488b81b5a7d9cd257): Total: 6.540 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2801 ms
+		Asset DB Callback time: managed=76 ms, native=74 ms
+		Scripting: domain reloads=1, domain reload time=1780 ms, compile time=1673 ms, other=134 ms
+		Project Asset Count: scripts=899, non-scripts=1991
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 78.311ms
+	ApplyChangesToAssetFolders: 1.474ms
+	Scan: 424.425ms
+	Collect global state as custom dependencies: 42.717ms
+	CategorizeScriptCompilationAssets: 36.373ms
+	ProcessAssetsWithTransientArtifactChanges: 74.771ms
+	CategorizeAssets: 79.650ms
+	CompileScripts: 1672.705ms
+	ImportOutOfDateAssets: 1845.255ms (1823.884ms without children)
+		UnloadImportedAssets: 0.968ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.691ms
+		ImportSchedulerStart: 19.661ms
+	PostProcessAllAssets: 76.496ms
+		MonoPostProcessAllAssets: 76.381ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 27.987ms
+			SyncVS.PostprocessSyncProject 8.462ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.925ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.388ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.410ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.655ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.131ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.815ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.801ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.508ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.411ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.376ms
+	UnloadStreamsBegin: 2.787ms
+	PersistCurrentRevisions: 0.187ms
+	GenerateScriptTypeHashes: 2.982ms
+	GenerateScriptTypeSerializationHashes: 5.770ms
+	Untracked: 2153.658ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 1.370ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-THE HOLLOW BELOW
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3547 unused Assets / (10.0 MB). Loaded Objects now: 4467.
+Memory consumption went from 349.2 MB to 339.2 MB.
+Total: 19.178500 ms (FindLiveObjects: 0.561900 ms CreateObjectMapping: 0.254300 ms MarkObjects: 13.910600 ms  DeleteObjects: 4.093100 ms)
+
+Opening scene 'Assets/_Project/Scenes/Stage01_ForsakenGate.unity'
+Unloading 11 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Stage01_ForsakenGate.unity'
+	Deserialize:            95.380 ms
+	Integration:            284.315 ms
+	Integration of assets:  11.243 ms
+	Thread Wait Time:       0.021 ms
+	Total Operation Time:   390.958 ms
+Unloading 42 unused Assets / (102.3 KB). Loaded Objects now: 11447.
+Memory consumption went from 368.5 MB to 368.4 MB.
+Total: 13.322800 ms (FindLiveObjects: 0.905500 ms CreateObjectMapping: 0.346700 ms MarkObjects: 11.505900 ms  DeleteObjects: 0.087000 ms)
+
+[Project] Loading completed in 13.266 seconds
+	Project init time: 				12.289 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.544 seconds
+		Asset Database init time: 		1.086 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			2.739 seconds
+		Unity extensions init time: 	0.033 seconds
+		Asset Database refresh time: 	6.541 seconds
+	Scene opening time: 			0.712 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1794790352372,"processId":33360,"projectLoad":13.2655873,"projectInit":12.2887868,"templateInit":0.0,"packageManagerInit":0.5437396,"assetDatabaseInit":1.0858198,"globalIlluminationInit":0.0034108,"assembliesLoad":2.7390369,"unityExtensionsInit":0.033459,"assetDatabaseRefresh":6.5405193,"sceneOpening":0.7115429}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1794790352372,"processId":33360,"editorVersion":"6000.6.4f1 (12bfff696524)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Worker ready: AssetImportWorkerHW0 0
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.636 seconds
+Domain Reload Profiling: 2658ms
+	BeginReloadAssembly (454ms)
+		DisableScriptedObjects (49ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (101ms)
+	LoadAllAssembliesAndSetupDomain (409ms)
+		LoadAssemblies (264ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (52ms)
+			ResolveRequiredComponents (48ms)
+	FinalizeReload (1638ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (261ms)
+			ProcessInitializeOnLoadAttributes (340ms)
+			ProcessInitializeOnLoadMethodAttributes (243ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (119ms)
+No restricted APIs configured; Validation skipped.
+Checking 7 assemblies for restricted APIs found 0 usage(s) in 9 ms
+
+Asset Pipeline Refresh (id=b51ed1631f760ad47a8e8d0f202af993): Total: 5.315 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1981 ms
+		Asset DB Callback time: managed=2077 ms, native=163 ms
+		Scripting: domain reloads=1, domain reload time=1087 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=899, non-scripts=1991
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.216ms
+	ApplyChangesToAssetFolders: 0.296ms
+	Collect global state as custom dependencies: 5.347ms
+	ProcessAssetsWithTransientArtifactChanges: 143.907ms
+	CategorizeAssets: 72.739ms
+	CompileScripts: 3.785ms
+	ImportOutOfDateAssets: 1648.510ms (1642.665ms without children)
+		CollectScriptTypesHashes: 2.116ms
+		ReloadNativeAssets: 1.931ms
+		UnloadImportedAssets: 2.789ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.811ms
+		ImportSchedulerStart: 0.285ms
+	PostProcessAllAssets: 2235.221ms
+		PostProcessCallbackCreateDeferredMaterials 30.138ms
+		ShaderAssetModifiedCallback 12.820ms
+		AssemblyValidation.PostprocessAllAssets 12.754ms
+		RaytracingShaderImportPostprocess 8.567ms
+		ComputeShaderImportPostprocess 7.654ms
+		SpeedTreeImporter.PostprocessAllAssets 6.957ms
+		BlockShaderImporter.PostprocessAllAssets 3.475ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.883ms
+		XRBuildSystem.XRAssetImported 0.095ms
+		MonoPostProcessAllAssets: 2075.061ms
+			SyncVS.PostprocessSyncProject 643.792ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 561.303ms
+			PostProcessor.OnPostprocessAllAssets 145.044ms
+			AssetPostprocessor.OnPostprocessAllAssets 127.343ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 106.073ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 96.484ms
+			MaterialPostprocessor.OnPostprocessAllAssets 92.482ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 35.784ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 25.481ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 20.193ms
+			AssetChangedListener.OnPostprocessAllAssets 20.013ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.970ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 12.545ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.490ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.948ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.818ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.022ms
+			ThemePostprocessor.OnPostprocessAllAssets 1.009ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.974ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.789ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.709ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.534ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.493ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.439ms
+			AssetEvents.OnPostprocessAllAssets 0.385ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.304ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.295ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.269ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.234ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.160ms
+	PostAssetChangesProfiler: 5.725ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.187ms
+	UnloadStreamsBegin: 1.339ms
+	PersistCurrentRevisions: 0.197ms
+	GenerateScriptTypeHashes: 6.162ms
+	GenerateScriptTypeSerializationHashes: 11.044ms
+	Untracked: 1140.908ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            95.035 ms
+	Integration:            260.898 ms
+	Integration of assets:  10.664 ms
+	Thread Wait Time:       -0.030 ms
+	Total Operation Time:   366.568 ms
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/acer/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.022s, timestamps: [19.342 - 19.365]
+[Licensing::Client] Successfully resolved entitlement details
+15B_TIMING RustySword-F-idle	accepted	11.332	21.638	16.667	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-F-movement	accepted	0.755	4.040	16.667	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-F-basic-recovery	accepted	1.286	4.539	16.667	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-F-heavy-recovery	accepted	0.740	3.750	16.667	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-L1-idle	accepted	0.612	3.172	16.667	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-L1-movement	accepted	0.701	3.279	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-L1-basic-recovery	accepted	0.597	2.782	16.667	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING RustySword-L1-heavy-recovery	accepted	0.662	2.786	16.667	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-F-idle	accepted	0.598	3.536	16.667	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-F-movement	accepted	0.760	3.068	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-F-basic-recovery	accepted	0.648	3.199	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-F-heavy-recovery	accepted	0.665	3.624	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-L1-idle	accepted	0.474	3.065	16.667	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-L1-movement	accepted	0.434	3.022	16.666	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-L1-basic-recovery	accepted	0.593	3.060	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING Greatsword-L1-heavy-recovery	accepted	0.562	3.224	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-F-idle	accepted	0.651	3.135	16.666	33.334
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-F-movement	accepted	0.608	3.220	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-F-basic-recovery	accepted	0.664	3.182	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-F-heavy-recovery	accepted	0.684	3.361	16.666	33.335
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-L1-idle	accepted	0.457	2.896	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-L1-movement	accepted	0.535	3.411	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-L1-basic-recovery	accepted	0.670	3.771	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING BattleAxe-L1-heavy-recovery	accepted	0.646	2.888	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-F-idle	accepted	0.639	2.704	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-F-movement	accepted	0.723	2.818	16.668	33.335
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-F-basic-recovery	accepted	0.576	3.374	16.666	33.335
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-F-heavy-recovery	accepted	0.542	3.446	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-L1-idle	accepted	0.629	3.385	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-L1-movement	accepted	0.653	2.967	16.666	33.333
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-L1-basic-recovery	accepted	0.594	2.797	16.668	33.335
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_TIMING GuardianBlade-L1-heavy-recovery	accepted	0.572	2.697	16.666	33.335
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Probe>d__45:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:77)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 77)
+
+15B_EXTENDED_TIMING Greatsword-F-buffered-active	buffered	4.417	2.444	6.861	2.940	66.668	16.666	83.334	50.001	16.666	2350.000
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING Greatsword-F-rejected-startup	rejected	NA	NA	NA	NA	NA	NA	NA	NA	NA	2350.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING Greatsword-L1-buffered-active	buffered	4.059	2.392	6.451	3.176	66.666	16.666	83.332	49.999	16.666	2349.998
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING Greatsword-L1-rejected-startup	rejected	NA	NA	NA	NA	NA	NA	NA	NA	NA	2349.998
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING BattleAxe-F-buffered-active	buffered	5.483	2.240	7.723	3.269	66.669	16.666	83.336	50.003	16.666	2350.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING BattleAxe-F-rejected-startup	rejected	NA	NA	NA	NA	NA	NA	NA	NA	NA	2349.998
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING BattleAxe-L1-buffered-active	buffered	4.198	2.441	6.638	3.226	66.669	16.666	83.336	50.003	16.666	2350.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_TIMING BattleAxe-L1-rejected-startup	rejected	NA	NA	NA	NA	NA	NA	NA	NA	NA	2349.998
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:138)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 138)
+
+15B_EXTENDED_PASS buffered=4 rejected=4 actual InputAction/OnStarted/post-LateUpdate changed bone; buffer entry observed post-LateUpdate, wall clocks sampled separately
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<ExtendedTimings>d__48:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:142)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 142)
+
+15B_STYLE_PASS RustySword basic/heavy/startup/active/recovery/retained hit/dedup/reentrant/cooldowns/combo cleanup
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:190)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 190)
+
+15B_STYLE_PASS Greatsword basic/heavy/startup/active/recovery/retained hit/dedup/reentrant/cooldowns/combo cleanup
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:190)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 190)
+
+15B_STYLE_PASS BattleAxe basic/heavy/startup/active/recovery/retained hit/dedup/reentrant/cooldowns/combo cleanup
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:190)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 190)
+
+15B_STYLE_PASS GuardianBlade basic/heavy/startup/active/recovery/retained hit/dedup/reentrant/cooldowns/combo cleanup
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:190)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 190)
+
+15B_BUFFER_PASS consume
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS early-expired
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS stall-expired
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS pause
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS stun
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS death
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS reset
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS disable
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS input-disable
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS suppression
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_BUFFER_PASS weapon-switch
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:232)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 232)
+
+15B_LIFECYCLE_PASS .20window/.25recovery/1cooldown/Echo/dodge/fallback/pause/stun/death/respawn/switch
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks/<Focused>d__51:MoveNext () (at Assets/_Project/Editor/AttackParryChecks.cs:247)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 247)
+
+HOLLOW_15B_FOCUSED_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TheHollowBelow.Editor.AttackParryChecks:Finish (bool) (at Assets/_Project/Editor/AttackParryChecks.cs:65)
+TheHollowBelow.Editor.AttackParryChecks:Advance () (at Assets/_Project/Editor/AttackParryChecks.cs:61)
+
+(Filename: Assets/_Project/Editor/AttackParryChecks.cs Line: 65)
+
+MonoPathRemapper: Attempts to remap: 18840; Successful remaps: 10384
+Serialized file version minimum: 23, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-acer-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-acer channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794790368959,"processId":33360,"allocatedMemory":15283585,"memoryLabels":[{"Default":200040},{"Permanent":15516},{"NewDelete":79167},{"Thread":4205600},{"Manager":35039},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":847194},{"Material":132},{"GfxDevice":58008},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":17344},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1284992},{"BaseObject":59664},{"Resource":1444},{"Renderer":2504},{"Transform":4685},{"File":7397},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":536865},{"StaticString":3808},{"Utility":2674806},{"Curl":2676},{"PoolAlloc":2264},{"AI":80},{"TypeTree":14869},{"ScriptManager":18984},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7440},{"WebRequest":7295},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":796},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":148167},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4487673},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3598},{"Windowing":456},{"Licensing":1264},{"AssetReference":32},{"IPCStream":32}]}

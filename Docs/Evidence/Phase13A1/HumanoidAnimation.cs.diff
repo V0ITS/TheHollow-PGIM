@@ -1,0 +1,95 @@
+--- baseline/Assets/_Project/Scripts/Player/HumanoidAnimation.cs
++++ Assets/_Project/Scripts/Player/HumanoidAnimation.cs
+@@ -13,6 +13,10 @@
+         public bool swordEnabled;
+         // Clockwise from forward: F, FR, R, BR, B, BL, L, FL. Optional upgrade; six-clip fallback remains usable.
+         public AnimationClip[] directionalClips;
++        public AnimationClip parryClip;
++        private ParrySystem parry;
++        private ParryPresentation defense;
++        private AnimationClipPlayable guardPlayer;
+         private QuaterniusPresentation rig;
+         private EthanVisualAnimator pose;
+         private PlayerCombat combat;
+@@ -43,6 +47,9 @@
+             rig=GetComponent<QuaterniusPresentation>();pose=GetComponent<EthanVisualAnimator>();combat=GetComponent<PlayerCombat>();
+             if(rig==null || rig.model==null)return;
+             animator=rig.model.GetComponent<Animator>();
++            parry=GetComponent<ParrySystem>();
++            defense=new ParryPresentation(transform,animator,rig,combat);
++            if(parry!=null){parry.OnStarted+=BeginParry;parry.OnSucceeded+=ParrySucceeded;parry.OnFailed+=ParryFailed;}
+             var root=System.Array.Find(rig.model.GetComponentsInChildren<Transform>(true),t=>t.name=="root");if(root==null)return;
+             var all=root.GetComponentsInChildren<Transform>(true);
+             joints=System.Array.FindAll(all,t=>t!=rig.sword && !t.IsChildOf(rig.sword));
+@@ -57,12 +64,13 @@
+             graph=PlayableGraph.Create("EthanHumanoid");graph.SetTimeUpdateMode(DirectorUpdateMode.Manual);
+             directionalGraph=DirectionalReady;
+             int count=directionalGraph?14:6;
+-            mixer=AnimationMixerPlayable.Create(graph,count);players=new AnimationClipPlayable[count];
++            mixer=AnimationMixerPlayable.Create(graph,count+1);players=new AnimationClipPlayable[count];
+             for(int i=0;i<count;i++)
+             {
+                 players[i]=AnimationClipPlayable.Create(graph,i<6?clips[i]:directionalClips[i-6]);players[i].SetApplyFootIK(false);players[i].SetSpeed(0);
+                 graph.Connect(players[i],0,mixer,i);
+             }
++            if(parryClip!=null){guardPlayer=AnimationClipPlayable.Create(graph,parryClip);guardPlayer.SetApplyFootIK(false);guardPlayer.SetSpeed(0);graph.Connect(guardPlayer,0,mixer,count);}
+             var output=AnimationPlayableOutput.Create(graph,"Ethan",animator);output.SetSourcePlayable(mixer);graph.Play();
+         }
+         private void Snapshot()
+@@ -78,7 +86,10 @@
+             if(rig.sword!=null)rig.sword.localPosition=anchorPosition;
+         }
+         private void OnDisable(){Release();if(graph.IsValid())graph.Destroy();}
+-        private void OnDestroy(){if(graph.IsValid())graph.Destroy();}
++        private void OnDestroy(){if(parry!=null){parry.OnStarted-=BeginParry;parry.OnSucceeded-=ParrySucceeded;parry.OnFailed-=ParryFailed;}if(graph.IsValid())graph.Destroy();}
++        private void BeginParry(){if(defense!=null)defense.Begin();}
++        private void ParrySucceeded()=>defense?.Succeeded();
++        private void ParryFailed()=>defense?.Failed();
+         public void ResetMotion()
+         {Release();phase=gait=0;previous=transform.position;frame=-1;speed=visualSpeed=directionAngle=0;localVelocity=Vector3.zero;}
+         public bool Apply()
+@@ -103,16 +114,17 @@
+                 }
+             }
+             bool strike=swordEnabled && combat.Style==WeaponStyle.Sword && combat.IsComboStrike && combat.State==CombatState.Attacking;
++            bool guarding=combat.State==CombatState.Parrying && parryClip!=null && parryClip.humanMotion;
+             bool locomotion=combat.State==CombatState.Normal && (pose.Pose==EthanPose.Idle || pose.Pose==EthanPose.Walk);
+             // Missing directional data restores the original forward-only/procedural coverage.
+-            if(!strike && (!locomotion || !DirectionalReady && speed>.15f && forward<.75f)){Release();return false;}
+-            bool hold=!strike && swordEnabled && OwnsSkeleton && state>=3 && combat.ComboCanContinue && speed<.15f;
+-            int next=strike?3+Mathf.Clamp(combat.ComboStepIndex,0,2):hold?state:0;
++            if(!guarding && !strike && (!locomotion || !DirectionalReady && speed>.15f && forward<.75f)){Release();return false;}
++            bool hold=!guarding && !strike && swordEnabled && OwnsSkeleton && state>=3 && state<6 && combat.ComboCanContinue && speed<.15f;
++            int next=guarding?20:strike?3+Mathf.Clamp(combat.ComboStepIndex,0,2):hold?state:0;
+             bool entering=!OwnsSkeleton;
+             if(entering || next!=state || strike && sequence!=combat.AttackSequence)
+             {
+                 Snapshot();blendStart=Time.time;
+-                blendDuration=strike?(combat.CurrentStrike.windup<=0?0:.06f):.12f;
++                blendDuration=guarding?.075f:strike?(combat.CurrentStrike.windup<=0?0:.06f):.12f;
+                 state=next;sequence=combat.AttackSequence;
+             }
+             if(graph.IsValid() && directionalGraph!=DirectionalReady){graph.Destroy();Build();}
+@@ -121,7 +133,13 @@
+             if(entering)graph.Play();OwnsSkeleton=true;
+             rig.model.localPosition=modelPosition;rig.model.localRotation=Quaternion.identity;
+             for(int i=0;i<players.Length;i++)mixer.SetInputWeight(i,0);
+-            if(next>=3)
++            mixer.SetInputWeight(players.Length,0);
++            if(guarding)
++            {
++                SampleTime=defense.SourceTime;guardPlayer.SetTime(SampleTime);mixer.SetInputWeight(players.Length,defense.Weight);
++                players[0].SetTime(phase%clips[0].length);mixer.SetInputWeight(0,1-defense.Weight);Motion="Sword_Block";
++            }
++            else if(next>=3)
+             {
+                 int index=next-3;var timing=combat.CurrentStrike;
+                 // Source seconds from previews. Instant opener skips anticipation rather than delaying damage.
+@@ -160,6 +178,7 @@
+                 SampleTime=phase;
+             }
+             graph.Evaluate(0);
++            if(guarding)defense.Apply();
+             float blend=blendDuration<=0?1:Mathf.SmoothStep(0,1,(Time.time-blendStart)/blendDuration);
+             if(blend<1)for(int i=0;i<joints.Length;i++)
+             {

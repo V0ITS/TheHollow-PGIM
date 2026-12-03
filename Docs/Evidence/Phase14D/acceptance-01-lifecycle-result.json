@@ -1,0 +1,36 @@
+{
+    "label":  "acceptance-01-lifecycle",
+    "method":  "FourRegionChecks.RunLifecycle",
+    "exit":  0,
+    "started":  "2026-10-31T14:57:21.1118265+07:00",
+    "finished":  "2026-10-31T14:58:17.0160917+07:00",
+    "durationSeconds":  55.9042652,
+    "command":  [
+                    "-batchmode",
+                    "-projectPath",
+                    "\"D:/the hollow\"",
+                    "-executeMethod",
+                    "TheHollowBelow.Editor.FourRegionChecks.RunLifecycle",
+                    "-logFile",
+                    "\"D:/the hollow/Docs/Evidence/Phase14D/acceptance-01-lifecycle.log\"",
+                    "-hollow14D",
+                    "-hollow15B",
+                    "-hollowRun",
+                    "acceptance-01-lifecycle",
+                    "-hollow15BNoCapture"
+                ],
+    "editor":  "D:/Folder Installs Unity/6000.6.4f1/Editor/Unity.exe",
+    "noCapture":  true,
+    "sourceFingerprint":  "727a69925e3229996c5e1ea8001b85a64a711a0fcc66418dc0f8bfffff324da9",
+    "sourceFingerprintAfter":  "727a69925e3229996c5e1ea8001b85a64a711a0fcc66418dc0f8bfffff324da9",
+    "logPath":  "D:/the hollow/Docs/Evidence/Phase14D/acceptance-01-lifecycle.log",
+    "logSHA256":  "a31ad97dc0d703fd3555ad05da2fb8b43472829de6d9f4f19fa7d64afe65290e",
+    "markers":  [
+                    "HOLLOW_14D_LIFECYCLE_OK",
+                    "HOLLOW_14D_PRELOAD_SENTINELS_OK: isolated S fixture, not traversal",
+                    "HOLLOW_14D_STAGE_TIMELINE_OK: isolated lifecycle only; full production/reload/legacy checks pending",
+                    "HOLLOW_14D_WARDEN_PERMISSION_OK: translated isolated fixture, no traversal claim"
+                ],
+    "launchError":  null,
+    "acceptance":  "PENDING"
+}

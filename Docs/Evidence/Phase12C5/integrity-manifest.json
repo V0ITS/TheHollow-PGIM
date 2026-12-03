@@ -1,0 +1,4768 @@
+{
+  "modified": [
+    "Assets/_Project/Editor/LivingDungeonChecks.cs",
+    "Assets/_Project/Editor/Stage01Checks.cs",
+    "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+    "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+    "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+    "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+    "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+    "Docs/EXPO_PRESENTATION_ROADMAP.md",
+    ".planning/STATE.md",
+    "DEVELOPMENT_PROGRESS.md"
+  ],
+  "added": [
+    "Assets/_Project/Art/Atmosphere12C5.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage1.mat",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage1.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage2.mat",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage2.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage3.mat",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage3.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage4.mat",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage4.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage5.mat",
+    "Assets/_Project/Art/Atmosphere12C5/SoftMotesStage5.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/SoftParticle.png",
+    "Assets/_Project/Art/Atmosphere12C5/SoftParticle.png.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage1MasonrySoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage1MasonrySoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage1WornFloorSoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage1WornFloorSoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage2MasonrySoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage2MasonrySoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage2WornFloorSoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage2WornFloorSoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage3MasonrySoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage3MasonrySoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage3WornFloorSoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage3WornFloorSoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage4MasonrySoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage4MasonrySoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage4WornFloorSoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage4WornFloorSoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage5MasonrySoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage5MasonrySoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/Stage5WornFloorSoft.mat",
+    "Assets/_Project/Art/Atmosphere12C5/Stage5WornFloorSoft.mat.meta",
+    "Assets/_Project/Art/Atmosphere12C5/StoneGrain.png",
+    "Assets/_Project/Art/Atmosphere12C5/StoneGrain.png.meta",
+    "Assets/_Project/Editor/AtmosphereAudit.cs",
+    "Assets/_Project/Editor/AtmosphereAudit.cs.meta",
+    "Assets/_Project/Editor/AtmosphereChecks.cs",
+    "Assets/_Project/Editor/AtmosphereChecks.cs.meta",
+    "Assets/_Project/Editor/AtmosphereSetup.cs",
+    "Assets/_Project/Editor/AtmosphereSetup.cs.meta",
+    "Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs",
+    "Assets/_Project/Scripts/Stage/AtmosphereOcclusion.cs.meta",
+    "Docs/PHASE12C5_ATMOSPHERE_AND_ENVIRONMENT_POLISH.md",
+    "Docs/Evidence/Phase12C5/12C4-verified-results.json",
+    "Docs/Evidence/Phase12C5/AbyssalHorror-attack.png",
+    "Docs/Evidence/Phase12C5/AbyssalHorror-death.png",
+    "Docs/Evidence/Phase12C5/after-stage1-combat.png",
+    "Docs/Evidence/Phase12C5/after-stage1-corridor.png",
+    "Docs/Evidence/Phase12C5/after-stage1-room.png",
+    "Docs/Evidence/Phase12C5/after-stage2-combat.png",
+    "Docs/Evidence/Phase12C5/after-stage2-corridor.png",
+    "Docs/Evidence/Phase12C5/after-stage2-room.png",
+    "Docs/Evidence/Phase12C5/after-stage3-combat.png",
+    "Docs/Evidence/Phase12C5/after-stage3-corridor.png",
+    "Docs/Evidence/Phase12C5/after-stage3-projectile.png",
+    "Docs/Evidence/Phase12C5/after-stage3-room.png",
+    "Docs/Evidence/Phase12C5/after-stage4-boss-arena.png",
+    "Docs/Evidence/Phase12C5/after-stage4-combat.png",
+    "Docs/Evidence/Phase12C5/after-stage4-corridor.png",
+    "Docs/Evidence/Phase12C5/after-stage4-room.png",
+    "Docs/Evidence/Phase12C5/after-stage5-boss-arena.png",
+    "Docs/Evidence/Phase12C5/after-stage5-combat.png",
+    "Docs/Evidence/Phase12C5/after-stage5-corridor.png",
+    "Docs/Evidence/Phase12C5/after-stage5-room.png",
+    "Docs/Evidence/Phase12C5/ArcaneGuardian-attack.png",
+    "Docs/Evidence/Phase12C5/ArcaneGuardian-death.png",
+    "Docs/Evidence/Phase12C5/audio-audit.json",
+    "Docs/Evidence/Phase12C5/baseline-captures-final-result.json",
+    "Docs/Evidence/Phase12C5/baseline-captures-final.log",
+    "Docs/Evidence/Phase12C5/baseline-captures-result.json",
+    "Docs/Evidence/Phase12C5/baseline-captures.log",
+    "Docs/Evidence/Phase12C5/baseline-result.json",
+    "Docs/Evidence/Phase12C5/baseline.py",
+    "Docs/Evidence/Phase12C5/before-stage1-combat.png",
+    "Docs/Evidence/Phase12C5/before-stage1-corridor.png",
+    "Docs/Evidence/Phase12C5/before-stage1-room.png",
+    "Docs/Evidence/Phase12C5/before-stage2-combat.png",
+    "Docs/Evidence/Phase12C5/before-stage2-corridor.png",
+    "Docs/Evidence/Phase12C5/before-stage2-room.png",
+    "Docs/Evidence/Phase12C5/before-stage3-combat.png",
+    "Docs/Evidence/Phase12C5/before-stage3-corridor.png",
+    "Docs/Evidence/Phase12C5/before-stage3-projectile.png",
+    "Docs/Evidence/Phase12C5/before-stage3-room.png",
+    "Docs/Evidence/Phase12C5/before-stage4-boss-arena.png",
+    "Docs/Evidence/Phase12C5/before-stage4-combat.png",
+    "Docs/Evidence/Phase12C5/before-stage4-corridor.png",
+    "Docs/Evidence/Phase12C5/before-stage4-room.png",
+    "Docs/Evidence/Phase12C5/before-stage5-boss-arena.png",
+    "Docs/Evidence/Phase12C5/before-stage5-combat.png",
+    "Docs/Evidence/Phase12C5/before-stage5-corridor.png",
+    "Docs/Evidence/Phase12C5/before-stage5-room.png",
+    "Docs/Evidence/Phase12C5/binding-probes.tsv",
+    "Docs/Evidence/Phase12C5/captures.tsv",
+    "Docs/Evidence/Phase12C5/CorruptedKnight-attack.png",
+    "Docs/Evidence/Phase12C5/CorruptedKnight-death.png",
+    "Docs/Evidence/Phase12C5/CursedSpirit-attack.png",
+    "Docs/Evidence/Phase12C5/CursedSpirit-death.png",
+    "Docs/Evidence/Phase12C5/Demon-attack.png",
+    "Docs/Evidence/Phase12C5/Demon-death.png",
+    "Docs/Evidence/Phase12C5/Demon-phase2.png",
+    "Docs/Evidence/Phase12C5/Demon-reset.png",
+    "Docs/Evidence/Phase12C5/Demon-windup.png",
+    "Docs/Evidence/Phase12C5/external-baseline.json",
+    "Docs/Evidence/Phase12C5/final-file-hashes.json",
+    "Docs/Evidence/Phase12C5/gate1-final-result.json",
+    "Docs/Evidence/Phase12C5/gate1-final.log",
+    "Docs/Evidence/Phase12C5/gate1-result.json",
+    "Docs/Evidence/Phase12C5/gate1.log",
+    "Docs/Evidence/Phase12C5/gate2-result.json",
+    "Docs/Evidence/Phase12C5/gate2.log",
+    "Docs/Evidence/Phase12C5/gate3-result.json",
+    "Docs/Evidence/Phase12C5/gate3.log",
+    "Docs/Evidence/Phase12C5/gate4-result.json",
+    "Docs/Evidence/Phase12C5/gate4.log",
+    "Docs/Evidence/Phase12C5/gate5-result.json",
+    "Docs/Evidence/Phase12C5/gate5.log",
+    "Docs/Evidence/Phase12C5/Ghost-attack.png",
+    "Docs/Evidence/Phase12C5/Ghost-death.png",
+    "Docs/Evidence/Phase12C5/Ghost-reset.png",
+    "Docs/Evidence/Phase12C5/Ghost-windup.png",
+    "Docs/Evidence/Phase12C5/GiantSpider-attack.png",
+    "Docs/Evidence/Phase12C5/GiantSpider-death.png",
+    "Docs/Evidence/Phase12C5/HollowShade-attack.png",
+    "Docs/Evidence/Phase12C5/HollowShade-death.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-backward.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-idle.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-jog.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-side-2.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-side-6.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-sword-1-impact.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-sword-2-impact.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-sword-3-impact.png",
+    "Docs/Evidence/Phase12C5/humanoid-runtime-walk.png",
+    "Docs/Evidence/Phase12C5/install1-result.json",
+    "Docs/Evidence/Phase12C5/install1.log",
+    "Docs/Evidence/Phase12C5/install2-result.json",
+    "Docs/Evidence/Phase12C5/install2.log",
+    "Docs/Evidence/Phase12C5/install3-result.json",
+    "Docs/Evidence/Phase12C5/install3.log",
+    "Docs/Evidence/Phase12C5/install4-result.json",
+    "Docs/Evidence/Phase12C5/install4.log",
+    "Docs/Evidence/Phase12C5/install5-result.json",
+    "Docs/Evidence/Phase12C5/install5.log",
+    "Docs/Evidence/Phase12C5/integrated-result.json",
+    "Docs/Evidence/Phase12C5/integrated.log",
+    "Docs/Evidence/Phase12C5/integrity-manifest.json",
+    "Docs/Evidence/Phase12C5/integrity.py",
+    "Docs/Evidence/Phase12C5/Knight-attack.png",
+    "Docs/Evidence/Phase12C5/Knight-death.png",
+    "Docs/Evidence/Phase12C5/Knight-phase2.png",
+    "Docs/Evidence/Phase12C5/Knight-reset.png",
+    "Docs/Evidence/Phase12C5/Knight-windup.png",
+    "Docs/Evidence/Phase12C5/Leech-attack.png",
+    "Docs/Evidence/Phase12C5/Leech-death.png",
+    "Docs/Evidence/Phase12C5/Leech-reset.png",
+    "Docs/Evidence/Phase12C5/Leech-windup.png",
+    "Docs/Evidence/Phase12C5/live-scene-preflight.tsv",
+    "Docs/Evidence/Phase12C5/preflight-result.json",
+    "Docs/Evidence/Phase12C5/preflight-summary.tsv",
+    "Docs/Evidence/Phase12C5/preflight.log",
+    "Docs/Evidence/Phase12C5/process-preflight.json",
+    "Docs/Evidence/Phase12C5/project-baseline.json",
+    "Docs/Evidence/Phase12C5/regression-CombatChecks-result.json",
+    "Docs/Evidence/Phase12C5/regression-CombatChecks.log",
+    "Docs/Evidence/Phase12C5/regression-DungeonPrototypeChecks-result.json",
+    "Docs/Evidence/Phase12C5/regression-DungeonPrototypeChecks.log",
+    "Docs/Evidence/Phase12C5/regression-EnemyParryChecks-result.json",
+    "Docs/Evidence/Phase12C5/regression-EnemyParryChecks.log",
+    "Docs/Evidence/Phase12C5/regression-PlayerMovementChecks-result.json",
+    "Docs/Evidence/Phase12C5/regression-PlayerMovementChecks.log",
+    "Docs/Evidence/Phase12C5/regression-SetupPlayModeCheck-result.json",
+    "Docs/Evidence/Phase12C5/regression-SetupPlayModeCheck.log",
+    "Docs/Evidence/Phase12C5/run.ps1",
+    "Docs/Evidence/Phase12C5/Skeleton-attack.png",
+    "Docs/Evidence/Phase12C5/Skeleton-death.png",
+    "Docs/Evidence/Phase12C5/Skeleton-reset.png",
+    "Docs/Evidence/Phase12C5/Skeleton-windup.png",
+    "Docs/Evidence/Phase12C5/SkeletonArcher-attack.png",
+    "Docs/Evidence/Phase12C5/SkeletonArcher-death.png",
+    "Docs/Evidence/Phase12C5/SkeletonKnight-attack.png",
+    "Docs/Evidence/Phase12C5/SkeletonKnight-death.png",
+    "Docs/Evidence/Phase12C5/stage1-polish.tsv",
+    "Docs/Evidence/Phase12C5/stage1-room0.png",
+    "Docs/Evidence/Phase12C5/stage1-room1.png",
+    "Docs/Evidence/Phase12C5/stage1-room2.png",
+    "Docs/Evidence/Phase12C5/stage1-room3.png",
+    "Docs/Evidence/Phase12C5/stage1-room4.png",
+    "Docs/Evidence/Phase12C5/stage1-room5.png",
+    "Docs/Evidence/Phase12C5/stage2-polish.tsv",
+    "Docs/Evidence/Phase12C5/stage2-room0.png",
+    "Docs/Evidence/Phase12C5/stage2-room1.png",
+    "Docs/Evidence/Phase12C5/stage2-room2.png",
+    "Docs/Evidence/Phase12C5/stage2-room3.png",
+    "Docs/Evidence/Phase12C5/stage2-room4.png",
+    "Docs/Evidence/Phase12C5/stage3-polish.tsv",
+    "Docs/Evidence/Phase12C5/stage3-room0.png",
+    "Docs/Evidence/Phase12C5/stage3-room1.png",
+    "Docs/Evidence/Phase12C5/stage3-room2.png",
+    "Docs/Evidence/Phase12C5/stage3-room3.png",
+    "Docs/Evidence/Phase12C5/stage3-room4.png",
+    "Docs/Evidence/Phase12C5/stage3-room5.png",
+    "Docs/Evidence/Phase12C5/stage4-polish.tsv",
+    "Docs/Evidence/Phase12C5/stage4-room0.png",
+    "Docs/Evidence/Phase12C5/stage4-room1.png",
+    "Docs/Evidence/Phase12C5/stage4-room2.png",
+    "Docs/Evidence/Phase12C5/stage4-room3.png",
+    "Docs/Evidence/Phase12C5/stage5-polish.tsv",
+    "Docs/Evidence/Phase12C5/stage5-room0.png",
+    "Docs/Evidence/Phase12C5/stage5-room1.png",
+    "Docs/Evidence/Phase12C5/stage5-room2.png",
+    "Docs/Evidence/Phase12C5/stage5-room3.png"
+  ],
+  "deleted": [],
+  "existingGUIDChanges": [],
+  "protectedFiles": 1272,
+  "protectedMismatches": [],
+  "externalFiles": 5219,
+  "externalMismatches": [],
+  "externalAdded": [],
+  "gameplayYamlViolations": [],
+  "scenePresentationChanges": [
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2",
+      "type": "RenderSettings:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2737109",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "17275074",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "40651936",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "50823586",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "54392404",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "55547549",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "68058051",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "99499242",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "106322606",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "127380365",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "140573633",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "142435448",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "142812584",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "145645211",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "156442097",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "165007836",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "178462073",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "181414574",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "192047350",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "194109303",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "195402454",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "201901737",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "212557713",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "235848643",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "261183096",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "263707721",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "270279198",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "277647229",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "280515375",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "282760468",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "322637567",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "357885336",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "368530854",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "378936701",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "382718743",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "386853032",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "420735805",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "430597849",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "449788362",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "452572517",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "455898449",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "462984602",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "464690797",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "466879214",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "474304310",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "527162315",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "537473742",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "556174992",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "556174993",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "562131814",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "588544518",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "611718384",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "616859446",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "621114718",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "621695655",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "636718087",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "649702608",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "687616561",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "689448317",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "694975396",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "697796100",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "731777236",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "739835695",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "753338337",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "757339994",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "770920944",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "779161783",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "785925438",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "795492194",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "799604165",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "806291148",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "807107982",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "822042153",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "827179331",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "834192827",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "898027150",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "925436007",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "930852296",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "949642825",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "958373548",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "962753042",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "970848107",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "972807635",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "995389383",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1044221132",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1054500259",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1068629572",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1074705350",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1088328043",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1128246321",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1139031798",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1147205035",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1219586771",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1222928729",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1231808228",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1274342606",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1286957450",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1302369750",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1329705409",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1331295558",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1338103194",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1345795760",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1356546139",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1367670858",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1392480947",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1392480948",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1401195455",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1407045509",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1426459460",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1454892773",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1511632435",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1516246779",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1519285549",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1525410850",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1527844133",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1577286339",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1584209858",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1622955117",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1633193788",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1652577719",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1658867730",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1663710620",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1671821383",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1674840369",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1676437961",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1681389139",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1700425924",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1721679882",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1725102324",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1725102325",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1735532681",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1738680645",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1754703971",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1782011197",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1782011198",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1788823652",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1790826207",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1793962508",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1800998546",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1809914097",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1851212143",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1853794071",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1858070733",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1879850430",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1892204019",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1899799738",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1918225022",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1920058879",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1944986294",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "1945727146",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2031954478",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2036994963",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2043255846",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2052076979",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2054370036",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2059955416",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2062222883",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2077574835",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2083494249",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2090588351",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2121184605",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "2142062131",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2",
+      "type": "RenderSettings:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "4664505",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "4716646",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "52003816",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "58868052",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "68937032",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "107263058",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "123638151",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "156574070",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "175735803",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "193998470",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "202637237",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "206448514",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "225443817",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "265343293",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "267463847",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "269528468",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "283392022",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "287613285",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "297012544",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "305529203",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "327886793",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "333220818",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "344630923",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "349153925",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "354869524",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "359973580",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "384178581",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "388010062",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "449472838",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "450803086",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "451259538",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "469173674",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "474403317",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "481217726",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "481217727",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "494231685",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "519534341",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "530754713",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "545261708",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "545261709",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "581794095",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "583936114",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "593085831",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "621483127",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "627561136",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "638720009",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "672491374",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "682341238",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "703044198",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "750447204",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "778572618",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "781953452",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "790688994",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "800320061",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "804864102",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "851240165",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "852858887",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "854032144",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "861681461",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "894524144",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "901882010",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "911415886",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "924271632",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "927146730",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "947629497",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "956475213",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "977179265",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "983265321",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "990041646",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1009515922",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1014713586",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1015168865",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1017636900",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1025631558",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1047083719",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1061507900",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1077326629",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1098307814",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1104193715",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1123357157",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1123538928",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1138476545",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1171262693",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1180157333",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1186890802",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1192505403",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1203011411",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1225425279",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1240633667",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1247720205",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1259875101",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1276241160",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1287656503",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1289609986",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1296111450",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1296111451",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1308912549",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1308912550",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1309165124",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1328849609",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1329841596",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1339121793",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1343544533",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1364909837",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1390250369",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1391983658",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1406300205",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1423620401",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1423620402",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1428972316",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1434234077",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1435582294",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1477698027",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1484873526",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1485063523",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1489623443",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1494775883",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1498302913",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1511058366",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1537705818",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1547919192",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1548611220",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1648128846",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1666488322",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1676978487",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1681507077",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1706491586",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1708698132",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1732889787",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1754734656",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1757485823",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1763502184",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1769980815",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1779110909",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1780849018",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1783211372",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1790808288",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1794892908",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1802374476",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1804600339",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1809996360",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1811871528",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1821045689",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1825581611",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1850776981",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1872987218",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1880941503",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1885311312",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1887937470",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1903384752",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1931581419",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1936314914",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1975100415",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1975190927",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1989167461",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "1989167462",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2031221592",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2062634309",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2081853184",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2123033885",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2125960664",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "2133243558",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2",
+      "type": "RenderSettings:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "5042332",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "23160709",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "23160710",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "26082619",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "46381132",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "59717755",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "63387453",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "69856721",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "80283448",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "98153193",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "113279094",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "120705019",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "122294732",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "132081321",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "157312255",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "160583476",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "169614213",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "179259743",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "183734916",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "197235263",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "203213944",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "214392465",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "227651133",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "237954987",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "247884474",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "279352243",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "280070044",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "289747828",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "299772433",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "304409903",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "306823935",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "315784904",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "322333709",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "324506573",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "332472167",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "362972947",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "380667826",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "397300500",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "407978997",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "417246433",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "418157680",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "450539453",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "450705641",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "452889163",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "456603427",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "457942507",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "461307489",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "466195483",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "496711079",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "530894003",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "543580426",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "565861300",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "568759038",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "588816617",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "590705611",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "634932500",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "667405851",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "667857552",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "676531844",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "683489690",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "688511468",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "697516251",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "698853599",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "719784435",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "726467688",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "750570823",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "759999291",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "765439114",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "774924466",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "797014765",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "807237360",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "809800086",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "809800087",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "809986907",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "811739927",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "814466108",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "819959837",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "828484312",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "833124899",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "870454712",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "899510422",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "900491355",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "907764245",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "907973561",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "915994030",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "916851536",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "919033785",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "923120451",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "928835704",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "935038904",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "961538499",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "967489244",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "975823087",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "980772006",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1005923509",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1011072631",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1024318014",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1055169767",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1056400399",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1060473342",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1075958673",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1075958674",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1077602948",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1093022070",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1146840001",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1148191520",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1164817143",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1166245459",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1171510393",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1172585186",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1185015343",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1192222113",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1192296271",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1228670719",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1233500594",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1237805457",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1252634443",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1256914033",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1284677288",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1288038352",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1292712578",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1294235682",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1295808374",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1298037623",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1301762844",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1307884043",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1311428659",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1327506728",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1328748130",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1360067231",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1361076243",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1361076244",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1362723036",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1384276164",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1384572440",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1385480625",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1388032217",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1410365457",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1417407528",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1427878780",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1430113754",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1458508550",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1465897382",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1486065532",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1491974943",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1494482130",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1502508598",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1520589688",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1540721805",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1544969245",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1569425686",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1570140496",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1608384860",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1629245143",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1641215572",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1641420936",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1650400672",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1655542951",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1662933592",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1687377414",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1687621301",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1700551979",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1700899325",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1702010711",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1716973921",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1723844258",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1724602376",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1736099509",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1741389784",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1755418376",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1773563572",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1796519310",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1798441897",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1808122562",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1809453264",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1809453265",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1820413493",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1822364726",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1892178118",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1905526336",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1906973674",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1913027998",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1924670185",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1942574969",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1952957798",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1957595765",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1957706600",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1967298353",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1981514259",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "1994781765",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2026434393",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2036724959",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2046190976",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2050885817",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2071363213",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2078676599",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2082105042",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2084880845",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2090003007",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2102098070",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2115662738",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2116070705",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2139298266",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2145777401",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "2147142031",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2",
+      "type": "RenderSettings:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "21373993",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "109955844",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "148859421",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "153229161",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "161607360",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "210681318",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "219466442",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "250487618",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "295069492",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "295996952",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "319130679",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "321856131",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "352906435",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "423563671",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "443601536",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "482289206",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "491421748",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "529434441",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "547911888",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "578686775",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "625125292",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "630726834",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "657917933",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "670170508",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "732028843",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "740407551",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "758867062",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "765321778",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "806522342",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "879100634",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "897516428",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "902289583",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "978185282",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "983171356",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "983171357",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "991923278",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "994913670",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1000221263",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1006127196",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1006673848",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1010893317",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1035912692",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1101127430",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1113631867",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1129736125",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1150362478",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1205765508",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1218801998",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1223555321",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1225269167",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1268419070",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1286208684",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1299032372",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1307639635",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1328085448",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1362740290",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1382412106",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1407661501",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1407661502",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1410712617",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1418585325",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1443811390",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1471552137",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1477575012",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1487337272",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1516684384",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1531863301",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1549477621",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1561923739",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1608695317",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1647186387",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1658604518",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1690441471",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1700576983",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1712925632",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1713832505",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1741090657",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1756550287",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1786980627",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1823233302",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1831181471",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1836547647",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1843084111",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1852039351",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1869931732",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1869931733",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1897468631",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1951512951",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1952159204",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1980094868",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1984177387",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "1988817874",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2011376461",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2014263142",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2067401098",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2104215013",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2119338926",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "2140650039",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2",
+      "type": "RenderSettings:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "66089455",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "117925928",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "127065579",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "133444294",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "143134105",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "158562442",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "158562443",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "166314455",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "171486414",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "185099014",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "192030011",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "193820743",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "194748585",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "200721942",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "204605830",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "273675423",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "273675424",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "290250736",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "300715939",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "371556665",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "401322323",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "441135372",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "522930505",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "533072888",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "550952053",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "558769534",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "571731170",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "573439839",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "573466006",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "593769569",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "613078043",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "613748921",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "614425568",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "633367859",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "650638112",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "652617297",
+      "type": "Light:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "675791936",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "705852546",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "707114554",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "721261674",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "740655360",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "757534194",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "764533225",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "771780825",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "786460633",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "793177984",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "815975172",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "822777939",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "830115491",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "851051864",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "858041947",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "927141353",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "930165310",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "980262909",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "980587054",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "984561616",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1019060504",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1023717179",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1049065730",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1066010654",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1071183468",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1096650514",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1149760229",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1151769653",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1155652285",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1191422336",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1197682140",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1253643226",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1259004720",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1270829530",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1286924714",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1286924715",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1342555705",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1349899078",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1360037498",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1367917606",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1394868080",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1405523481",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1429739472",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1453843835",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1471166718",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1505799362",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1517073228",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1522603077",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1524074584",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1550871180",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1565760355",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1590904230",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1604665336",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1631532255",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1633779538",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1694301022",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1695505736",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1713493040",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1720476789",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1769482618",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1769482619",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1800698444",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1803851321",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1835248036",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1882933094",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1889292828",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1893939942",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1908998609",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1913903581",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1916227547",
+      "type": "ParticleSystemRenderer:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1916227548",
+      "type": "ParticleSystem:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1917730776",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "1980403967",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2006928448",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2026689546",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2055254895",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2059267462",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2077905604",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2080729857",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2088043038",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2122669812",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "2123398013",
+      "type": "PrefabInstance:",
+      "presentationOnly": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "fileID": "9223372036854775807",
+      "type": "SceneRoots:",
+      "presentationOnly": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "sourceFingerprint": "dd7c7d1fc269b0119425da154fc565d9fc4607fec2f78b3c7ab8dc3e184ca0bc",
+  "status": "OPEN_UNATTRIBUTED / FOCUS_EXPERIMENT_INCONCLUSIVE",
+  "batchWrapperExit": 1,
+  "batchFailure": "No measured focus-correlated hold gap; do not infer",
+  "focusFailedCriteria": [
+    {
+      "run": "qa-focus-01",
+      "criterion": "No measured focus-correlated hold gap; do not infer"
+    },
+    {
+      "run": "qa-focus-01",
+      "criterion": "Player was not foreground before intervention; controlled focus baseline unestablished"
+    },
+    {
+      "run": "qa-focus-02",
+      "criterion": "No measured focus-correlated hold gap; do not infer"
+    },
+    {
+      "run": "qa-focus-02",
+      "criterion": "Player was not foreground before intervention; controlled focus baseline unestablished"
+    }
+  ],
+  "journey03Outliers": [
+    {
+      "frame": 22125,
+      "wallMs": 101.1626000000092,
+      "segment": "extended-idle",
+      "gc0Delta": 0,
+      "neighbors": [
+        {
+          "frame": "22123",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22124",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22125",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22126",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        },
+        {
+          "frame": "22127",
+          "segment": "extended-idle",
+          "region": "forsaken",
+          "x": "0",
+          "y": "0.029999841",
+          "z": "0",
+          "gc0": "118",
+          "voices": "2",
+          "focused": "True",
+          "combatState": "0"
+        }
+      ]
+    }
+  ],
+  "windowObservation": {
+    "sampleCount": 418,
+    "observerErrors": [],
+    "foregroundSamples": 0,
+    "iconicSamples": 0,
+    "hungSamples": 0
+  },
+  "interpretation": [
+    "Journey03 passes all16 fixture assertions and exits0/0; journey02 timeout remains unresolved.",
+    "Journey03 frame22125 is101.1626ms during extended-idle; neighboring GC0 stays118 and Application.isFocused staysTrue. Main Thread100.0911ms; counters do not identify a cause.",
+    "Read-only Win32 observer never records foreground, iconic or hung for journey03 while Unity reports focused. This discrepancy remains unresolved; do not equate the two focus signals.",
+    "Focus01/02 minimize/restore events succeeded with holds2.0343777s/5.0286456s, but no corresponding frame gap or unfocused sample. Both windows were not foreground before intervention.",
+    "Intervention/sample overlap and actual foreground baseline are not established. The experiment is inconclusive, not a successful reproduction or proof that suspension cannot occur.",
+    "No speculative gameplay/settings fix or repeated completed suites; runtime and performance gates remain BLOCKED."
+  ],
+  "hashes": {
+    "Docs/Evidence/Phase19/post-performance-investigation.json": "0c7ec2d58890de1c107b6eef6c042a5fb9bd2683994a1eb4ae8fd703db742830",
+    "Docs/Evidence/Phase19/qa-journey-03-window-observation.json": "402691cf0530bb53b1c7912b5bbc71591b7585cbcab248472d646bf44a5996cb",
+    "Docs/Evidence/Phase19/qa-journey-03-launch.json": "fa1f058f6e5466fae22e6f2c3b139e0ef8b0c0578de273617e348d812dfe1110",
+    "Docs/Evidence/Phase19/qa-journey-03-result.json": "f962d2630ea828151be8291e8554c1202f970840cca47ccee5fb800bb43fd0bd",
+    "Docs/Evidence/Phase19/qa-journey-03-performance.json": "486f325d8f9705002b7fe85063aeba923f7f8f5afda5de9bb68f5812bb891fcb",
+    "Docs/Evidence/Phase19/qa-journey-03/Player.log": "6cc2951a18ace193a328a588474e15ba315931d54e62e5f0f1f33f6820d5c2fc",
+    "Docs/Evidence/Phase19/qa-journey-03/runtime-summary.json": "8ae9e9bb7ad4ed11205d23ba101b97fe8b5ae88fec0fb5e65aac40c19b076ae2",
+    "Docs/Evidence/Phase19/qa-journey-03/runtime-trace.tsv": "886df568e8592e446008b3d8de9ca046cae80cbc3dc79f3ba30f780714bec919",
+    "Docs/Evidence/Phase19/qa-journey-03/frames.tsv": "9d8859f064ca3312263108b8273df79e9bc451cc6ccf44806e2785fd081d543b",
+    "Docs/Evidence/Phase19/qa-focus-01-launch.json": "30eab8612a39f61c0a66fdb409670339c939bb8f953047fac3f75e5c17f6388e",
+    "Docs/Evidence/Phase19/qa-focus-01-result.json": "cb0709d0991c3b22f4c3c3bdcab5164bda34e7002bdbc55a598c98b1106fef19",
+    "Docs/Evidence/Phase19/qa-focus-01-performance.json": "ddf6b714bd848f1b93aa38e676edeeae3f062deba217261ee22a551878e0402a",
+    "Docs/Evidence/Phase19/qa-focus-01/Player.log": "ded893adca06127f60ce1c473ff34f583f926fb0cd4ca43bca63a7e481a09b10",
+    "Docs/Evidence/Phase19/qa-focus-01/runtime-summary.json": "c79df9068c502226d540a11ab6323b74e44c5d1c16ab2c84f1194fffe7054b8e",
+    "Docs/Evidence/Phase19/qa-focus-01/runtime-trace.tsv": "5bf140d2e10322c307642b144ab468f081af68f18c8385a392c0f71ae38a5aa0",
+    "Docs/Evidence/Phase19/qa-focus-01/frames.tsv": "c118208ee0bed2f549a5dd1627fa071a3ecd35e07e4b1be39e5153d27bf0599a",
+    "Docs/Evidence/Phase19/qa-focus-02-launch.json": "b42a412543d747232442b37b677f9f3f0b540d914c3d77305e307188f0e66d13",
+    "Docs/Evidence/Phase19/qa-focus-02-result.json": "18ae6b02231294fb9f4645f9db254d69171582b67c4a4217a56399e30c314abf",
+    "Docs/Evidence/Phase19/qa-focus-02-performance.json": "c76e43c3b9be816ba8b63cd68dc63591ca528a3bf0141d35a9e3424f1a5a4710",
+    "Docs/Evidence/Phase19/qa-focus-02/Player.log": "25dd372a39a0e12b36bcdfaf309ace28ea7677d24fecc59cde3a9ec333097a6f",
+    "Docs/Evidence/Phase19/qa-focus-02/runtime-summary.json": "f88abd6d5f0d20d5408d497b66ff1022599c4cf8d373e06fa733f79dcd27573d",
+    "Docs/Evidence/Phase19/qa-focus-02/runtime-trace.tsv": "746a53743c53270c5a35476537466ef153e7ecc42e1d4c03c34dc8edfe0b9b14",
+    "Docs/Evidence/Phase19/qa-focus-02/frames.tsv": "1aeb7890ed119c0a794e31a8cd02da4f46d32f8d79c1f49f57173c01b2552cad",
+    "Docs/Evidence/Phase19/qa-focus-01-focus-events.json": "f4d32ee2eb3aba4bd3fbcb6ac37d5704e9435659f8154bbcd466a1592e195a3c",
+    "Docs/Evidence/Phase19/qa-focus-02-focus-events.json": "b7e0cb977d58d972914f3021890e8e72f8517530eb703f9feb2790f060caef08"
+  }
+}

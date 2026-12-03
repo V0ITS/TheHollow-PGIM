@@ -1,0 +1,11 @@
+--- baseline/Assets/_Project/Editor/LivingDungeonChecks.cs
++++ Assets/_Project/Editor/LivingDungeonChecks.cs
+@@ -16,7 +16,7 @@
+     {
+         public const string Flag="Hollow.LivingDungeon12C4";
+         public const string GateFlag=Flag+".Gate";
+-        public static string Route(string fallback)=>ConnectedWorldChecks.Active?ConnectedWorldChecks.Evidence:AtmosphereChecks.Active?AtmosphereAudit.Evidence:SessionState.GetBool(Flag,false)||SessionState.GetInt(GateFlag,0)>0?LivingDungeonSetup.Evidence:fallback;
++        public static string Route(string fallback)=>ParryAnimationChecks.Active?ParryAnimationChecks.Evidence:ConnectedWorldChecks.Active?ConnectedWorldChecks.Evidence:AtmosphereChecks.Active?AtmosphereAudit.Evidence:SessionState.GetBool(Flag,false)||SessionState.GetInt(GateFlag,0)>0?LivingDungeonSetup.Evidence:fallback;
+         static void Require(bool value,string message){if(!value)throw new Exception("ENVIRONMENT_FAILED: "+message);}
+         public static void Validate(int stage)
+         {

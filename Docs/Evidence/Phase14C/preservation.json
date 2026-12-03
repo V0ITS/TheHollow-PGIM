@@ -1,0 +1,2047 @@
+{
+  "modified": [
+    "Assembly-CSharp-Editor.csproj",
+    "Assembly-CSharp.csproj",
+    "DEVELOPMENT_PROGRESS.md",
+    ".planning/STATE.md",
+    "Assets/_Project/Editor/ComboCombatChecks.cs",
+    "Assets/_Project/Editor/FirstConnectionChecks.cs",
+    "Assets/_Project/Editor/ParryAnimationChecks.cs",
+    "Assets/_Project/Scripts/Stage/Stage03Progress.cs",
+    "Assets/_Project/Scripts/World/WorldRegion.cs",
+    "Docs/EXPO_PRESENTATION_ROADMAP.md",
+    "Docs/Evidence/Phase14C/run.ps1"
+  ],
+  "added": [
+    {
+      "path": "Assets/_Project/World14C.meta",
+      "bytes": 172,
+      "sha256": "b089b8e0876369e753d4d30c457eefe0b131388cd22921eecc358ec811bcf7ae"
+    },
+    {
+      "path": "Assets/_Project/Editor/ArchiveWorldAudit.cs",
+      "bytes": 3322,
+      "sha256": "8a6c07e4e1bf9fc4e45380da041ddd6e9ed97a38b935bf97404339e0c2cef474"
+    },
+    {
+      "path": "Assets/_Project/Editor/ArchiveWorldAudit.cs.meta",
+      "bytes": 59,
+      "sha256": "c231a96e8fe5aebc18f49b1bde10d716c73b7ce52659f3da3114383de93a7fb6"
+    },
+    {
+      "path": "Assets/_Project/Editor/ThreeRegionChecks.cs",
+      "bytes": 35960,
+      "sha256": "fb18ea5938baea67c4a6cf44833095f2e0f851e25427a79392c6849e76ecbd34"
+    },
+    {
+      "path": "Assets/_Project/Editor/ThreeRegionChecks.cs.meta",
+      "bytes": 59,
+      "sha256": "c3ede11760d2c1f00206564a6176d18ac1d667ddc9c8e1ff1c237764681d4796"
+    },
+    {
+      "path": "Assets/_Project/Editor/ThreeRegionSetup.cs",
+      "bytes": 9995,
+      "sha256": "75ae202175942f3a47117d7120a9af9f04f195a5f6009b02d310a1959b1038ee"
+    },
+    {
+      "path": "Assets/_Project/Editor/ThreeRegionSetup.cs.meta",
+      "bytes": 59,
+      "sha256": "e5958db66cfb65f3ae2ea54ac7d2088e035e7e4c83a52f8319c573a364c8d8a6"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Stage/Stage03WorldBinding.cs",
+      "bytes": 1744,
+      "sha256": "0a33b156b07ab17a386218d3cbb5e9646ed39c30da845133b3798288e0f9363e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Stage/Stage03WorldBinding.cs.meta",
+      "bytes": 59,
+      "sha256": "fac0a65e37dc2f357b6e424c4dbc43e782d1f261a42c9e7afcd78cd42b6981f5"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ArchiveNavigationLinks.cs",
+      "bytes": 750,
+      "sha256": "3fdfa947f118e949b5257d9a29e037020f72ca40ced39cd5db2a7e74e977ca04"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ArchiveNavigationLinks.cs.meta",
+      "bytes": 59,
+      "sha256": "243386afa0feccc0b504c7cb8de0dd99ca3a5c003670f49fdaee88cfa830d732"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ArchiveProductionRegion.cs",
+      "bytes": 2053,
+      "sha256": "00d0c997b6e5b8454de57d559d53d9507ea8ef6842d88d58586809852a451cdf"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ArchiveProductionRegion.cs.meta",
+      "bytes": 59,
+      "sha256": "3c89a76026dbd26fec742fe77b0bf98efb2546b8b46cead6131bd45c21af172e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ThreeRegionWorld.cs",
+      "bytes": 5076,
+      "sha256": "f1176a9ef7c64851500fdffb9a08c8a366bbad15cd90e9b3104d0de2554d53ab"
+    },
+    {
+      "path": "Assets/_Project/Scripts/World/ThreeRegionWorld.cs.meta",
+      "bytes": 59,
+      "sha256": "a9d65e609783ce4c6fbd09caa730d3f8d9e030f49164af900f4691f336e838c5"
+    },
+    {
+      "path": "Assets/_Project/World14C/ArchiveNav.asset",
+      "bytes": 31908,
+      "sha256": "98becdb730c747125225d0b83b1df1b674edcbe16fcfee8015653afd659b6390"
+    },
+    {
+      "path": "Assets/_Project/World14C/ArchiveNav.asset.meta",
+      "bytes": 189,
+      "sha256": "8657d657f75e12af464966d3719829d5057c39228916d9c6b4df4933e31f63f8"
+    },
+    {
+      "path": "Assets/_Project/World14C/ArchiveRegion.unity",
+      "bytes": 1493815,
+      "sha256": "ddb7350a72810634b1178e566a9a9f29c28e943c1b7f41efefb8f9523a006a1e"
+    },
+    {
+      "path": "Assets/_Project/World14C/ArchiveRegion.unity.meta",
+      "bytes": 155,
+      "sha256": "23eee875758532cc22732a730e33d84767780aef2548c45c414352e763a9fbda"
+    },
+    {
+      "path": "Assets/_Project/World14C/DrownedThroughNav.asset",
+      "bytes": 22936,
+      "sha256": "df71bffe12978942c9f620a5d14dfc32e798c29cc44e0a9533ea2b05bc8a098b"
+    },
+    {
+      "path": "Assets/_Project/World14C/DrownedThroughNav.asset.meta",
+      "bytes": 189,
+      "sha256": "4e3ba8148880676f1b488786cab083e3837f41df16a93f1f749f589b29760048"
+    },
+    {
+      "path": "Assets/_Project/World14C/DrownedThroughRegion.unity",
+      "bytes": 1373746,
+      "sha256": "9d9fc010818b516b2b16fc2cf96508320ce35b1f9838c60321983c157cda71ca"
+    },
+    {
+      "path": "Assets/_Project/World14C/DrownedThroughRegion.unity.meta",
+      "bytes": 155,
+      "sha256": "2f2c1b1fdba244872b77d4cfb2d99c9103d36a57a93b3337e205844a59280fee"
+    },
+    {
+      "path": "Assets/_Project/World14C/ForgottenPassageNav.asset",
+      "bytes": 10096,
+      "sha256": "7c2544a7009e41262097601259b17587ecf1c2c6c5b5e32efd2c39838a8b3d21"
+    },
+    {
+      "path": "Assets/_Project/World14C/ForgottenPassageNav.asset.meta",
+      "bytes": 189,
+      "sha256": "3408959b6d7a67521c92b7d55b3dec431ecaa2c5f6212750cb610e5e1c394359"
+    },
+    {
+      "path": "Assets/_Project/World14C/ThreeRegions.unity",
+      "bytes": 291643,
+      "sha256": "75fb7037a074d7c93c4944c93b6c6934dc78897f23336c106d2846111ad44572"
+    },
+    {
+      "path": "Assets/_Project/World14C/ThreeRegions.unity.meta",
+      "bytes": 155,
+      "sha256": "7ec71df9a83f552e94d300537e1fd2e6ce3b09366df68cdd29c3c907893f4966"
+    },
+    {
+      "path": "Docs/PHASE14C_THREE_REGION_CONNECTED_WORLD.md",
+      "bytes": 15235,
+      "sha256": "a2c8defe1681f924e951222555234cc914c968a4b87b5a20eab38cfa259eb045"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/baseline-scene-audit-result.json",
+      "bytes": 157,
+      "sha256": "7299df96e4d879514e0d9f253a654d53f9c7ebe452da91c8441827609602355b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/baseline-scene-audit.log",
+      "bytes": 29579,
+      "sha256": "cd992e28adf4f777db261c3bede9805c83d4ae4b268787ff1fa4f7571c18d198"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/baseline.json",
+      "bytes": 720936,
+      "sha256": "59732cda9776d73e87ba72961f9d43dfcade6095882b7f644724a5ffc2009fc4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/cleanup_and_measure.py",
+      "bytes": 2903,
+      "sha256": "9275e9e8669f96f6ba1bd19f43d56bdca8a41bad7d974d6162d4f5efdedcf4b2"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression-result.json",
+      "bytes": 1444,
+      "sha256": "067c89a6256cfeb7eec8f8be414eaa972f5a27df426e62d7a332aa4eb9232cab"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression.log",
+      "bytes": 43157,
+      "sha256": "89a77a7e7ac670478a6b5922572305431f8f1d45acd686c979597ea001f650df"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-bootstrap-03-result.json",
+      "bytes": 242,
+      "sha256": "ac92c5ae8aee2f5f35f61a2d8c6759c5294da50b69511a28488438c26e35202e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-bootstrap-03.log",
+      "bytes": 29195,
+      "sha256": "df211b9dfca23a588cee9b4c0a935f8e890a4679638446a1835a4b80479fd40b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-production-02-result.json",
+      "bytes": 111,
+      "sha256": "d5e853d681af5835cf576ca50716c1730cbae8cb5dd9829a6a81905a74092bc6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-production-02.log",
+      "bytes": 38275,
+      "sha256": "66a0bc3ac193482ea6691ab3775eac8fd3d99dccffb1802e0a1a156adc77a1a0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-production-result.json",
+      "bytes": 111,
+      "sha256": "d5e853d681af5835cf576ca50716c1730cbae8cb5dd9829a6a81905a74092bc6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/derive-production.log",
+      "bytes": 68166,
+      "sha256": "9d26cfb6835fc74741645a0e469412c679cc1a1211780df1195b11eb14e37194"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/foundation-regression-result.json",
+      "bytes": 670,
+      "sha256": "d9077bfe219b304dc85771a782bab29668feeb46f45d1bdb8176b2b633ea0452"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/foundation-regression.log",
+      "bytes": 48157,
+      "sha256": "3dacf943f6c61dd608b3f67ec327e88e63c2f82548e3dda35c09019220c61a70"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-CombatChecks-result.json",
+      "bytes": 147,
+      "sha256": "a56ebffa663077a6351868d427be435ebebaa008e8470225c5fc481749aec458"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-CombatChecks.log",
+      "bytes": 40315,
+      "sha256": "cfe24f1181e05c710fa1b028b7d5d9c3e9d9c1a6c565ea3af1f07ca2558f52f9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-DungeonPrototypeChecks-result.json",
+      "bytes": 158,
+      "sha256": "b170e45224f8626f39d71928917409454eb24ecb756c1119d94945aa60614054"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-DungeonPrototypeChecks.log",
+      "bytes": 40009,
+      "sha256": "8191ef3bd289a75ea4f9e5e3e7c81c79a72d37769669c30353b7c17d5bca6583"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-EnemyParryChecks-result.json",
+      "bytes": 156,
+      "sha256": "f884eb1aaf72875293bc42d8207cb3afb1d4272e640cded68fe984bc8f23cbef"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-EnemyParryChecks.log",
+      "bytes": 41336,
+      "sha256": "9d7abc3283ba35cadb498c397e984f4c60fda73655c59bf46cd9a5bae240ab5d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-integrated-result.json",
+      "bytes": 7035,
+      "sha256": "1124b83290b21e14fa0070da313bbbeef191007a444a53009858e8cf1228f67c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-integrated.log",
+      "bytes": 259671,
+      "sha256": "a04595e738373055a7afc224d1e13170d2af2651028db1258acc0c12ebf7b6e4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-PlayerMovementChecks-result.json",
+      "bytes": 272,
+      "sha256": "17b8273604780b31d41362f9e13add8cf495636cc4143e5ab8381fdb4e410fef"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-PlayerMovementChecks.log",
+      "bytes": 42742,
+      "sha256": "4483d6f74094819a08bfc186d57ec6c1483c2289061b1250216e3c4d3a0fff68"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-SetupPlayModeCheck-result.json",
+      "bytes": 335,
+      "sha256": "252d2ec74b9140b05ad0506f518fb57cb88670606ceac351b577e08a36a9e5cb"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/legacy-SetupPlayModeCheck.log",
+      "bytes": 33394,
+      "sha256": "4c40bfd42401fa9fe92a7faf28d763a677c78e1525a7982a73789abcf047bdb6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/live-scene-audit.tsv",
+      "bytes": 6828,
+      "sha256": "fe09f62973f213201ea4c087a06907025dce20a6c92fb0652e018a71baf11f31"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07-result.json",
+      "bytes": 1738,
+      "sha256": "b077f5a4862089bb3f45b03609a2ec8aa316f763d0566b8acb0bf84b22fc19bf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07.log",
+      "bytes": 47724,
+      "sha256": "b3a30304a3888ef9ead1cd7b95fd1bb51f35863fe42362c83bcbb75d127be6d0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/rollback-routing-source.zip",
+      "bytes": 49728,
+      "sha256": "69c79dc711926ba5b887183f74342e883cfb18dc2cfbc574dca83025bf489dac"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/temporary-cleanup.json",
+      "bytes": 2841,
+      "sha256": "9602f24a41b96056adf95bacbd36815b47051efeadd0556b7fcffa95564320d2"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01-result.json",
+      "bytes": 1340,
+      "sha256": "03057c5185c696c0ca31bcf1a5712f0dcd5dbbc7f882e9e8255f36b6ff9f6fa4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01.log",
+      "bytes": 45153,
+      "sha256": "dbc07ee3724cecd1552e3308dc0c9ff0b03d28ae1818fba44b5fedb6d8317e7c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02-result.json",
+      "bytes": 1201,
+      "sha256": "506e1aa555c3783e04974790ca09ef7893c22308d52257b7748d1f3df4773126"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02.log",
+      "bytes": 44467,
+      "sha256": "820b9b825cf7eba19a43955f62bcc2829feefbdb52b4993b868f72e6f1f89b3b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03-result.json",
+      "bytes": 1201,
+      "sha256": "506e1aa555c3783e04974790ca09ef7893c22308d52257b7748d1f3df4773126"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03.log",
+      "bytes": 44509,
+      "sha256": "025d38ad14352775747ea7e03ec9b567e3f06140be8c19beb2811538951c121c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04-result.json",
+      "bytes": 1340,
+      "sha256": "03057c5185c696c0ca31bcf1a5712f0dcd5dbbc7f882e9e8255f36b6ff9f6fa4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04.log",
+      "bytes": 44250,
+      "sha256": "d3132d5c600c38e5a3c8c9768d27f7c40b14223d7fa3a2d1f4ed5412736664b0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05-result.json",
+      "bytes": 1738,
+      "sha256": "b077f5a4862089bb3f45b03609a2ec8aa316f763d0566b8acb0bf84b22fc19bf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05.log",
+      "bytes": 47786,
+      "sha256": "9ba57e2d63705d550185e81f5cea1e49069c6f126d232c49e46e61538f8aef96"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06-result.json",
+      "bytes": 1738,
+      "sha256": "b077f5a4862089bb3f45b03609a2ec8aa316f763d0566b8acb0bf84b22fc19bf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06.log",
+      "bytes": 47731,
+      "sha256": "57c1c62a106d628e5e3caf72a372cdcf28545a319965c4688497d8ff0c42ce91"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08-result.json",
+      "bytes": 1876,
+      "sha256": "af8ebf906351cff8495716058268a72dbe90551fa1f4ca431030770edf823201"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08.log",
+      "bytes": 47402,
+      "sha256": "b43ed56b10c9e465ef41064ebdb3b3c7c72da15c1e9144693702b70a3a9f589f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/verify.py",
+      "bytes": 4224,
+      "sha256": "93d8dcb88fa98f529c82f73aa66212bdb9aa230568b9ed3366c176d33e00c6ec"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/runtime-metrics.json",
+      "bytes": 224,
+      "sha256": "d840dd7de65e94bcec6d444546545bd09557ca2e9affc4415c70fbefa74174e4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/traversal-latest.tsv",
+      "bytes": 193932,
+      "sha256": "f2da586d3ecadeb424fe592f0c4da752ca9875b4a1315fba4751d55644b1ba76"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/01-forsaken-spawn.png",
+      "bytes": 312952,
+      "sha256": "cde87cc44dda277669372d6f2c5da47b50b0d8b9514e8d2f2389b6aa73b212e8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/02-forsaken-route-16.png",
+      "bytes": 540592,
+      "sha256": "a04bc3a4fa3fb11dbbdd31e2a42868de143608b01f4ac1e20ac896e61fc0b231"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/02-forsaken-route-28.png",
+      "bytes": 645982,
+      "sha256": "3a65c7ed9f7ef255dd70aab05d4a3b07ba22d3e0de49f510672ea4e1cea1bca6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/02-forsaken-route-43.png",
+      "bytes": 694538,
+      "sha256": "8b7f296ceae95bddfd15fc27d02eee4362a03434d591bcdbd99defcae35f2d64"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/02-forsaken-route-8.png",
+      "bytes": 417348,
+      "sha256": "4d4feceb12591847e21ffe56300fa32400f60eeb20cba460250801ccf1708ea8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/03-storage-18-36.png",
+      "bytes": 644892,
+      "sha256": "e4965b0c70476ae7f2ccc672df2b62c9c059df2505c708479fd3e0755c9a2869"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/03-storage-2-36.png",
+      "bytes": 794115,
+      "sha256": "dd4ec2524ad7df9cf648e65b57b839d8b20e99da2110498d9a0a5a5d333e07e8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/03-storage-28-38.png",
+      "bytes": 522910,
+      "sha256": "fdcd2a5ff991a86a5105599eff8360fcfd64c6542ee6ccd2bc89c1e4f4d4ace3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/03-storage-28-41.png",
+      "bytes": 513469,
+      "sha256": "679b5d3c379194f3b9aa09044bc9ec05d2145ab92bc472b6cce3fc8703299975"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/04-gate-return-0-44.png",
+      "bytes": 668800,
+      "sha256": "0a1fff1f4120f4c82b97a9d6c8f53cdeb5d7184cccbbf668088738c83dbe44f8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/04-gate-return-18-36.png",
+      "bytes": 645129,
+      "sha256": "b199d9f859cae402e1b446f843ca1366204d4d1e75ab94b096312814d9b29c56"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/04-gate-return-2-36.png",
+      "bytes": 803092,
+      "sha256": "38c9efcc778e9e7450df4aec29d3eacb88d11957f526f46643d7165d5a0befb6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/04-gate-return-28-36.png",
+      "bytes": 516473,
+      "sha256": "238a28317acafa6e27a3583fd483db55816dbca2b9b04a5c5b52c21e5c0f13c4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/05-descent-54.png",
+      "bytes": 432223,
+      "sha256": "15868445e3f67106564520fc6cc64052dbbe441c8c87fc04ac0a7acf6819552b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/05-descent-59.png",
+      "bytes": 325536,
+      "sha256": "e2c02db0df5272f1c28aea5cb81aeb767d9b8d11679ab00bc79f103b83e8eeee"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/05-descent-67.png",
+      "bytes": 272548,
+      "sha256": "63fd88b91bee0917e3dad87228ad5bb663437ca38ff898b02f41dd0e6c51a2ef"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/05-descent-74.png",
+      "bytes": 305053,
+      "sha256": "16b28c8e60609dc2c2ecdc29236788fef4d3bcbc17877fac898fa8c8e2d22058"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/05-descent-85.png",
+      "bytes": 312790,
+      "sha256": "5a2f0701e63b507d16c06265f49ee9e7ea9903bca055b62f274006c7780197b1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/06-backtrack-59.png",
+      "bytes": 313412,
+      "sha256": "bb9a15d7a14133b18c253f8071ffd2281b9f170c752930d7b870a7d71ae424f5"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/06-backtrack-67.png",
+      "bytes": 275613,
+      "sha256": "411b6569815dba87f641cfb672b3e9e793f5dea56cde27f99a8dfbebbb4f41a1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/06-backtrack-74.png",
+      "bytes": 306170,
+      "sha256": "af73c2947fe614203e495867433ac708c40af2881cbbf8968b69ad1675732a47"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/07-lifecycle-2854.png",
+      "bytes": 304137,
+      "sha256": "58c07ab720d87c8a66b2976658f681e80099b8cb5853686f421c73b7a1419b14"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/07-lifecycle-3071.png",
+      "bytes": 311396,
+      "sha256": "a43bdc36f0a103c86524db7acfae7866d3db3cc885c79f1e0a3ae6635fd94ff5"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/07-lifecycle-3245.png",
+      "bytes": 304151,
+      "sha256": "530f431a4fc244ff90442e0ffa026b3401ce3db82995b8aecdda8262b804a72c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/07-lifecycle-3458.png",
+      "bytes": 311246,
+      "sha256": "e012ec5781f8f501b72783b95360a3283373cc09dcf421c28c9dbe71a21afef6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/08-respawn-drowned.png",
+      "bytes": 310682,
+      "sha256": "8ace1d852c54335dbce0754e80f20ac515613d964d4eef2b52a7cc3ce873a7fd"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/09-respawn-after-reload.png",
+      "bytes": 310489,
+      "sha256": "21e1cef87acba643ebc66a8e94cf05c3988dc7aaa95381e49a9972525f14aaaa"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/10-parry-drowned-GiantSpider [Resident].png",
+      "bytes": 411900,
+      "sha256": "94eeadd52ff3081a45c79a173c85cf56fd571cc560d1eabd5383a68cd1db8c92"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/10-parry-drowned-MireCrawler.png",
+      "bytes": 419633,
+      "sha256": "27bbc5c8372b0987c91e11faec8fa1d86764db7c3c222ce9458b442348f27648"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/10-parry-forsaken-LostSkeleton.png",
+      "bytes": 565937,
+      "sha256": "e8387617eb43d2ac0f4029c61aa4416a5039e5e6e23a5bdfc7293cb603d1a3d8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/10-parry-forsaken-SkeletonKnight [Resident].png",
+      "bytes": 540550,
+      "sha256": "0cbaeef4cf592db4fa2d3db5606b49f6ead3e6571acb73937b0e31c00d8bc96b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/11-defeat-drowned-GiantSpider [Resident].png",
+      "bytes": 410549,
+      "sha256": "cd1853a12bbddc1ddd8bcfaa9f0523c207bfb85a44286d8831ca794f89af9fa9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/11-defeat-drowned-MireCrawler.png",
+      "bytes": 419443,
+      "sha256": "c440f770debc1a3796219a6e08620331c59a9531ae1efd3f5f7185b14dda9175"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/11-defeat-forsaken-LostSkeleton.png",
+      "bytes": 566229,
+      "sha256": "0a1c557d936c7f830dbeb0cac3a4ff85e2de278a5a43142e6ddedc051132eb9d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/11-defeat-forsaken-SkeletonKnight [Resident].png",
+      "bytes": 537199,
+      "sha256": "0b7f13afd9314d1543bd786825569ade5ea0313c0a73d8089a78594587958866"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/connection-regression/Captures/12-production-projectile.png",
+      "bytes": 550496,
+      "sha256": "bb67e9db0e76ff17e6e412070679b5e208396a59163bccddfc6854f9c2b18aba"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/02-drowned-checkpoint.png",
+      "bytes": 567909,
+      "sha256": "fc2cce7dfab1e8f714e6f07fef002fd88ae3c5f04ce12b79610d7821614ddd4f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/03-archive-arrival.png",
+      "bytes": 375678,
+      "sha256": "6c0d49b8f1baf768259b69574b58eb50b244300d1d22b21173d0beb74225f873"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/04-archive-complete.png",
+      "bytes": 311424,
+      "sha256": "2c5f5ddadfd0c8cd43f736ee042dc2fd5ada2e8de03274883562635811afa508"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/05-return-forsaken.png",
+      "bytes": 314257,
+      "sha256": "02c0d2da16bc5e9e4b75d1e383d16dddd43e6fb18d64d7a6616660beb36f5754"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/06-archive-respawn-fixture.png",
+      "bytes": 655057,
+      "sha256": "cb64d4792507cccb8340233308f807b4bb3455d76a6f6b8fa00141c456204ba9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 725894,
+      "sha256": "c6ff47b924e898b8ceb1c2d41da6ad3b69e4f96d3dbabc99ee00cf91458332b1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683592,
+      "sha256": "8beffa9ae478592240e3839c50a0c81e72aaaece715b51cb3e90b44f74470845"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 637044,
+      "sha256": "096153c9a5d1de43fa74b3620caa3ced67f450f97d49839e64baef985deae210"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/patrol-diagnostic-07/continuous-traversal.tsv",
+      "bytes": 447891,
+      "sha256": "1c987c55b387c1ec51e9c53203e7bb7eab5639d49174bc87017e885c17ea35e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/AbyssalHorror-attack.png",
+      "bytes": 557140,
+      "sha256": "620d7c87724216773cb337b80be6f9e20470e0276be5325c60741b37f1a661ab"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/AbyssalHorror-death.png",
+      "bytes": 559432,
+      "sha256": "5e0ce24cfa67398105069bfcae1c91e225f445b33a0cba22d309f6ed8b8d33ac"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-anticipation-side.png",
+      "bytes": 407026,
+      "sha256": "0bdc8eefaef701deb3f37d774edc74e7926ae22d168febea6cc5cc49fab6708a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-anticipation.png",
+      "bytes": 780954,
+      "sha256": "05dc33a4adce52b750e691856a460c76986b404f88b29c195e780a536cf20275"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-contact-side.png",
+      "bytes": 397419,
+      "sha256": "c88ca2e66e66aa1bba9300b4363889ca50a873a6b952c20ea82a3ccd0404cad6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-contact.png",
+      "bytes": 780741,
+      "sha256": "3955d467e5086821c9c2e4f4dde2eec2fc45ad67cd747457bee8d36811b056c5"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-entry-side.png",
+      "bytes": 410206,
+      "sha256": "af4a85d1405ca8dd4ade27743f2950ca478a3c7bc465f15208bbc11009db871c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-entry.png",
+      "bytes": 781195,
+      "sha256": "817997909a3c21aa6f416fdf593807b6283b32ea08d500d0a09c3eab2631d912"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-recovery-side.png",
+      "bytes": 408468,
+      "sha256": "0fc04d711eec0cacc1923624fabb09a49860504ab941169d527e47b30a3baa7b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-recovery.png",
+      "bytes": 780709,
+      "sha256": "f3cfd4b16c5b499641540fc5fe167875005d2753cb850689f7d48f87b24ab9cb"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-return-side.png",
+      "bytes": 400764,
+      "sha256": "fbd165b8d93f54d2c2aff960788fd3bf8ee4a65fe5cb558db4298053d67384b8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-aim-success-return.png",
+      "bytes": 780390,
+      "sha256": "a5d15b01b74d763b799b184d522a75fd88473c47b2557b692e9ac0ec3d67d41b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-anticipation-side.png",
+      "bytes": 422518,
+      "sha256": "29ac96be581e380c45aa720f82282e69ebb2ec83eecfb3bdf52c54de69904a26"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-anticipation.png",
+      "bytes": 770280,
+      "sha256": "1d4c51f4fdf9523eaa565d02875049ad8fdc908d9620ae305169c5dd0493713b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-contact-side.png",
+      "bytes": 411339,
+      "sha256": "b19ad19b17f843bf6d4c2bb1e772b751302b0fce65b95baea490a1efd0aab389"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-contact.png",
+      "bytes": 770468,
+      "sha256": "50a948e88ae2287fbbb8ebe2ee59a8504a025f4793d59db0aacdbbb9c55fa9d9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-entry-side.png",
+      "bytes": 426407,
+      "sha256": "cdbbdca5b005737d624f9521c4b30c128bfcc228a44c394639d7affa20ba35de"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-entry.png",
+      "bytes": 770910,
+      "sha256": "95260ce9a6e5772d40786258ad85f8da6c0e1f54686b75b5d5365a4e3b4be04a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-recovery-side.png",
+      "bytes": 413030,
+      "sha256": "dd093469453be87ca13e332f0d7a631d53d507571d5ef2c1e9abfab60182de61"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-recovery.png",
+      "bytes": 770817,
+      "sha256": "5a665b985c3539c84d7ed96b20ceb36c8923e8eb88d642eb14968e074d589fb4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-return-side.png",
+      "bytes": 427200,
+      "sha256": "3bf8bd6fb27a07cf11532011f95889f023ae4d4e4e733e4623623870e8d88ace"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-idle-failure-return.png",
+      "bytes": 771446,
+      "sha256": "9608058adbd1bbe5b16b5fd829879171c56129ac2d73c0fdf07c7ae2e340b79b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-anticipation-side.png",
+      "bytes": 394682,
+      "sha256": "25144744a5a4211ad9f1f4bdad645f16c140ae4a2b4a892e682983b336ac37e4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-anticipation.png",
+      "bytes": 775697,
+      "sha256": "b00e6189fbb1becad751dbb5b03490c765067dbdafd60e3d9c201c69d6e1cb9d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-contact-side.png",
+      "bytes": 390554,
+      "sha256": "81c408671ed43a424930ab78cd29fd58af9828a4d824767c396c834c7a29a014"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-contact.png",
+      "bytes": 775024,
+      "sha256": "0b29d18a6eb9a559ac1b5c5bb556d45d3aa327faba8405d4b8ceab85ef72217b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-entry-side.png",
+      "bytes": 396518,
+      "sha256": "2c47ff726a701e4f4ffdbb5c7d615f7fb2607c001c93326071b241c4c036bef6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-entry.png",
+      "bytes": 775461,
+      "sha256": "d74427e5e3f7ee3c71bde9c4a2dad6be7d4c05dc095bb5435608e9943a28e45b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-recovery-side.png",
+      "bytes": 396013,
+      "sha256": "ff032ba2a985f63d5b3364d6f6ee79f8abf063d7b2cc87cc3bfe07f1985a64cd"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-recovery.png",
+      "bytes": 774321,
+      "sha256": "81bde6a064f03191f14577c2e2f060ab19980c662f20dbfa48e3453ab7087d52"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-return-side.png",
+      "bytes": 385632,
+      "sha256": "c6e00982fd482f5f5e5dc88ded1c04e7b3e4138ee21a310746a163ef89bda996"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-BattleAxe-walk-failure-return.png",
+      "bytes": 774323,
+      "sha256": "60f8e5e00126f3aca1a3c2ed212ca2409467bca817eba87321d750f95b854a41"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage1-entry.png",
+      "bytes": 721664,
+      "sha256": "caed9d9a4f4bd503fda7498e50fa779d97201f8e37b37a205a684862fd212eb6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage1-exit.png",
+      "bytes": 735336,
+      "sha256": "3258e33108b7d4b09d5f240a4d8381231671f1cf66fe8131e316d43022c50acc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage1-landmark.png",
+      "bytes": 1406267,
+      "sha256": "8fc59b948d700066b6dcf8001e4c20b170594adbc3064963bd58400242097474"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage2-entry.png",
+      "bytes": 607206,
+      "sha256": "d975998c252c474757eb84af887a19f0cffbd724130c448cec59f7be4a8eee60"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage2-exit.png",
+      "bytes": 622907,
+      "sha256": "97066bb6475a95bde59811fe4066165d1d3965dbd21f293da3d2443e49d1b8d8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage2-landmark.png",
+      "bytes": 1024932,
+      "sha256": "5e65c4ddd9d57b4b17f8651d2b90f3f4eb9edf91221b937cad06fd0cde6dc50b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage3-entry.png",
+      "bytes": 832889,
+      "sha256": "e2d7d3b73e8aca1489b2dc165ad4247585e95c529b79f4921a23c743f652e105"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage3-exit.png",
+      "bytes": 734958,
+      "sha256": "bf9bacd1dd36ff8c92ecaf413bf2d476dbad305d37b20fe089f4b894f28929ea"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage3-landmark.png",
+      "bytes": 1625047,
+      "sha256": "a693f5da144039c89f4178380c934ee493f7412e5008d2da90b0e3458508acf2"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage4-entry.png",
+      "bytes": 802211,
+      "sha256": "987baa0fc305472ecd9013e780491192ed8cc5b568762fbed553f03262e12414"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage4-exit.png",
+      "bytes": 748086,
+      "sha256": "13ee442ee2cca90789eae860f35a4f4d2f99eec75a85f18a270d9701e29983f6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage4-landmark.png",
+      "bytes": 1526310,
+      "sha256": "598f41f09cccf94a1ff47780566d67b47881bdad920acd95dc2bd9d81944334e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage5-entry.png",
+      "bytes": 787474,
+      "sha256": "bcc3e3dfdf24b713d8ca24fa5a279a3c94e1a1eb3984d3c0f51ce35a858b645a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage5-exit.png",
+      "bytes": 1016999,
+      "sha256": "ad9d64d04d1eb3ab2a75dc034f70692be9a0a24124d6237757ca21e1acd9490d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-boundary-stage5-landmark.png",
+      "bytes": 1446699,
+      "sha256": "e95a7caa85ba785678a7d5b4e17c4595d89d21faca745543f6e84a37da61a9ea"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-anticipation-side.png",
+      "bytes": 405676,
+      "sha256": "4997b9068b53c197d446b23f87624ef6854901480ac3ddd644de836fde3e286d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-anticipation.png",
+      "bytes": 780720,
+      "sha256": "bb75bf62fd4c1687196ff598b531621c41882f2126961a753ca0b30f8bbb3be0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-contact-side.png",
+      "bytes": 401482,
+      "sha256": "b503c9b3594b19a12fea7a602b2e5667d64f9bb243acfbed8c75fa6134964de6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-contact.png",
+      "bytes": 781522,
+      "sha256": "68bca284c53f03518293d6615e82ead231bc692cbe372713ae988dba4a52d105"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-entry-side.png",
+      "bytes": 413301,
+      "sha256": "22438290889aaf8ed45795f5707cd658e1c0ba4897af7de31bc7151a6977c132"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-entry.png",
+      "bytes": 780801,
+      "sha256": "764dd1d0a0c766845fbe37d2c43eacd4fc487748829427202d9789ef68cd0b1a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-recovery-side.png",
+      "bytes": 404860,
+      "sha256": "7270460dda531d4ff1292261fcb78044681e76a67545bc60d16f9ac4fb05a9a1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-recovery.png",
+      "bytes": 781382,
+      "sha256": "e86a564b8e5b9f58f0f1db8346838818a00a3dc018e694a229c29d36762a732c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-return-side.png",
+      "bytes": 406598,
+      "sha256": "b8c0ab3135f4150398a338ffad277c3d2ead7547e71533572aef34e24b89d16d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-aim-success-return.png",
+      "bytes": 781539,
+      "sha256": "972697cb7f38c919cb9f7e9a83c3433467557a89a3fa5626927bfb9e1ce69002"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-anticipation-side.png",
+      "bytes": 422324,
+      "sha256": "c1c5045ae6c7f9e41b37012773b4a3f593e6ac66c2d193606cf6f6cc443f5d44"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-anticipation.png",
+      "bytes": 770022,
+      "sha256": "a6c3f389b06687c75bbef167ad0f3a4fa75e43c3f09191ac60dfc8c8ca48d971"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-contact-side.png",
+      "bytes": 419761,
+      "sha256": "89ddba77585020d3553966cf72662e3092b9a4e39f94fde596286b844175f6d9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-contact.png",
+      "bytes": 770318,
+      "sha256": "bae284eeb66b79d14bcf25866ba33c9ad270c39ddb061a8cc07865f721c37626"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-entry-side.png",
+      "bytes": 432432,
+      "sha256": "3dcd76606016de4ed36bc64677fe0963708667032badb442d346fa29c587b72a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-entry.png",
+      "bytes": 770429,
+      "sha256": "4eb8d79175881c8b47dbbd9bdbaf67c38007544a843106740dae65864a3cb9ab"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-recovery-side.png",
+      "bytes": 420357,
+      "sha256": "8c6fc72b1525f071040755f890d3fddc280c180a13e551bf415aa809b6942734"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-recovery.png",
+      "bytes": 770746,
+      "sha256": "40f06f1618ecb5ad9245bc23fff1175edb54a6582c2c3bee80f96a481a79bddf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-return-side.png",
+      "bytes": 432839,
+      "sha256": "d9704a3767863795e79bae1c9fe18b0cf650a46418327521116338d03a80c9bd"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-idle-failure-return.png",
+      "bytes": 771105,
+      "sha256": "87951d3de9e6d9d9a47c7effaf2085ac4f589f9b2727b253d1f71ee6e5006558"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-anticipation-side.png",
+      "bytes": 392088,
+      "sha256": "a29baf52eba0d9669d5299d7e1931f978106e3a858d9e1060815ebd0ca4a1ac3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-anticipation.png",
+      "bytes": 775930,
+      "sha256": "46626ebc44b80c8a3848770b5f0fe0a81deb39b5388b815ce18a26996a949235"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-contact-side.png",
+      "bytes": 392339,
+      "sha256": "649851cc4ef1595183095f50ee3b16b55ed23b1b9f3e30183476bf308eae3c51"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-contact.png",
+      "bytes": 775850,
+      "sha256": "533fe2e2784feb7bcd285c65817e4a0105ee2bd4d79bc08ac064a6efdd0e5de9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-entry-side.png",
+      "bytes": 396321,
+      "sha256": "6d54fd5b7204e12cb1d35dc21718f09acf2d9b20754d7aba4a46068725fac0ee"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-entry.png",
+      "bytes": 775923,
+      "sha256": "6983804c0713ab3a90b1a44911409a6ec5684344293db7fc51063281c8755a2c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-recovery-side.png",
+      "bytes": 395309,
+      "sha256": "ca6890251b0ddabca2afba1f06d68f6bcd540d0c2d791ef8d699ed3688513f83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-recovery.png",
+      "bytes": 775608,
+      "sha256": "303ad1148717abea9a276c545b4d52dd176dc20ea6268f2d157bbe9c0163eaaf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-return-side.png",
+      "bytes": 390633,
+      "sha256": "076c851bee14b90a46b2db8a5a5e480d503fb9fee45de6a9e3cebebf5d4f1317"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Greatsword-walk-failure-return.png",
+      "bytes": 774666,
+      "sha256": "b00859d0baabda0b6773be2e575a2a17a9a7db75ca0e25f39696fd23477b888d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-pose.tsv",
+      "bytes": 39750,
+      "sha256": "ad5067f71c925331dbfc6c79d6efbd5ac92110bb4704fd7460f66f2c6f22d9ea"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage1-combat.png",
+      "bytes": 1150886,
+      "sha256": "35e0d50dd4df9c900c8480132f881239859c3863481f774900809ffc48ecc031"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage1-corridor.png",
+      "bytes": 1000596,
+      "sha256": "7eee7071b3d30e4872cd4233dc7bdb71ae0bf69e408a493f6cc26f5e03fd7026"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage1-room.png",
+      "bytes": 1584505,
+      "sha256": "af8481732af15f58a49c715ec0eb99404444d716d291ce3b2d1e87444e988b85"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage2-combat.png",
+      "bytes": 807660,
+      "sha256": "4507dee6ce36ced6bbfb24d2b13fbeda8149b01d19f431bc305cf90f08b95c4c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage2-corridor.png",
+      "bytes": 750443,
+      "sha256": "2010caec1e0ad4ca5ef146bf4afcdfb39dbf60a8e56287fce52cfce207d6764c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage2-room.png",
+      "bytes": 1010274,
+      "sha256": "e426703e8f23d3915afbe871af8411a24380ec9163d7678913bd60b0dff09c87"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage3-combat.png",
+      "bytes": 1367187,
+      "sha256": "00856109700f707fb2191902c4469bf278da58119895ae306ca1859e06bac305"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage3-corridor.png",
+      "bytes": 1259245,
+      "sha256": "4756eddca97cd44554b2cd4e6d66b79a537bd0c4a6f4be1ec58a9276ea819a2c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage3-projectile.png",
+      "bytes": 1368608,
+      "sha256": "5fa6c06c6eba36aea69c7346e11e7dd44e656e617498aeb9cb6f7d09b317d947"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage3-room.png",
+      "bytes": 1555466,
+      "sha256": "b770489786508527b66b0079b297ed6c0b5ff5c8f583774383f79b94acd52cf3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage4-boss-arena.png",
+      "bytes": 1542848,
+      "sha256": "f806aea216af7f72f08f94ac72aa7f4694fd2e3fbde4c29608bdc80b59206720"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage4-combat.png",
+      "bytes": 1542852,
+      "sha256": "48afdffbd11d276a3be3e794491fcff14110f5e17caf62af0a41760bbb86e9a1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage4-corridor.png",
+      "bytes": 977158,
+      "sha256": "529f7cf32fc5e3e3888c3f43e665d84a24af8a84657bcc15edc3697f3d85d35d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage4-room.png",
+      "bytes": 882190,
+      "sha256": "a578600862abdaa1d454084ff9fce622b4cbda30f6318d5be8f9382864f1cb33"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage5-boss-arena.png",
+      "bytes": 1464883,
+      "sha256": "f1730f7ed3930053c5b36bdbfc57575f9d3b33a46b70bdeefcb9ee65869b57ee"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage5-combat.png",
+      "bytes": 1464883,
+      "sha256": "f1730f7ed3930053c5b36bdbfc57575f9d3b33a46b70bdeefcb9ee65869b57ee"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage5-corridor.png",
+      "bytes": 951479,
+      "sha256": "4a858efa485e786d173297f9fb38cd47390200c880d2d79e3f0cf9470a1b3a4b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-stage5-room.png",
+      "bytes": 862847,
+      "sha256": "52454acfb9c0ff4a77d11ea3385f429780f191a68140387ca4bbb121bc64d91f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-anticipation-side.png",
+      "bytes": 413218,
+      "sha256": "6e094d3c6924d1de30dbe92421adc7f338fa3ccb7f382b59d5e6f4974ba22d48"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-anticipation.png",
+      "bytes": 785175,
+      "sha256": "970aeff5a6caf85b151459f254f7d8b7da66aac82997f920c0f0e67b53a50dbc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-contact-side.png",
+      "bytes": 406149,
+      "sha256": "bb3862c598f14014e8ecabf50237c3a97ef27d06b425074405a67566cb96f3ec"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-contact.png",
+      "bytes": 785632,
+      "sha256": "27f103e8cbe9545fffe1287d804d11d54eea1082981cd005302f58dacf08c46c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-entry-side.png",
+      "bytes": 416228,
+      "sha256": "5359f70d5294e08bd7252ee9012ed3901c39117134497aa1ae9782a70eb08dcc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-entry.png",
+      "bytes": 785561,
+      "sha256": "db6ec58246cb682d3a62952db81317e849e20a3629839c73bb236d816029377a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-recovery-side.png",
+      "bytes": 410818,
+      "sha256": "da091c006d72e0df2a8e372bad91e3c8a40f9df2678a5908c9a5d8fd5d0c8916"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-recovery.png",
+      "bytes": 784949,
+      "sha256": "d72f7e7a66dd7b0867eea5895600d0bda6f66816266408fb8995d46b5c20b489"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-return-side.png",
+      "bytes": 408961,
+      "sha256": "0356ef36680dacbed546fe2a776ef6a8428bab579b0880d6cf5c5a6c97c771c8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-aim-success-return.png",
+      "bytes": 786764,
+      "sha256": "e051cca85cee9c88ee37638d332d942c4771c5159129bce7d9d49a2d46dc5991"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-anticipation-side.png",
+      "bytes": 408555,
+      "sha256": "b4c91ffad6d1bd990f7dac873d6166b6dcccb642a36d06a09fed29118c8b4b14"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-anticipation.png",
+      "bytes": 776030,
+      "sha256": "2a0a526910ee9f98effdc6d690b89054856cd7519a6f6851c8eed8c0e4ddc117"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-contact-side.png",
+      "bytes": 405758,
+      "sha256": "3f2c8c439adb7eec6f544c9b992bd6fd9351dbb7950b787e70557a041188f308"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-contact.png",
+      "bytes": 775989,
+      "sha256": "63a181b5794880a0ad9c43dc75d3bdfb1e9e0bc32d3032d356e0f45855adec26"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-entry-side.png",
+      "bytes": 411377,
+      "sha256": "5d3d5e56757e53157e0e13814faf600905edcbf2a73a9eb0bbfcc4240f9785f1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-entry.png",
+      "bytes": 776531,
+      "sha256": "2914fc5cb313918877b982f623308e47bd44994f6f1f18765c94d3cefee0e0a8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-recovery-side.png",
+      "bytes": 405972,
+      "sha256": "a512edd903cef8892ee075671ca4c21f272510bd9b1df50dcf81046e9a1e9838"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-recovery.png",
+      "bytes": 776382,
+      "sha256": "f46ef2a814631481770a35aa5f61b4b9c6317a5302f938bd4f78aef155624dcc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-return-side.png",
+      "bytes": 411456,
+      "sha256": "91259358090199e2fc44206bbb03a260157296aaf32bb7ed4adc3c53266f2ea0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-idle-failure-return.png",
+      "bytes": 775768,
+      "sha256": "b819848daf83d7e6828f65ae48f7fd8a1d157f702f6bf53d0ca65549147b0852"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-anticipation-side.png",
+      "bytes": 421495,
+      "sha256": "aafb16814585cd3d36ef04a546a90317d4c4d27a9974b0708b8a1a8c13843efd"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-anticipation.png",
+      "bytes": 781204,
+      "sha256": "33442811746fd0ded7689b8c28bc78790c90e90cd9ef244e37ad411c7c3ee78d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-contact-side.png",
+      "bytes": 419684,
+      "sha256": "435dd89c0db0dfd1bb40ec9ebacd5acb48d5551ca39b9df7c4dbb4f4911a7271"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-contact.png",
+      "bytes": 781356,
+      "sha256": "01286b59b416480941a272a80ba97e175befe27ba56e6ade525fa7865e8fcdef"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-entry-side.png",
+      "bytes": 419860,
+      "sha256": "50ce2ea1f0d314da76bded07b63de8242e1c81a2f5252d582ea268c4a3e87f6f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-entry.png",
+      "bytes": 780804,
+      "sha256": "6c096535d45eb9db2666c356261561d1990c802b1fb16ab231feb0962a18f755"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-recovery-side.png",
+      "bytes": 422898,
+      "sha256": "89ed6a951d977e42b725ba4d56233b09c4b66536399fee5270f98ff917519daa"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-recovery.png",
+      "bytes": 781057,
+      "sha256": "89f5c809e86b795bac246b8f236a4fdd57b56dc21afea2863926e5cca440495c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-return-side.png",
+      "bytes": 389040,
+      "sha256": "36e5d25abe339bee3127d9df3a8a58a693fbb30bb27809f6917f03d81afdefd4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/after-Sword-walk-failure-return.png",
+      "bytes": 780714,
+      "sha256": "4a81ca40853948fe004d5cdcb7b71c67daaa1c57c759859c8c460b95b35438b7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/ArcaneGuardian-attack.png",
+      "bytes": 650380,
+      "sha256": "f0ff4b7ade9fd9a70b537221de72f6b93ec3c8d1642fbf7ebabdba62d7952f91"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/ArcaneGuardian-death.png",
+      "bytes": 649170,
+      "sha256": "dbc395e57bc8ed8964288e6a87205654f8ec3516b67468a2c94214901e5fa80a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/binding-probes.tsv",
+      "bytes": 4182,
+      "sha256": "aadce3081971fab88ef32b245e37899f84e7900844610348160ffae76b16d534"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/captures.tsv",
+      "bytes": 2726,
+      "sha256": "682dfdcc515998209c48bbf97eddd6eab7077b789a70f3234375d442133a61e5"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/CorruptedKnight-attack.png",
+      "bytes": 604127,
+      "sha256": "00012521a3ff8b666550cc6b61624f91e627de4ff89ad00bd526c2e0c44b06a9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/CorruptedKnight-death.png",
+      "bytes": 587863,
+      "sha256": "3112aef1cc657157c046e311ad038c63f24bd183e9e259d88f3db43e25c4a9c1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/CursedSpirit-attack.png",
+      "bytes": 548915,
+      "sha256": "d6cd732ca60e7383d0ca4eed0d2e9a6a367bdc0f1318c4c87ce6a0263e3f2241"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/CursedSpirit-death.png",
+      "bytes": 544292,
+      "sha256": "b1cf80122163c90104f9b9b25e126571e90b5db673e24c9a6772a80c2f65fa3c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Demon-attack.png",
+      "bytes": 510197,
+      "sha256": "03597109a67dd489dc0d7ccae0747150bc4bd2caa7fe38aab3ed309fc058f841"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Demon-death.png",
+      "bytes": 555344,
+      "sha256": "24b4afca3a3725f86a650b81f818a27cc187980e8d0816482dc15c718dbc6ffa"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Demon-phase2.png",
+      "bytes": 512044,
+      "sha256": "e9f2b6d6991a09a43dbd8f79bab85f8e5896090821b8c03bfb1764bd08457545"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Demon-reset.png",
+      "bytes": 444880,
+      "sha256": "b39bfc44fd51cf54427410f73bbb63570b4bcf76df601957b077040610ac5e8f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Demon-windup.png",
+      "bytes": 508859,
+      "sha256": "627e0e848793dd326293a4e3a34e74a8a11f080fb46b7ddc1ba9659fde5c696e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/feedback-target.txt",
+      "bytes": 10,
+      "sha256": "14ebcbe04c0e41b2c51d5aa22b089e7d111a02e3d645c0b250f79c15d97fc82b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Ghost-attack.png",
+      "bytes": 112833,
+      "sha256": "70a2b333120f6d5a1eadec0f4bea023c8ca524b25ff85e2d90fe1b413661c55f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Ghost-death.png",
+      "bytes": 107741,
+      "sha256": "f6c3947341b2f25908a026c68cbc0e6be5c0d4ddbe48c97e24c9235f30daa8ba"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Ghost-reset.png",
+      "bytes": 70703,
+      "sha256": "68e861457ccb3b7216409aaceffa34384de5d669aebbfb85e02fe79f4bac3dd4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Ghost-windup.png",
+      "bytes": 108883,
+      "sha256": "0d7e1d98f1e61fd49075a3bbcee5ce40ddfcc8d14916719f5c5c4ed92e4accae"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/GiantSpider-attack.png",
+      "bytes": 434003,
+      "sha256": "ff80b556474273d858746e58ef931eb20529b0852e245a1a47b3ff2f63ea6263"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/GiantSpider-death.png",
+      "bytes": 420349,
+      "sha256": "45e424d77bbd839540c63b0ef591f46499c032b07a721a4d943d3064d0cbe569"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/HollowShade-attack.png",
+      "bytes": 511616,
+      "sha256": "fb8aa2890ebbce5de34c7de00bfccd4a44db7b3ac49807377bb3182baaacb155"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/HollowShade-death.png",
+      "bytes": 516558,
+      "sha256": "4dd3a7d8f07cafb87781b925f0e51adbad32752cd0b0e18e9132e66b2468d8e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-backward.png",
+      "bytes": 562073,
+      "sha256": "c560efe3a5edb4b01db84332a9357794c3d71a803896c43b471634b186e970dc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-idle.png",
+      "bytes": 527523,
+      "sha256": "f87d5d3b43f27864c28a64422fbf80bb6e8e2fba612ba990dc00072c4836e1fc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-jog.png",
+      "bytes": 615514,
+      "sha256": "d97c00dd12890987a9db55810561e1274eb4b61b1f35eea70dbd30db34110020"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-side-2.png",
+      "bytes": 545922,
+      "sha256": "48793ad0e6e2220451d16f5b4653b7df4d9cbce9efa6a7df09931f3d9efd729c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-side-6.png",
+      "bytes": 556742,
+      "sha256": "3c1c7b7e483f444c4341ddbf58ef35d3881d391cdd95c88ee21b6ee960d1939e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-sword-1-impact.png",
+      "bytes": 515395,
+      "sha256": "d38d50a89c92d11423f90bda4f1e912fe2e0b0c24229de2f6a41e2e67e77445b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-sword-2-impact.png",
+      "bytes": 503852,
+      "sha256": "bac8bb79e2e1f2bfd1a832b7fa09ca4a1c84804e06a6e653057f21aca43ee59b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-sword-3-impact.png",
+      "bytes": 516975,
+      "sha256": "55f4cdcdbf6cd0776b1a366d078b04b528df34562efdfdba8580cd310c2567d5"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/humanoid-runtime-walk.png",
+      "bytes": 646527,
+      "sha256": "755dee227bafab447e2b2b6d0167ed6e8cc6101c1e82e199ad1b830c89d0f138"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Knight-attack.png",
+      "bytes": 563045,
+      "sha256": "a66eb0f8fa3fe6b0ba858bb5488dda869eace49d76f6b62081276873a2d12067"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Knight-death.png",
+      "bytes": 568282,
+      "sha256": "0954b900f7c8e06335fcf2f6034e57d4e5321e5352988af7848ac20db0463474"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Knight-phase2.png",
+      "bytes": 561558,
+      "sha256": "500c1c6189c308cd0fea16ab9e57a6bcae3338265dd9428b8296d76fa772e714"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Knight-reset.png",
+      "bytes": 431698,
+      "sha256": "bed903b09e9fd081fdcf94098a7721fa788b6ba3f2a079eb971b75d3722e861b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Knight-windup.png",
+      "bytes": 564817,
+      "sha256": "f076838c9b922d35ae79b6026a57838d68635238a7c878e2a537f8594c8e6a7a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Leech-attack.png",
+      "bytes": 150977,
+      "sha256": "94def519687018573df8b041cd9cd9a1ad417420ba58d17e760016f4378af4fe"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Leech-death.png",
+      "bytes": 151067,
+      "sha256": "59f8a17336b385ad815c43e1abd246c8d99634f34b89e89125abe53597cf0cc6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Leech-reset.png",
+      "bytes": 68357,
+      "sha256": "4374102a88b2488ebae4b5f1e1fa0a999ea0b23f8d1d930881d3152356dc6a29"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Leech-windup.png",
+      "bytes": 157084,
+      "sha256": "fadd5bc56be62b5e84144ffcd84d62b1a8ff0bf6d148c10f55b51eca60140d3b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Skeleton-attack.png",
+      "bytes": 197291,
+      "sha256": "4ab1488a2a67462bfabfbc73f8490fe337f154f2ad133749a45f308527a120a1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Skeleton-death.png",
+      "bytes": 178352,
+      "sha256": "000227a09e79ae7efc961506423b96dc1a79d03c4a97ae1bbcfe438a07c7ac9f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Skeleton-reset.png",
+      "bytes": 120981,
+      "sha256": "c21d71d72f2f156b9ae6733735666ce8666f050433fbc123da7235fa4a2e11b2"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/Skeleton-windup.png",
+      "bytes": 193334,
+      "sha256": "695ebfa35351deab44e553b36df4b5b9ddd56345621e16445bb7ae8201a3792e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/SkeletonArcher-attack.png",
+      "bytes": 531632,
+      "sha256": "eaa4f9843e87b9089950f2f49bc1e03f291829c0bc7df02b6a01a484d8200acc"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/SkeletonArcher-death.png",
+      "bytes": 532536,
+      "sha256": "3f94290ac34aada05cd380c2c23d90c4189717d188688da9b5282a89e997ed73"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/SkeletonKnight-attack.png",
+      "bytes": 608877,
+      "sha256": "d510ab810b70f5ac203b3234353872ba7c4b7d506ec8bf0013e284899f8ebba3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/SkeletonKnight-death.png",
+      "bytes": 600170,
+      "sha256": "f3122dbcc531dda9ded895931355e831201cf894183447a53d46db580b0c98c8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room0.png",
+      "bytes": 358907,
+      "sha256": "bb4a5ca4ad34101f6085a21781c5d354f3fb2c4dc59a8ab2c8d88ca9a6d3b8f7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room1.png",
+      "bytes": 515768,
+      "sha256": "4caa318cb05814c0b65381f32f1af3d2bfb0b3a6081665c890280828d4083113"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room2.png",
+      "bytes": 764045,
+      "sha256": "1acfe2009bd801be66a3abe78d56b2102c21759511e51965022e60951c62c897"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room3.png",
+      "bytes": 493705,
+      "sha256": "5a5fde32d74ad105576bbcc5278bcaf627b8814a64c06a8b17a65e1c0b286de6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room4.png",
+      "bytes": 632177,
+      "sha256": "b78926c7041e092a8dccbcf2ec19549418a9ec23169a5a409203f9abc8f85487"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage1-room5.png",
+      "bytes": 410749,
+      "sha256": "b87dea1f1fa6b8bceadb35fb02837c18f3f012d4eac36eb1219941eac1685e58"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage2-room0.png",
+      "bytes": 308873,
+      "sha256": "de7674f1cddaaa3fb3fd8e049b5cdd3707bca3475291dda8ba7061e5a709cc8e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage2-room1.png",
+      "bytes": 367224,
+      "sha256": "1ea5730599481693662c5574b4b2a17fac9550a7984abd6f2b72e1538149e160"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage2-room2.png",
+      "bytes": 465612,
+      "sha256": "e31b65aef52f15f7f3fe918b295db900d2b76617c8df23fe85295c1453fa185a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage2-room3.png",
+      "bytes": 470354,
+      "sha256": "b7c17d75a032c5e2ad3c6d071ea7b739fca0646c36c90b460ab597f884335ff2"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage2-room4.png",
+      "bytes": 306382,
+      "sha256": "94430ffd29b26b46018b686a6bb7cfdc86d22e645b5d10ba2e2754467f74698b"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room0.png",
+      "bytes": 454233,
+      "sha256": "e4eadd96a1adc6d44b527de8f8269c037a8f084e865d81a481d9a1f2b53c3ead"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room1.png",
+      "bytes": 634798,
+      "sha256": "d1a478ef205c8b4378f9136d34c333fe7f56fdfd36a3ddf359a393cae2552635"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room2.png",
+      "bytes": 692520,
+      "sha256": "4f163287abd0470404e0b1b2d62eab39b437c28a5214a4d1e4dd6b6f18070bc7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room3.png",
+      "bytes": 673321,
+      "sha256": "e7c310f6c5389227b0c11366c97b6d6c5bba9c60f14574c6a8363f725d633fd6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room4.png",
+      "bytes": 572929,
+      "sha256": "157fa3eddb46e5cc2a9dbdf8778763404fe2b40f5ce9eef2a0543a78a3a9e95c"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage3-room5.png",
+      "bytes": 367529,
+      "sha256": "90589cca930db4f63c8a3b2f7db8172edb98cc9cc96cd268ae19b3530fbec337"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage4-room0.png",
+      "bytes": 443483,
+      "sha256": "4eb435ac4cf1de58e2d71371a4c92ee1137e7fde89d4f2fe38cc8e85b9c634de"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage4-room1.png",
+      "bytes": 592614,
+      "sha256": "67e21be5a8e292516a810f113a372cfbe72d1f9ae16193cd0ae8c3b0897d1491"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage4-room2.png",
+      "bytes": 712867,
+      "sha256": "436b38791478b83844b60ef902c9148e51545607f039dee1f5819e248a5ea8a0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage4-room3.png",
+      "bytes": 408557,
+      "sha256": "f6ffe98ac02305c03020bff6cee8bab5f70463b7536c2bb6bf8e4d75b1e140bf"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage5-room0.png",
+      "bytes": 423680,
+      "sha256": "76ae8fcdf34366f6be2d21dd69556cac5eb3c2428e62dc37a6790cd4e53c9051"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage5-room1.png",
+      "bytes": 579379,
+      "sha256": "3e9933571ec31207f965212c03e5842f60dad0e9917932a91d8acae0945e53c4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage5-room2.png",
+      "bytes": 669845,
+      "sha256": "7ecb6a7ccca940f04f41dbc10a3c461e2055ac6d444cfc5cadf68b3e76256c69"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/RegressionCaptures/stage5-room3.png",
+      "bytes": 491932,
+      "sha256": "c9b3b510d2bfac18248ab57a7890e3e503ec8ac9665dcc70c5e1d5e0bc5f8f16"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/02-drowned-checkpoint.png",
+      "bytes": 568025,
+      "sha256": "1eb25a1048732100073392fd8727bbc3621ffbfe8ef7ae5e21134a5e35e3c07d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/03-archive-arrival.png",
+      "bytes": 375769,
+      "sha256": "c144173a98498d2d7653914a7da71a79565afcf60ed52d0200dadbe998662c97"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/04-archive-complete.png",
+      "bytes": 311397,
+      "sha256": "16ff126e591257f3d1db0f97186db484c04b8742793d56702cb312f7e295bc56"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/05-return-forsaken.png",
+      "bytes": 315216,
+      "sha256": "6586a32c46e4709c6292297be0f72ae78a0b49f2d3a21a08f1894a840d48e7a8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/06-archive-respawn-fixture.png",
+      "bytes": 655186,
+      "sha256": "730d6b7afd743f0036da238c60090401c85f44222f843d2d413429e435fb586f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 726034,
+      "sha256": "89d9777cf5397b0884353b3a5522d837a8095af0a46f339f854bf470c4d475d0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683624,
+      "sha256": "f9ac312691e81399e6268b80786e686401fe6b4ce6addff5ef7c791f5ba50b04"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 636838,
+      "sha256": "6d5dc92bf4ccd3c3d013eabe7fad462f632386220054a703bd20035ab8c60f1a"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/continuous-traversal.tsv",
+      "bytes": 445049,
+      "sha256": "6c8a6548f3465d7d539c6c92103ba1d10802a512f40f37042e1eb1e6221c8a4d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/runtime-metrics.json",
+      "bytes": 395,
+      "sha256": "c4c10d59b62fd70436d1eb242dac4c97468205177284ab52f9a1cd2f123d8b5f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-01/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/02-drowned-checkpoint.png",
+      "bytes": 567828,
+      "sha256": "c309fbc8c70acc7f15268ef16b24a9c518fb5b7334b6af5535167447cbc7ee57"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/03-archive-arrival.png",
+      "bytes": 375712,
+      "sha256": "8b1e47bf4813c90a93a91147e770e2d7356661216bb44ff27bfe3272347a7a0e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/04-archive-complete.png",
+      "bytes": 311398,
+      "sha256": "2e6ff1dbcfe1eace2e2ac0c4dbcb71f3d5e6054f1f98d4a561acf1a64491f092"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/05-return-forsaken.png",
+      "bytes": 314103,
+      "sha256": "7355ecf8d894c7ae472452050382334f8727d3743acbf3a3796231db086bba6f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/06-archive-respawn-fixture.png",
+      "bytes": 655032,
+      "sha256": "1dee4d95dd1f7ced58c1f9f4bf994fc956beb4a633bcbc0ede81c843af2ffc31"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 725961,
+      "sha256": "993217f41f5de59e05831e4e327b0bd690d0fb70952a337b45a91b9b0844e9a8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683459,
+      "sha256": "017488d20d69cc89ac7261f611905d34d42f7afb7d288683b17761b1af671561"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 636953,
+      "sha256": "eb647e815fdce142aa3201e4d3ba5f30e810697f42cf7b99d9127da2fd8d77c0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/continuous-traversal.tsv",
+      "bytes": 445248,
+      "sha256": "f2fadcd879eb4ada47e9389e48c01cf1ee451f2f32ddd88420d19fe44dd0c5f6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-02/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/02-drowned-checkpoint.png",
+      "bytes": 568278,
+      "sha256": "22a65d55ddbc1edc27e1e1d2f734e7c287199b00672a0c316f8cf1644998d010"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/03-archive-arrival.png",
+      "bytes": 375757,
+      "sha256": "baf43b3ab01df71a76d110e1558220a90becd169bf74f867a07a02f982ffbcd3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/04-archive-complete.png",
+      "bytes": 311382,
+      "sha256": "8c31027739cb7825b2e6c9d3ccd85dcaf5d7182e74c3d5f7dbc82dfae76b1d60"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/05-return-forsaken.png",
+      "bytes": 314280,
+      "sha256": "a7f73b09d5448ca156b2a6e948ace2594e6135e50917013a48d7bbc25ddf8a34"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/06-archive-respawn-fixture.png",
+      "bytes": 654730,
+      "sha256": "230876e54ce442221ca051abeb22eafbd219085e8841c4d5266f835a6db80538"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 726010,
+      "sha256": "b7ab62a755ca4ac3e37d5e332c879e2046f9bdc97377e5bffca97efd7f09c4b7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683542,
+      "sha256": "e68e5c225a82ce030aa621c14c920e0aa429f4081338e1a8bd24eab716164041"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 637039,
+      "sha256": "9d515bd453d01667d91d7a6e2d997eabb14de86c64c464b24c6d2e519c0a7c36"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/continuous-traversal.tsv",
+      "bytes": 445210,
+      "sha256": "be085c77b020875130e23332bd921d99413700e938dc4cfa5c11bdaaf626339f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-03/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/02-drowned-checkpoint.png",
+      "bytes": 567921,
+      "sha256": "d6ec5f900a11df62b26d1ecf69242af8ab464c98129e3e5573379d966ea4590f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/03-archive-arrival.png",
+      "bytes": 375643,
+      "sha256": "c9356074b8818a907e69cdaf88ac47f3e18b744b2f00645feff80be143d6f1fe"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/04-archive-complete.png",
+      "bytes": 311361,
+      "sha256": "7b0625a25486ba82512814e804f88fb82eb407aeca20dc22bb8d52f0b49ede70"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/05-return-forsaken.png",
+      "bytes": 313771,
+      "sha256": "549ef7d63e6e4dbed114ff0ea21849a97d3f278ee3c3833f7204934b6828ff2d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/06-archive-respawn-fixture.png",
+      "bytes": 654851,
+      "sha256": "729a15634efcc0001e004f75a60e3d84b654db05910b852b6bb85b2634b98f24"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 726067,
+      "sha256": "5ea215125b16d0ae3946562c76c7de730f428871a84b647fb5023f9a1796d9c4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683660,
+      "sha256": "36686d1797ec850083031ab112f4a5f0860da9d97f0a19dbd15afbfd8e9af88e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 637059,
+      "sha256": "a161b19c8c1309b294c79af9d8541de71064a624c9922eaaf22fccb0cd6f3687"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/continuous-traversal.tsv",
+      "bytes": 445236,
+      "sha256": "0f31fa3f43e66febeec823842ea4814d1b59d9820b100d61164dafdd5debef57"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/runtime-metrics.json",
+      "bytes": 392,
+      "sha256": "ea178aa935dfe9a75f8038158b46d86bdc4fbf34e96ae6df83b3d54212090a08"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-04/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/02-drowned-checkpoint.png",
+      "bytes": 568006,
+      "sha256": "8422833bee5a75086464e4b42075b62020bcddecdbf244bed4ec87d1b90de0f6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/03-archive-arrival.png",
+      "bytes": 375472,
+      "sha256": "7ca2f63ac6ac3c05ab58acb9137b2ff6b132f12ba9ef2f36840a4275776c72a9"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/04-archive-complete.png",
+      "bytes": 311472,
+      "sha256": "66eea6b2b505a4179be4829356ec61870123525999aa0287ed6a5bd59c944c52"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/05-return-forsaken.png",
+      "bytes": 315212,
+      "sha256": "7b53d3ee0cc725fab42f80972a2331845d9e9bd36d3a79209b5e93910e84bfb7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/06-archive-respawn-fixture.png",
+      "bytes": 655214,
+      "sha256": "0b60da62e986757131dfeb756dff03e2811e008e510f3cca6108133edbbbddd1"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 725478,
+      "sha256": "70e8d1ed5665d6dd10221536687ec04deb4df15c9112abc6399bf1d9fadcb71f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683381,
+      "sha256": "a85104221a92dca4aee9424aa155955809ac17cd0de999be418971b306ab74e7"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 636514,
+      "sha256": "3ed3c8e7ce30d87d9f841ec8738b85831cf6c43615dda81a1489cb0f39a44374"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/continuous-traversal.tsv",
+      "bytes": 445420,
+      "sha256": "faa4e58d6baae7008f93093d25f8564c8c0fca507c2117802776c988e154f9f8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-05/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/02-drowned-checkpoint.png",
+      "bytes": 567933,
+      "sha256": "8b0954f492e0f1aa7a3817ee342c638f92b39663ba40d389c521f70afec56ea3"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/03-archive-arrival.png",
+      "bytes": 375699,
+      "sha256": "fc3402075792644a3ad60017ee909ea7bb1406724a91acaae5173aa83f4cac0e"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/04-archive-complete.png",
+      "bytes": 311279,
+      "sha256": "8ecb915434013b361c4de5c5d2f7d0d702547bc33e595c4d487bb84f4c709f08"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/05-return-forsaken.png",
+      "bytes": 314062,
+      "sha256": "d314b44bbb483403e683e680d289d6204ed3144503b11a467b7e0860d2d6740d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/06-archive-respawn-fixture.png",
+      "bytes": 654773,
+      "sha256": "cd3cb7cc855e467ac260179121930df4a97b7c17a11242dd6c4081a5f1cf8161"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 725870,
+      "sha256": "70562cd22038b0be37a7e5573999aaf7b9fdc584b9c3ff0d3a578bf7c02e5835"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683557,
+      "sha256": "896ce974c35334bb750e5c1e99df67e3ab47e1757c359941f9bcabfc236f4e2d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 636973,
+      "sha256": "179c1167d258bb2c4c00c00ce99bc762184624fd29ba97c773cc597a0f5599e8"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/continuous-traversal.tsv",
+      "bytes": 445171,
+      "sha256": "86ba604e0f840b2e337d975a0803338a764768dc054c68e3d66545f23eac4106"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-06/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/01-forsaken-start.png",
+      "bytes": 313084,
+      "sha256": "1f3fc273971c0bf41eed08f4ed3690086c97cc6f8118afebe9e35eaa89c94a83"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/02-drowned-checkpoint.png",
+      "bytes": 568066,
+      "sha256": "e5efc3ecc1a58bb4132a46a72195c6e0bd78b4a6f029e41d5822ec699ec30859"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/03-archive-arrival.png",
+      "bytes": 375551,
+      "sha256": "cea98ed2adbe98b1e8ac595b106a4eaa2e7f18814143385fa998a5d6f5d75db6"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/04-archive-complete.png",
+      "bytes": 311436,
+      "sha256": "c1abb2fddda74c118e4424a5424536e3d17d2e72c45b3c1566a014fc295a1583"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/05-return-forsaken.png",
+      "bytes": 314401,
+      "sha256": "1a145508bdc9c81f219be557ee11fa0fe682193e01d5842678b39abe4fb62289"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/06-archive-respawn-fixture.png",
+      "bytes": 655233,
+      "sha256": "03e4e6797977f2830166993b5a6424d5b9e39f6a2b9c611e6283eb9b0084fe5d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/07-combat-fixture-ArcaneGuardian_[Resident].png",
+      "bytes": 725743,
+      "sha256": "36a98ab43d5887da86ca64076e44e9be3c0e938cbdb43c122d46c3deee6c633f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/07-combat-fixture-ArcaneWisp.png",
+      "bytes": 683550,
+      "sha256": "deede94c7f63f61fea977b73dab8eba7139290e754553cc05cd70bdc756d9b8d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/07-combat-fixture-CursedSpirit_[Resident].png",
+      "bytes": 636873,
+      "sha256": "af92abcbbd17b2fb24723093c7a4786b2d47157645536676b2466635b8f392e4"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/continuous-automated-traversal.mp4",
+      "bytes": 5290596,
+      "sha256": "76e61df7b58f91709f69f7f7c0e3ce29904058d33791b7509430d1b5409a821d"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/continuous-traversal.tsv",
+      "bytes": 444895,
+      "sha256": "ca9f8c92abe2f5f679c34134a87a4fcda51c8438943ab8de016dcf8acfb79a85"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/runtime-metrics.json",
+      "bytes": 396,
+      "sha256": "6f98499c043261d752462cce95af37a095f947390b4bb538c85c83008de23b9f"
+    },
+    {
+      "path": "Docs/Evidence/Phase14C/three-region-final-08/video.txt",
+      "bytes": 172,
+      "sha256": "4c09c36a8ed577d02a4e63475c1bdebc37b5474bc9614c44d3d6d067b60ac4e0"
+    }
+  ],
+  "deleted": [],
+  "protectedMismatches": [],
+  "externalFiles": 5347,
+  "externalMismatches": [],
+  "existingGuidChanges": 0,
+  "existingGameplayYamlChanges": 0,
+  "uniqueAssetGuids": 540,
+  "results": {
+    "baseline-scene-audit": 0,
+    "three-region-final-08": 0,
+    "foundation-regression": 0,
+    "connection-regression": 0,
+    "legacy-integrated": 0,
+    "legacy-SetupPlayModeCheck": 0,
+    "legacy-PlayerMovementChecks": 0,
+    "legacy-DungeonPrototypeChecks": 0,
+    "legacy-CombatChecks": 0,
+    "legacy-EnemyParryChecks": 0
+  },
+  "rollbackVerified": true
+}

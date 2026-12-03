@@ -1,0 +1,520 @@
+{
+  "status": "PARTIAL_ASSET_COVERAGE_AWAITING_HUMAN_REVIEW",
+  "gates": {
+    "prerequisite15E": "PASS",
+    "combatPresentation": "PASS",
+    "enemyBossPresentation": "PASS",
+    "fiveRegionPresentation": "PASS",
+    "narrativePresentation": "PASS",
+    "runtimeLifecycle": "PASS",
+    "performanceInvestigation": "PASS",
+    "requiredRegressions": "PASS",
+    "preservation": "PASS",
+    "audioCoverage": "PENDING"
+  },
+  "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+  "runs": {
+    "focused": {
+      "method": "FiveRegionChecks.RunPresentation",
+      "label": "acceptance-01-focused",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "8341aa2cbadf0332afb17e907d76c1392db63cc9ce65c5a5fb1b31a1e3bd4e6e",
+      "marker": "HOLLOW_15F_FOCUSED_OK",
+      "seconds": 48.92534
+    },
+    "narrative": {
+      "method": "FiveRegionChecks.RunNarrative",
+      "label": "acceptance-01-narrative",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "752ebec4d63f02fe73095e3bb22ec1dfabcc328831cd1c35ca3b70356273fc92",
+      "marker": "HOLLOW_15E_FOCUSED_OK",
+      "seconds": 45.784108
+    },
+    "five-region": {
+      "method": "FiveRegionChecks.Run",
+      "label": "acceptance-01-five-region",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "a250453226dfc0ca68adc2d40989c72ef80c957663a03ec6ec83c1f7ec4d9eed",
+      "marker": "HOLLOW_14E_RUNTIME_GATES_OK",
+      "seconds": 122.875156
+    },
+    "lifecycle": {
+      "method": "FiveRegionChecks.RunLifecycle",
+      "label": "acceptance-01-lifecycle",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "9513c347c56a3ad5848faa39d87ad8653ec0b52df33705dab03cc38d9606a125",
+      "marker": "HOLLOW_14E_LIFECYCLE_OK",
+      "seconds": 41.629339
+    },
+    "journey": {
+      "method": "FiveRegionChecks.RunJourney",
+      "label": "acceptance-01-journey",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "a67eedaa42713b13774bd18c6b91a74bf9787e035fa4b058ebc8ca313137fb59",
+      "marker": "HOLLOW_14F_JOURNEY_OK",
+      "seconds": 131.455532
+    },
+    "dark-ui": {
+      "method": "DarkUIChecks.Run",
+      "label": "acceptance-01-dark-ui",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "5c3b60bb6ba6a79fd153060a46219f6286376a75b51d2db5095205ae9f819b11",
+      "marker": "HOLLOW_UI15A_RUNTIME_OK",
+      "seconds": 61.101031
+    },
+    "attack-parry": {
+      "method": "AttackParryChecks.Run",
+      "label": "acceptance-01-attack-parry",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "3650550b62819c619ad7ea70028a6fb4d3f140f5b76f18cdcefd212618477dbd",
+      "marker": "HOLLOW_15B_FOCUSED_OK",
+      "seconds": 52.994821
+    },
+    "polish": {
+      "method": "FiveRegionChecks.RunPolish",
+      "label": "acceptance-01-polish",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "c5564ba895b7c7441e5ad21858dd6aa6663002af1363aa8bc34cc445404b42d2",
+      "marker": "HOLLOW_15D_FOCUSED_OK",
+      "seconds": 43.727412
+    },
+    "audio": {
+      "method": "FiveRegionChecks.RunAudio",
+      "label": "acceptance-01-audio",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "dac20109b762f66b5d061e6997552ce352838b7d5719e7e9e6ee74db0b783813",
+      "marker": "HOLLOW_15D1_AUDIO_OK",
+      "seconds": 45.452972
+    },
+    "combat-audio": {
+      "method": "FiveRegionChecks.RunCombatAudio",
+      "label": "acceptance-01-combat-audio",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "4a8f92bdb0085c4404708077a7c6bd9efbe60958b24184583074dfa66ef6d77f",
+      "marker": "HOLLOW_15D2_FOCUSED_OK",
+      "seconds": 49.51339
+    },
+    "combat": {
+      "method": "CombatChecks.Run",
+      "label": "acceptance-01-combat",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "07bfba854088c44de8d9c84a4bbf4684ebda43567bcc0ee863394380ff3e2b02",
+      "marker": "HOLLOW_COMBAT_CHECKS_OK",
+      "seconds": 41.135901
+    },
+    "enemy-parry": {
+      "method": "EnemyParryChecks.Run",
+      "label": "acceptance-01-enemy-parry",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "87fbf0121ef4292114e3b38e44bba10e81254a8fbfd5e83e976a78cc81f22349",
+      "marker": "HOLLOW_ENEMY_PARRY_CHECKS_OK",
+      "seconds": 45.613148
+    },
+    "integrated": {
+      "method": "ParryAnimationChecks.RunIntegrated",
+      "label": "acceptance-01-integrated",
+      "exit": 0,
+      "wrapperExit": 0,
+      "sourceFingerprint": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "sourceFingerprintAfter": "845ffe91bf3d9edde9a3fb96fc56c27d1f83587f86f65807e69114a5bde85fa8",
+      "logSHA256": "e7aa4cdb76c4f14484ccfdfd6f3222a5bfa37e17d5e21eabbbc2d6dc754355b0",
+      "marker": "HOLLOW_PARRY_ANIMATION_13A1_CHECKS_OK",
+      "seconds": 204.856053
+    }
+  },
+  "focusedAssertions": [
+    "initialization-single-authority-preload",
+    "geometry-floor-clearance-navigation",
+    "15F-01-cache-entry-empty-restore-identity",
+    "15F-02-controlled-identical-text-benchmark",
+    "15F-04-counter-availability-repeat-windows-authority",
+    "15E-01-identifier-uniqueness",
+    "15E-02-existing-memory-preservation",
+    "15E-03-fragment-availability",
+    "15E-04-optional-pickup-range-LOS-pause",
+    "15E-05-journal-entry-creation",
+    "15E-06-journal-deduplication",
+    "15E-07-checkpoint-rollback",
+    "15E-08-snapshot-restoration",
+    "15E-09-audio-deduplication",
+    "HeartWitness-journal-input-dedup-modal",
+    "15E-10-region-specific-aftermath-trigger",
+    "15E-11-boss-progression-without-optional-memory",
+    "15E-12-two-ending-conditions-confirmation-rollback",
+    "15E-13-ending-narrative-consistency",
+    "15E-14-five-region-reentry-ownership",
+    "15E-15-single-runtime-authority",
+    "15F-03-cache-context-gameplay-rollback-endings"
+  ],
+  "traceRows": 16894,
+  "crossings": [
+    "forsaken",
+    "drowned",
+    "archive",
+    "sanctum",
+    "heart",
+    "sanctum",
+    "archive",
+    "drowned",
+    "forsaken"
+  ],
+  "maxPlayerStep": 0.18082457404811755,
+  "maxCameraStep": 0.07850248372841864,
+  "performance": {
+    "journal10000ReadsMedianMs": {
+      "cached": 4.99375,
+      "uncached-identical15E": 324.76625
+    },
+    "allocationAPIcalibrated": false,
+    "counters": {
+      "0": {
+        "Animation.Update": {
+          "samples": 120,
+          "unit": "TimeNanoseconds",
+          "median": 0.0,
+          "max": 0
+        },
+        "Audio Used Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 2447716.0,
+          "max": 2447716
+        },
+        "Batches Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        },
+        "Draw Calls Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        },
+        "GC Allocated In Frame": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 910.0,
+          "max": 11814
+        },
+        "Main Thread": {
+          "samples": 120,
+          "unit": "TimeNanoseconds",
+          "median": 3564050.0,
+          "max": 8863000
+        },
+        "Total Reserved Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 1632115372.0,
+          "max": 1632115372
+        },
+        "Total Used Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 769267366.0,
+          "max": 769332034
+        },
+        "Triangles Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        }
+      },
+      "1": {
+        "Animation.Update": {
+          "samples": 120,
+          "unit": "TimeNanoseconds",
+          "median": 0.0,
+          "max": 0
+        },
+        "Audio Used Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 2447716.0,
+          "max": 2447716
+        },
+        "Batches Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        },
+        "Draw Calls Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        },
+        "GC Allocated In Frame": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 910.0,
+          "max": 11718
+        },
+        "Main Thread": {
+          "samples": 120,
+          "unit": "TimeNanoseconds",
+          "median": 3644750.0,
+          "max": 8322100
+        },
+        "Total Reserved Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 1632115372.0,
+          "max": 1632115372
+        },
+        "Total Used Memory": {
+          "samples": 120,
+          "unit": "Bytes",
+          "median": 769575069.5,
+          "max": 769625674
+        },
+        "Triangles Count": {
+          "samples": 120,
+          "unit": "Count",
+          "median": 0.0,
+          "max": 0
+        }
+      }
+    },
+    "counterCoverage": [
+      "Main Thread=AVAILABLE",
+      "Render Thread=UNAVAILABLE",
+      "GC Allocated In Frame=AVAILABLE",
+      "Total Used Memory=AVAILABLE",
+      "Total Reserved Memory=AVAILABLE",
+      "Audio Used Memory=AVAILABLE",
+      "DSP CPU=UNAVAILABLE",
+      "Total Audio CPU=UNAVAILABLE",
+      "Playing Audio Sources=UNAVAILABLE",
+      "Draw Calls Count=AVAILABLE",
+      "Batches Count=AVAILABLE",
+      "Triangles Count=AVAILABLE",
+      "Animation.Update=AVAILABLE",
+      "Animator.Update=UNAVAILABLE"
+    ],
+    "limitations": "Editor/harness scope; repeated idle windows not prior-build A/B. Clip memory excludes DSP/stream buffers. Unsampled/unavailable counters and all-zero rendering/animation counters are unknown cost. No Windows FPS claim."
+  },
+  "preservation": {
+    "baselineFiles": 5864,
+    "unchanged": 5854,
+    "modified": {
+      ".planning/STATE.md": {
+        "before": "5aa7f541a6ba8353334d0424d82bba1cf46ac3c4f4434401e70fd410976288ff",
+        "after": "579ddac0b9d448c6d4e767bbd3f8504f027c60c7369c16448d62dd29a5ca0583"
+      },
+      "Assembly-CSharp-Editor.csproj": {
+        "before": "e55778a20e2186ba4041f8f9fb4794b1e4af7d2fcfffc04d2b40986b576b1cc0",
+        "after": "33c2f0cf1a8e1bcd81ea771bf65771bdb54bd051c4b8b699580df8656984ce11"
+      },
+      "Assets/_Project/Editor/AttackParryChecks.cs": {
+        "before": "4ae8c86139070adda91ca23a8880e43da5b38fb39bfb7bdfcc1b3382748965f1",
+        "after": "7fb6c35f1be5451c5eede52c744044ba860940552f2a01f90ecc965353a780e5"
+      },
+      "Assets/_Project/Editor/DarkUIChecks.cs": {
+        "before": "2cddd0261e5b3d66ca52a3e93232f1f8bd98e94a25c85d0fef784b5d8fa5cd32",
+        "after": "fe0e0fbd836ed816fbea0ed41f4d57a1e989c305f5a74279c8c71ce6ebbaf4b9"
+      },
+      "Assets/_Project/Editor/FiveRegionChecks.cs": {
+        "before": "58899ebb85b1692dd558bcf90cff052bb0a8d6e81f2b8e1d81687a621f5a121e",
+        "after": "4324f2acfae1023ec577c0d06eda4e2785a17dc6f810d9e921f2016388340a42"
+      },
+      "Assets/_Project/Editor/ParryAnimationChecks.cs": {
+        "before": "4bfce0271ce8737acbe15432865ea526742583ed59ed43f2f4f9ce9d62960d5a",
+        "after": "36d27f4b95a5af64516418ce05274cf6ab23a8681650c0a4e29fb8b63b0c346a"
+      },
+      "Assets/_Project/Scripts/UI/Stage01HUD.cs": {
+        "before": "6ad099faafb4aa29d5b73ce1198449ec06624b4f288a033f2021f5e4acaa955f",
+        "after": "0ec473f40eff798c285cbebed6c8ff996008981f8a3e52b61cb9e69b5aa0da22"
+      },
+      "DEVELOPMENT_PROGRESS.md": {
+        "before": "6cc0f984e4f5760f023ebd381cec99e4352232cd92f6a90ac8e1849695559ca3",
+        "after": "339bf1ba0b5cdbf8fe7e728d9963339f88382b7ef5aed1f391af1d3849095edb"
+      },
+      "Docs/Evidence/Phase15F/verify.py": {
+        "before": "36dae7bd89875aec20da80d983484b823df645dcb32f071c5b824cd14947480a",
+        "after": "cd40a8a01e38a27ec9458c07a680e1b627c13d086b029215e8bfadf3ade0da89"
+      },
+      "Docs/GAME_DESIGN_DOCUMENT.md": {
+        "before": "4e01ccb4df88bc9c6e33343617e7e6766ffefa2d91f2d6be27f69cc5d7f30f57",
+        "after": "429931c8f66b026d0720c56e0f3539f454990e0d9dbcb7a4d5a1b11cfcc6c5d7"
+      }
+    },
+    "added": [
+      "Assets/_Project/Editor/FiveRegionChecks.Presentation.cs",
+      "Assets/_Project/Editor/FiveRegionChecks.Presentation.cs.meta",
+      "Docs/Evidence/Phase15F/acceptance-01-attack-parry-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-attack-parry-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-attack-parry.log",
+      "Docs/Evidence/Phase15F/acceptance-01-attack-parry/timings-extended.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-attack-parry/timings.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-audio-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-audio-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-audio.log",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/audio-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/occlusion.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-audio/presentation-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio.log",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio/combat-audio-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-audio/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-combat-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-combat.log",
+      "Docs/Evidence/Phase15F/acceptance-01-dark-ui-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-dark-ui-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-dark-ui.log",
+      "Docs/Evidence/Phase15F/acceptance-01-dark-ui/metrics.json",
+      "Docs/Evidence/Phase15F/acceptance-01-enemy-parry-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-enemy-parry-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-enemy-parry.log",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region.log",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-five-region/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-focused-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-focused.log",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/available-counters.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/counter-coverage.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/idle-window-0.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/idle-window-1.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/journal-benchmark.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/journal-content.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/narrative-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-focused/presentation-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated.log",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated/after-pose.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated/binding-probes.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-integrated/feedback-target.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-journey-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-journey-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-journey.log",
+      "Docs/Evidence/Phase15F/acceptance-01-journey/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-journey/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-journey/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-journey/journey.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle.log",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-lifecycle/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative.log",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative/journal-content.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-narrative/narrative-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-polish-launch.json",
+      "Docs/Evidence/Phase15F/acceptance-01-polish-result.json",
+      "Docs/Evidence/Phase15F/acceptance-01-polish.log",
+      "Docs/Evidence/Phase15F/acceptance-01-polish/assertions.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-polish/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/acceptance-01-polish/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-polish/occlusion.txt",
+      "Docs/Evidence/Phase15F/acceptance-01-polish/presentation-metrics.txt",
+      "Docs/Evidence/Phase15F/audio-candidate-audit.json",
+      "Docs/Evidence/Phase15F/audit_audio.py",
+      "Docs/Evidence/Phase15F/baseline.json",
+      "Docs/Evidence/Phase15F/environment.py",
+      "Docs/Evidence/Phase15F/focused-01-launch.json",
+      "Docs/Evidence/Phase15F/focused-01-result.json",
+      "Docs/Evidence/Phase15F/focused-01.log",
+      "Docs/Evidence/Phase15F/focused-01/assertions.txt",
+      "Docs/Evidence/Phase15F/focused-01/available-counters.tsv",
+      "Docs/Evidence/Phase15F/focused-01/continuous-traversal.tsv",
+      "Docs/Evidence/Phase15F/focused-01/counter-coverage.txt",
+      "Docs/Evidence/Phase15F/focused-01/editor-metrics.txt",
+      "Docs/Evidence/Phase15F/focused-01/idle-window-0.tsv",
+      "Docs/Evidence/Phase15F/focused-01/idle-window-1.tsv",
+      "Docs/Evidence/Phase15F/focused-01/journal-benchmark.tsv",
+      "Docs/Evidence/Phase15F/focused-01/journal-content.txt",
+      "Docs/Evidence/Phase15F/focused-01/narrative-metrics.txt",
+      "Docs/Evidence/Phase15F/focused-01/presentation-metrics.txt",
+      "Docs/Evidence/Phase15F/profiling-environment.json",
+      "Docs/Evidence/Phase15F/run.py",
+      "Docs/PHASE15F_FINAL_PRESENTATION_POLISH.md"
+    ],
+    "deleted": [],
+    "protected": {
+      ".unity": 24,
+      ".prefab": 67,
+      ".fbx": 79,
+      ".ogg": 16,
+      ".wav": 2,
+      ".meta": 636,
+      ".mat": 87,
+      ".inputactions": 1,
+      ".asset": 46
+    },
+    "uniqueGuids": 637,
+    "externalAudioFilesUnchanged": 244,
+    "otherExternalEntriesUnchanged": 5787,
+    "templateUnchanged": true,
+    "runtimeReconstruction": "Journal cache only; all gameplay, audio, lore, endings, boss, checkpoint authorities unchanged",
+    "regressionReconstruction": "Evidence routing/dispatch only; existing test bodies unchanged",
+    "historicalEvidenceUnchanged": true
+  },
+  "manual": "NOT TESTED",
+  "blockers": [
+    "Wet/flooded-specific footsteps",
+    "Dedicated boss music",
+    "Dedicated ending music"
+  ],
+  "gateScope": "Technical automated invariants, not human visual/listening acceptance"
+}

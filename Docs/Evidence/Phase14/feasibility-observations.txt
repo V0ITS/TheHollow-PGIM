@@ -1,0 +1,5 @@
+ownership: one player/camera/HUD; same player instance; loaded scenes=3; playerDisplacement=0
+BLOCKER: background Stage02.Start overwrote Stage01 checkpoint and changed paused timeScale 0 -> 1 before entry.
+BLOCKER: Stage01 restart removed Iron Sword while Stage02.SwordCollected and PuzzleSolved remained true; Stage02 resident defeat ledger reset by Stage01 event.
+BLOCKER: unloading checkpoint-owning region destroyed active checkpoint reference. No persistent checkpoint DTO exists.
+Expected architecture conflicts reproduced; Gate A NOT passed

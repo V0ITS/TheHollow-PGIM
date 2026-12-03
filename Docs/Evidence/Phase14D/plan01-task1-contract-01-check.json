@@ -1,0 +1,20 @@
+{
+  "mode": "contract",
+  "scope": "infrastructure",
+  "status": "PASS",
+  "exit": 0,
+  "started": "2026-10-30T16:46:19.654867+00:00",
+  "finished": "2026-10-30T16:46:20.563544+00:00",
+  "gameplayAcceptance": "PENDING",
+  "data": {
+    "selfTests": "label/process/exit/full-log/marker/fingerprint/deletion/edit/addition/GUID/missing-scenario/premature-PASS negatives passed",
+    "powershell": "PowerShell AST parse + actual guard functions/negative cases passed; no Unity process launched",
+    "scope": "infrastructure",
+    "auditWarnings": [
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'"
+    ],
+    "routingSites": [],
+    "routingProof": "Exact reviewed selector hunks + inverse baseline hashes: 14D first, historical 15B/no-flag expressions byte-identical. Static only; Unity compilation/regressions pending07."
+  }
+}

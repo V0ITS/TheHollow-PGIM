@@ -1,0 +1,29 @@
+{
+  "mode": "contract",
+  "scope": "routing-focused",
+  "status": "PASS",
+  "exit": 0,
+  "started": "2026-10-30T16:48:23.716529+00:00",
+  "finished": "2026-10-30T16:48:25.274912+00:00",
+  "gameplayAcceptance": "PENDING",
+  "data": {
+    "selfTests": "label/process/exit/full-log/marker/fingerprint/deletion/edit/addition/GUID/missing-scenario/premature-PASS negatives passed",
+    "powershell": "PowerShell AST parse + actual guard functions/negative cases passed; no Unity process launched",
+    "scope": "routing-focused",
+    "auditWarnings": [
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+      "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'"
+    ],
+    "routingSites": [
+      "ParryAnimationChecks",
+      "AttackParryChecks",
+      "DarkUIChecks"
+    ],
+    "flagCases": {
+      "compiledSelectorCases": 14,
+      "status": "PASS",
+      "scope": "Pure C# selector snippets only, not Unity compilation"
+    },
+    "routingProof": "Exact reviewed selector hunks + inverse baseline hashes: 14D first, historical 15B/no-flag expressions byte-identical. Static only; Unity compilation/regressions pending07."
+  }
+}

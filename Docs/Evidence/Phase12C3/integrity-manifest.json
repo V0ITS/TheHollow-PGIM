@@ -1,0 +1,327 @@
+{
+  "modified": [
+    "Assets/_Project/Editor/CoreAcceptanceChecks.cs",
+    "Assets/_Project/Editor/EnemyVisualChecks.cs",
+    "Assets/_Project/Editor/HumanoidAnimationChecks.cs",
+    "Assets/_Project/Editor/Stage01Checks.cs",
+    "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+    "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+    "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+    "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+    "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+    "Assets/_Project/Scripts/Enemies/EnemyVisualAdapter.cs",
+    "Docs/EXPO_PRESENTATION_ROADMAP.md",
+    ".planning/STATE.md",
+    "DEVELOPMENT_PROGRESS.md"
+  ],
+  "added": [
+    "Assets/_Project/Art/EnemyVariety.meta",
+    "Assets/_Project/Art/EnemyVariety/BlueDemon.fbx",
+    "Assets/_Project/Art/EnemyVariety/BlueDemon.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Ghost.fbx",
+    "Assets/_Project/Art/EnemyVariety/Ghost.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Goleling.fbx",
+    "Assets/_Project/Art/EnemyVariety/Goleling.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Crossbow.fbx",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Crossbow.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Rogue.fbx",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Rogue.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Shield_Large_A.fbx",
+    "Assets/_Project/Art/EnemyVariety/Skeleton_Shield_Large_A.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider.mat",
+    "Assets/_Project/Art/EnemyVariety/Spider.mat.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider@Bite.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider@Bite.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider@Death.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider@Death.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider@Hit.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider@Hit.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider@Idle.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider@Idle.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/Spider@Walk.fbx",
+    "Assets/_Project/Art/EnemyVariety/Spider@Walk.fbx.meta",
+    "Assets/_Project/Art/EnemyVariety/T_Spider.png",
+    "Assets/_Project/Art/EnemyVariety/T_Spider.png.meta",
+    "Assets/_Project/Editor/EnemyVarietyChecks.cs",
+    "Assets/_Project/Editor/EnemyVarietyChecks.cs.meta",
+    "Assets/_Project/Editor/EnemyVarietySetup.cs",
+    "Assets/_Project/Editor/EnemyVarietySetup.cs.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/AbyssalHorror.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/AbyssalHorror.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/ArcaneGuardian.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/ArcaneGuardian.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/CorruptedKnight.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/CorruptedKnight.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/CursedSpirit.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/CursedSpirit.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/GiantSpider.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/GiantSpider.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/HollowShade.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/HollowShade.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/SkeletonArcher.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/SkeletonArcher.prefab.meta",
+    "Assets/_Project/Prefabs/Enemies/Variety/SkeletonKnight.prefab",
+    "Assets/_Project/Prefabs/Enemies/Variety/SkeletonKnight.prefab.meta",
+    "Assets/_Project/Scripts/Enemies/DungeonPopulation.cs",
+    "Assets/_Project/Scripts/Enemies/DungeonPopulation.cs.meta",
+    "Docs/PHASE12C3_ENEMY_VARIETY_AND_POPULATION.md",
+    "Docs/Evidence/Phase12C3/AbyssalHorror-attack.png",
+    "Docs/Evidence/Phase12C3/AbyssalHorror-death.png",
+    "Docs/Evidence/Phase12C3/ArcaneGuardian-attack.png",
+    "Docs/Evidence/Phase12C3/ArcaneGuardian-death.png",
+    "Docs/Evidence/Phase12C3/baseline-result.json",
+    "Docs/Evidence/Phase12C3/baseline.py",
+    "Docs/Evidence/Phase12C3/binding-probes.tsv",
+    "Docs/Evidence/Phase12C3/config_report.py",
+    "Docs/Evidence/Phase12C3/CorruptedKnight-attack.png",
+    "Docs/Evidence/Phase12C3/CorruptedKnight-death.png",
+    "Docs/Evidence/Phase12C3/CursedSpirit-attack.png",
+    "Docs/Evidence/Phase12C3/CursedSpirit-death.png",
+    "Docs/Evidence/Phase12C3/Demon-attack.png",
+    "Docs/Evidence/Phase12C3/Demon-death.png",
+    "Docs/Evidence/Phase12C3/Demon-phase2.png",
+    "Docs/Evidence/Phase12C3/Demon-reset.png",
+    "Docs/Evidence/Phase12C3/Demon-windup.png",
+    "Docs/Evidence/Phase12C3/external-baseline.json",
+    "Docs/Evidence/Phase12C3/final-file-hashes.json",
+    "Docs/Evidence/Phase12C3/gate1-install-result.json",
+    "Docs/Evidence/Phase12C3/gate1-install.log",
+    "Docs/Evidence/Phase12C3/gate1-install2-result.json",
+    "Docs/Evidence/Phase12C3/gate1-install2.log",
+    "Docs/Evidence/Phase12C3/gate1-runtime-result.json",
+    "Docs/Evidence/Phase12C3/gate1-runtime.log",
+    "Docs/Evidence/Phase12C3/gate1-runtime2-result.json",
+    "Docs/Evidence/Phase12C3/gate1-runtime2.log",
+    "Docs/Evidence/Phase12C3/gate1-runtime3-result.json",
+    "Docs/Evidence/Phase12C3/gate1-runtime3.log",
+    "Docs/Evidence/Phase12C3/gate1-runtime4-result.json",
+    "Docs/Evidence/Phase12C3/gate1-runtime4.log",
+    "Docs/Evidence/Phase12C3/gate2-install-result.json",
+    "Docs/Evidence/Phase12C3/gate2-install.log",
+    "Docs/Evidence/Phase12C3/gate2-runtime-result.json",
+    "Docs/Evidence/Phase12C3/gate2-runtime.log",
+    "Docs/Evidence/Phase12C3/gate3-install-result.json",
+    "Docs/Evidence/Phase12C3/gate3-install.log",
+    "Docs/Evidence/Phase12C3/gate3-runtime-result.json",
+    "Docs/Evidence/Phase12C3/gate3-runtime.log",
+    "Docs/Evidence/Phase12C3/gate4-install-result.json",
+    "Docs/Evidence/Phase12C3/gate4-install.log",
+    "Docs/Evidence/Phase12C3/gate4-runtime-result.json",
+    "Docs/Evidence/Phase12C3/gate4-runtime.log",
+    "Docs/Evidence/Phase12C3/gate4-runtime2-result.json",
+    "Docs/Evidence/Phase12C3/gate4-runtime2.log",
+    "Docs/Evidence/Phase12C3/gate5-install-result.json",
+    "Docs/Evidence/Phase12C3/gate5-install.log",
+    "Docs/Evidence/Phase12C3/gate5-runtime-result.json",
+    "Docs/Evidence/Phase12C3/gate5-runtime.log",
+    "Docs/Evidence/Phase12C3/gate5-runtime2-result.json",
+    "Docs/Evidence/Phase12C3/gate5-runtime2.log",
+    "Docs/Evidence/Phase12C3/Ghost-attack.png",
+    "Docs/Evidence/Phase12C3/Ghost-death.png",
+    "Docs/Evidence/Phase12C3/Ghost-reset.png",
+    "Docs/Evidence/Phase12C3/Ghost-windup.png",
+    "Docs/Evidence/Phase12C3/GiantSpider-attack.png",
+    "Docs/Evidence/Phase12C3/GiantSpider-death.png",
+    "Docs/Evidence/Phase12C3/HollowShade-attack.png",
+    "Docs/Evidence/Phase12C3/HollowShade-death.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-backward.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-idle.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-jog.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-side-2.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-side-6.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-sword-1-impact.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-sword-2-impact.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-sword-3-impact.png",
+    "Docs/Evidence/Phase12C3/humanoid-runtime-walk.png",
+    "Docs/Evidence/Phase12C3/imports.tsv",
+    "Docs/Evidence/Phase12C3/integrated1-result.json",
+    "Docs/Evidence/Phase12C3/integrated1.log",
+    "Docs/Evidence/Phase12C3/integrity-manifest.json",
+    "Docs/Evidence/Phase12C3/integrity.py",
+    "Docs/Evidence/Phase12C3/Knight-attack.png",
+    "Docs/Evidence/Phase12C3/Knight-death.png",
+    "Docs/Evidence/Phase12C3/Knight-phase2.png",
+    "Docs/Evidence/Phase12C3/Knight-reset.png",
+    "Docs/Evidence/Phase12C3/Knight-windup.png",
+    "Docs/Evidence/Phase12C3/Leech-attack.png",
+    "Docs/Evidence/Phase12C3/Leech-death.png",
+    "Docs/Evidence/Phase12C3/Leech-reset.png",
+    "Docs/Evidence/Phase12C3/Leech-windup.png",
+    "Docs/Evidence/Phase12C3/process-final.json",
+    "Docs/Evidence/Phase12C3/project-baseline.json",
+    "Docs/Evidence/Phase12C3/regression-CombatChecks-result.json",
+    "Docs/Evidence/Phase12C3/regression-CombatChecks.log",
+    "Docs/Evidence/Phase12C3/regression-DungeonPrototypeChecks-result.json",
+    "Docs/Evidence/Phase12C3/regression-DungeonPrototypeChecks.log",
+    "Docs/Evidence/Phase12C3/regression-EnemyParryChecks-result.json",
+    "Docs/Evidence/Phase12C3/regression-EnemyParryChecks.log",
+    "Docs/Evidence/Phase12C3/regression-PlayerMovementChecks-result.json",
+    "Docs/Evidence/Phase12C3/regression-PlayerMovementChecks.log",
+    "Docs/Evidence/Phase12C3/regression-SetupPlayModeCheck-result.json",
+    "Docs/Evidence/Phase12C3/regression-SetupPlayModeCheck.log",
+    "Docs/Evidence/Phase12C3/run.ps1",
+    "Docs/Evidence/Phase12C3/Skeleton-attack.png",
+    "Docs/Evidence/Phase12C3/Skeleton-death.png",
+    "Docs/Evidence/Phase12C3/Skeleton-reset.png",
+    "Docs/Evidence/Phase12C3/Skeleton-windup.png",
+    "Docs/Evidence/Phase12C3/SkeletonArcher-attack.png",
+    "Docs/Evidence/Phase12C3/SkeletonArcher-death.png",
+    "Docs/Evidence/Phase12C3/SkeletonKnight-attack.png",
+    "Docs/Evidence/Phase12C3/SkeletonKnight-death.png",
+    "Docs/Evidence/Phase12C3/variant-configurations.json"
+  ],
+  "deleted": [],
+  "existingGUIDChanges": [],
+  "projectBaselineCount": 933,
+  "externalCount": 5219,
+  "externalMismatches": [],
+  "externalAdded": [],
+  "protectedFiles": 684,
+  "protectedMismatches": [],
+  "yamlGameplayViolations": [],
+  "yaml": [
+    {
+      "path": "Assets/_Project/Scenes/Stage01_ForsakenGate.unity",
+      "originalObjects": 452,
+      "newObjects": 3,
+      "changes": [
+        {
+          "fileID": "9223372036854775807",
+          "kind": "SceneRoots:",
+          "rootAdditionOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage02_DrownedHalls.unity",
+      "originalObjects": 698,
+      "newObjects": 3,
+      "changes": [
+        {
+          "fileID": "9223372036854775807",
+          "kind": "SceneRoots:",
+          "rootAdditionOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage03_ForgottenArchive.unity",
+      "originalObjects": 698,
+      "newObjects": 3,
+      "changes": [
+        {
+          "fileID": "9223372036854775807",
+          "kind": "SceneRoots:",
+          "rootAdditionOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage04_BrokenSanctum.unity",
+      "originalObjects": 606,
+      "newObjects": 3,
+      "changes": [
+        {
+          "fileID": "9223372036854775807",
+          "kind": "SceneRoots:",
+          "rootAdditionOnly": true
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scenes/Stage05_HeartOfTheHollow.unity",
+      "originalObjects": 641,
+      "newObjects": 3,
+      "changes": [
+        {
+          "fileID": "9223372036854775807",
+          "kind": "SceneRoots:",
+          "rootAdditionOnly": true
+        }
+      ]
+    }
+  ],
+  "imports": [
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Anims/Spider@Bite.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider@Bite.fbx",
+      "sha256": "35ea5de889b3041f1812ad521c8be01c94597addf3b27ca5e98a1fcb66389a8b",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Anims/Spider@Death.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider@Death.fbx",
+      "sha256": "016e737d1d9853b885d10c1cf0e4082ae3a888bd5207a3281b380b3599a2e15c",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Anims/Spider@Hit.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider@Hit.fbx",
+      "sha256": "fc491136d92125e806e469a1032bc90cc018970cffd821950d4baef64984c118",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Anims/Spider@Idle.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider@Idle.fbx",
+      "sha256": "6b8e07a4eeb2758af17a2e7af0dc31d6a87c8b9caf4b35b9467d0c3d6e9d9377",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Anims/Spider@Walk.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider@Walk.fbx",
+      "sha256": "7d5f50fad9828496f911e3c3f88e15293a6ff183b22b88d82ae5d59e705187e8",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Models/Spider.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Spider.fbx",
+      "sha256": "c6e4e3c23ff21577b59c4291df8bca55c3f7e860b994e91f37d40518fb5e83d8",
+      "identical": true
+    },
+    {
+      "source": "Creatures_FBX/Creatures/Insectoids/Textures/T_Spider.png",
+      "destination": "Assets/_Project/Art/EnemyVariety/T_Spider.png",
+      "sha256": "611375f5c1d8955a7f97260bb4c60462e89b9a3e66d772f67f2c3b229b1396bc",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/fbx(unity)/Skeleton_Crossbow.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Skeleton_Crossbow.fbx",
+      "sha256": "8705ad1173484094410ad97a3dc8c59d353247c25dbe3797042695140b89f7df",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/fbx(unity)/Skeleton_Shield_Large_A.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Skeleton_Shield_Large_A.fbx",
+      "sha256": "274411fb13ebb3a777bc253a5653160d3ba47997424218174c991e90e0768761",
+      "identical": true
+    },
+    {
+      "source": "KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/fbx/Skeleton_Rogue.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Skeleton_Rogue.fbx",
+      "sha256": "67a564b7b56c61f34cfc11bcd91f3c6e0ebfef15b7ee73aeb4943d49107f7cb5",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Big/FBX/BlueDemon.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/BlueDemon.fbx",
+      "sha256": "2e84978f3455192a4c56e979acd4339ee1d209e0d866d1dee732666089c15f7b",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Flying/FBX/Ghost.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Ghost.fbx",
+      "sha256": "e7d6ce7e0b08e43c387ab814ef1c7db6464e80f3f5eeabba224862445cd3910c",
+      "identical": true
+    },
+    {
+      "source": "Ultimate Monsters-20261026T005110Z-1-001/Ultimate Monsters/Flying/FBX/Goleling.fbx",
+      "destination": "Assets/_Project/Art/EnemyVariety/Goleling.fbx",
+      "sha256": "9a873b45c2f53da743940e2d6ab2647b322e3b7681c4758bd7eb59b077aac9bf",
+      "identical": true
+    }
+  ]
+}

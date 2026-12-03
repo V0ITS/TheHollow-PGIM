@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-10-30T22:23:17.498938+07:00",
+  "baselineFiles": 4973,
+  "protectedUnchanged": 4972,
+  "modified": [
+    "Assembly-CSharp-Editor.csproj"
+  ],
+  "added": [
+    ".planning/phases/14d-broken-sanctum/14D-CONTEXT.md",
+    ".planning/phases/14d-broken-sanctum/14D-RESEARCH.md",
+    "Assets/_Project/Editor/SanctumWorldAudit.cs",
+    "Assets/_Project/Editor/SanctumWorldAudit.cs.meta",
+    "Docs/Evidence/Phase14D/baseline.json",
+    "Docs/Evidence/Phase14D/initial-scene-audit-result.json",
+    "Docs/Evidence/Phase14D/initial-scene-audit.log",
+    "Docs/Evidence/Phase14D/initial-scene-audit.tsv",
+    "Docs/Evidence/Phase14D/research-questions.json",
+    "Docs/PHASE14D_FOUR_REGIONS_WARDEN.md"
+  ],
+  "deleted": [],
+  "uniqueAssetGuids": 572,
+  "warnings": [
+    "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,109): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'",
+    "Assets\\_Project\\Editor\\EnemyVisualChecks.cs(84,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'"
+  ],
+  "auditOnly": true,
+  "runtimeChanged": false,
+  "sceneChanged": false,
+  "gameplayGates": "PENDING; no new gameplay regression run",
+  "gdd": "Parent final synchronization/export pending; root PDF/template/editable bytes unchanged",
+  "baselineSHA256": "c00238d2f1329189e38d093e657106bef9fa896aa2568b72df16695ed5c4bd93",
+  "phaseEvidenceBytesBeforeThisResult": 812255
+}

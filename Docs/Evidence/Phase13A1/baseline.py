@@ -1,0 +1,18 @@
+import pathlib,json,hashlib,shutil,datetime
+root=pathlib.Path('D:/the hollow');work=pathlib.Path('D:/HollowParry13A1');ev=work/'Evidence';ev.mkdir(parents=True,exist_ok=True)
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+assert not (ev/'project-baseline.json').exists()
+prior=json.loads((root/'Docs/Evidence/Phase12C6/final-file-hashes.json').read_text())
+bad=[v['path'] for v in prior if sha(root/v['path'])!=v['sha256']]
+assert not bad,bad
+results={}
+for name in ['gate1-final','gate2','gate3','gate4','gate5','integrated-final']+['regression-'+v for v in ['SetupPlayModeCheck','PlayerMovementChecks','DungeonPrototypeChecks','CombatChecks','EnemyParryChecks']]:
+ r=json.loads((root/'Docs/Evidence/Phase12C6'/f'{name}-result.json').read_text(encoding='utf-8-sig'));assert r['exit']==0;results[name]=r
+assert 'HOLLOW_CONNECTED_WORLD_12C6_CHECKS_OK' in results['integrated-final']['markers']
+files=[p for folder in ['Assets','Packages','ProjectSettings','Docs','.planning'] for p in (root/folder).rglob('*') if p.is_file()]+[root/'DEVELOPMENT_PROGRESS.md'];baseline=[]
+for p in files:
+ rel=p.relative_to(root).as_posix();h=sha(p);dst=work/'Backup'/rel;dst.parent.mkdir(parents=True,exist_ok=True);assert not dst.exists();shutil.copy2(p,dst);assert sha(dst)==h;baseline.append({'path':rel,'sha256':h})
+external=[{'path':p.as_posix(),'bytes':p.stat().st_size,'sha256':sha(p)} for p in pathlib.Path('D:/THEHOLLOWanimation').rglob('*') if p.is_file()]
+assert all(sha(root/v['path'])==v['sha256'] for v in baseline)
+(ev/'project-baseline.json').write_text(json.dumps(baseline,indent=2));(ev/'external-baseline.json').write_text(json.dumps(external,indent=2));(ev/'12C6-verified-results.json').write_text(json.dumps(results,indent=2))
+out={'time':datetime.datetime.now().isoformat(),'projectFiles':len(baseline),'externalFiles':len(external),'priorVerified':len(prior),'priorMismatches':bad,'unstable':0};(ev/'baseline-result.json').write_text(json.dumps(out,indent=2));print(out)

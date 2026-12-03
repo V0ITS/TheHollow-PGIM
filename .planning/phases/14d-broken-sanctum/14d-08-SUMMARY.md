@@ -1,0 +1,11 @@
+# Plan08 — factual document handoff and final preservation
+
+Completed 2026-11-07. `acceptance-02-final-check.json`: verifier exit0,38/38scenarios PASS and10/10automated gates PASS. Overall `acceptance.json.status = awaiting_human_verify`. Envelope field gameplayAcceptance remains a legacy PENDING placeholder; authoritative aggregate is data.acceptance/acceptance.json. No claim of manual completion.
+
+Report/progress/state synchronized with final-source results, checkpoint timeline and pending manual checks. Existing GDD source/PDF synchronized only for actual Phase14D status; **user-requested final GDD completion remains deferred until game completion**. No new gameplay flow at this step, so graphical diagram retained. Export via `python Docs/build_gdd.py` exit0:6pages,1embedded flowchart on page4,16,931characters,0outside-page text blocks. PNG1680×1470 hash-identical to previously visually inspected image. Template matches immutable baseline. PDF/PNG/source hashes in final check.
+
+`Docs/ECHOES_OF_WISDOM_NARRATIVE.md` adds audited, canon-compatible optional proposals. No Memory Echo pickup/definition/Journal/UI/ending/runtime changes. Five-region themes do not claim five physical regions; Heart remains legacy. Deferred implementation requires collection/journal/dedup/checkpoint/reload/UI validation if later approved.
+
+Final-check preservation snapshot:4,973baseline,4,954unchanged,19exact-approved modifications,0deletions,589unique asset GUIDs;5,787external entries unchanged. Scoped bytes1,926,095,313 vs baseline1,913,518,855;262new files/12,556,200bytes at that snapshot. Includes all retained Phase14D diagnostics, not just this continuation. Census is taken before writing its own report; subsequent handoff text and summary require closing preservation snapshot, not another Unity run. Full paths/before/after hashes retained in evidence.
+
+Manual pending: route/camera/occlusion/readability/control feel, Warden motion/art/audio, reward/checkpoint UX, physical DS4 USB/Bluetooth and Windows build/profiling. No60FPS acceptance. No new HTTP429/unavailable service, no retries/paid switch, no clone/assets download/cleanup/commits. **STOP14D; wait for user approval, no14E/F.**
