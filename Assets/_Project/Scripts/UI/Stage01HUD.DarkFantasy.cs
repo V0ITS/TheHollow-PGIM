@@ -178,10 +178,10 @@ namespace TheHollowBelow.UI
                 var slot=rpg.Inventory[i];var rect=new Rect(x+30+(i%4)*116,y+110+(i/4)*142,102,126);
                 GUI.DrawTexture(rect,Art(i==selectedSlot?"slot_selected":rect.Contains(Event.current.mousePosition)?"slot_hover":"slot_empty"));
                 Text(new Rect(rect.x+8,rect.y+6,20,18),(i+1).ToString(),smallStyle);
-                if(slot.Item!=null){Icon(new Rect(rect.x+28,rect.y+14,46,46),ItemIcon(slot.Item));Text(new Rect(rect.x+7,rect.y+66,90,42),slot.Item.DisplayName,smallStyle);Text(new Rect(rect.x+8,rect.y+108,90,18),i==rpg.Inventory.EquippedSlot?"DIPAKAI":"x"+slot.Quantity,smallStyle);}
+                if(slot.Item!=null){Icon(new Rect(rect.x+28,rect.y+14,46,46),ItemIcon(slot.Item));var nameStyle=smallStyle;if(smallStyle.CalcSize(new GUIContent(slot.Item.DisplayName)).x>88){nameStyle=new GUIStyle(smallStyle){fontSize=Mathf.Max(11,(smallStyle.fontSize>0?smallStyle.fontSize:16)-3)};}Text(new Rect(rect.x+7,rect.y+60,90,42),slot.Item.DisplayName,nameStyle);Text(new Rect(rect.x+8,rect.y+98,90,18),i==rpg.Inventory.EquippedSlot?"DIPAKAI":"x"+slot.Quantity,smallStyle);}
                 else Text(new Rect(rect.x+20,rect.y+48,70,24),"Kosong",smallStyle);
             }
-            Panel(new Rect(x+515,y+110,450,115),"panel_inset",14);Icon(new Rect(x+533,y+129,48,48),ItemIcon(rpg.EquippedWeapon));Text(new Rect(x+599,y+125,344,27),"DIPAKAI",headingStyle);Text(new Rect(x+599,y+153,344,27),WeaponText);Text(new Rect(x+533,y+191,402,25),Category(rpg.EquippedWeapon)+"  /  Attack "+player.GetComponent<TheHollowBelow.Player.PlayerStats>().Attack,smallStyle);
+            Panel(new Rect(x+515,y+110,450,115),"panel_inset",14);Icon(new Rect(x+533,y+129,48,48),ItemIcon(rpg.EquippedWeapon));Text(new Rect(x+599,y+125,344,27),"DIPAKAI",headingStyle);Text(new Rect(x+599,y+153,344,27),WeaponText);Text(new Rect(x+533,y+191,402,25),Category(rpg.EquippedWeapon)+"  /  Serangan "+player.GetComponent<TheHollowBelow.Player.PlayerStats>().Attack,smallStyle);
             var selected=rpg.Inventory[selectedSlot];var item=selected?.Item;
             Panel(new Rect(x+515,y+242,450,192),"tooltip",14);
             Text(new Rect(x+535,y+258,410,30),item==null?"Pilih item":item.DisplayName,headingStyle);
@@ -196,11 +196,14 @@ namespace TheHollowBelow.UI
             var finale=stage as Stage05Progress;
             if(finale!=null&&(finale.ChoicePending||finale.IsComplete))
             {
-                float x=(w-780)/2,y=(h-460)/2;Fill(new Rect(0,0,w,h),new Color(0,0,0,.65f));Panel(new Rect(x,y,780,460),"panel_ornate",26);
+                // Panel grows with its (Indonesian, longer) text so paragraphs never run into each other or the buttons.
+                string upper=finale.IsComplete?finale.Revelation:finale.Reckoning,lower=finale.IsComplete?finale.EndingText:Stage05Progress.Consequence(finale.PendingEnding);
+                float h1=smallStyle.CalcHeight(new GUIContent(upper),724),h2=bodyStyle.CalcHeight(new GUIContent(lower),724);
+                float ph=Mathf.Min(h-40,96+h1+14+h2+24+40+28),x=(w-780)/2,y=(h-ph)/2,by=y+ph-68;Fill(new Rect(0,0,w,h),new Color(0,0,0,.65f));Panel(new Rect(x,y,780,ph),"panel_ornate",26);
                 Text(new Rect(x+28,y+25,724,60),(finale.IsComplete?"PERJALANAN SELESAI — ":"SIAPA DIRIMU KINI — ")+Stage05Progress.EndingTitle(finale.IsComplete?finale.Ending:finale.PendingEnding),titleStyle);Divider(x+28,y+82,724,.85f);
-                Text(new Rect(x+28,y+86,724,160),finale.IsComplete?finale.Revelation:finale.Reckoning,smallStyle);Text(new Rect(x+28,y+250,724,120),finale.IsComplete?finale.EndingText:Stage05Progress.Consequence(finale.PendingEnding));
-                if(finale.IsComplete){if(Button(new Rect(x+28,y+394,350,40),"Mulai lagi"))Restart();if(Button(new Rect(x+402,y+394,350,40),"Kembali ke layar judul")&&!TheHollowBelow.Save.SaveSystem.ReturnToTitle(out string leaveError))TheHollowBelow.Save.SaveSystem.Notify("TIDAK DAPAT KELUAR",leaveError,false);}
-                else {if(Button(new Rect(x+28,y+394,350,40),"Terima takdirmu ["+Hint("Enter","Cross","South")+"]"))finale.ConfirmChoice();if(Button(new Rect(x+402,y+394,350,40),"Belum ["+Hint("Escape","Circle","East")+"]"))finale.CancelChoice();}return;
+                Text(new Rect(x+28,y+92,724,h1),upper,smallStyle);Text(new Rect(x+28,y+92+h1+14,724,h2),lower);
+                if(finale.IsComplete){if(Button(new Rect(x+28,by,350,40),"Mulai lagi"))Restart();if(Button(new Rect(x+402,by,350,40),"Kembali ke layar judul")&&!TheHollowBelow.Save.SaveSystem.ReturnToTitle(out string leaveError))TheHollowBelow.Save.SaveSystem.Notify("TIDAK DAPAT KELUAR",leaveError,false);}
+                else {if(Button(new Rect(x+28,by,350,40),"Terima takdirmu ["+Hint("Enter","Cross","South")+"]"))finale.ConfirmChoice();if(Button(new Rect(x+402,by,350,40),"Belum ["+Hint("Escape","Circle","East")+"]"))finale.CancelChoice();}return;
             }
             if(IsPaused&&!health.IsDead&&(worldMode||!Status.IsComplete)){DrawPauseMenu(w,h);return;}
             if(!IsPaused&&!health.IsDead&&(worldMode||!Status.IsComplete))return;
@@ -212,7 +215,7 @@ namespace TheHollowBelow.UI
             if(Button(new Rect(px+28,py+142,464,42),complete?"Ulangi tahap":health.IsDead?"Bangkit kembali":"Lanjutkan",pauseSelection==0)) {if(complete)Restart();else if(health.IsDead)Respawn();else SetPaused(false);}
             if(complete){if(StageTravel.NextTitle(Status)!=null&&Button(new Rect(px+28,py+198,464,42),"Lanjut ke "+StageTravel.NextTitle(Status)+" ["+Hint("E","Square","West")+"]"))StageTravel.TryContinue(Status);}
             else if(!health.IsDead&&Button(new Rect(px+28,py+198,464,42),"Ulangi tahap",pauseSelection==1))Restart();
-            Text(new Rect(px+28,py+258,464,23),Hint("Panah / Enter   ·   Escape untuk melanjutkan","D-pad / Cross   ·   Circle untuk melanjutkan","D-pad / South   ·   East untuk melanjutkan"),smallStyle);
+            Text(new Rect(px+28,py+258,464,23),health.IsDead&&!complete?Hint("Enter untuk bangkit kembali","Cross untuk bangkit kembali","South untuk bangkit kembali"):Hint("Panah / Enter   ·   Escape untuk melanjutkan","D-pad / Cross   ·   Circle untuk melanjutkan","D-pad / South   ·   East untuk melanjutkan"),smallStyle);
         }
     }
 }

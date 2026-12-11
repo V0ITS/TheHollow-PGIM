@@ -55,7 +55,7 @@ namespace TheHollowBelow.Stage
         public bool TryCollectSword()
         {
             if (!CanProgress || player.State != CombatState.Normal || !BossDefeated || SwordCollected) return false;
-            if (!player.GetComponent<PlayerRpg>().Inventory.TryAdd(guardianBlade,1)) { Notify("Inventory full. Make room and return for the Guardian Blade."); return false; }
+            if (!player.GetComponent<PlayerRpg>().Inventory.TryAdd(guardianBlade,1)) { Notify("Inventaris penuh. Kosongkan tempat, lalu kembali untuk mengambil Pedang Penjaga."); return false; }
             SwordCollected = true; Notify("Pedang Penjaga didapat (+4 Serangan). Pakai dari Inventaris. " + Revelation,22); return true;
         }
         public bool CompleteStage()

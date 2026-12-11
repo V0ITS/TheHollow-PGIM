@@ -21,7 +21,9 @@ namespace TheHollowBelow.Player
         {
             var health = GetComponent<Health>();
             if (!health.IsDead) return false;
-            if(world != null)return world.Restart();
+            // Rising after death always restores full health: a checkpoint crossed while nearly dead must not
+            // trap the player in a respawn-at-1-HP loop (the snapshot HP still applies to shrine loads and retries).
+            if(world != null){ if(!world.Restart()) return false; health.RestoreCurrentHP(health.MaxHP); return true; }
             ResetToCheckpoint();
             return true;
         }

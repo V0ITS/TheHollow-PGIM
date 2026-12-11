@@ -27,7 +27,7 @@ namespace TheHollowBelow.Stage
         public int PuzzleProgress { get; private set; }
         public bool PuzzleSolved { get; private set; }
         public int FailedAttempts { get; private set; }
-        public string ContextHint => FailedAttempts < 2 ? "Periksa diagram pintu air dan lempeng fungsi tuas. Echo sang penjaga menjelaskan mengapa tekanan air penting." :
+        public string ContextHint => FailedAttempts < 2 ? "Diagram pintu air: Saluran Masuk (II) mengalirkan air ke kolam, kolam yang penuh menekan gerbang, Pembuangan (I) mengosongkan kolam, dan Pengangkat (III) menaikkan gerbang. Bandingkan dengan peringatan tekanan di dekat sini untuk menentukan urutan tuas." :
             "Petunjuk opsional: membuka gerbang yang tertahan air itu berbahaya. Hentikan dulu air yang masuk, lalu kosongkan kolam; hanya kolam kosong yang melepaskan gerbang.";
         public bool SwordCollected { get; private set; }
         public int CompletionCount { get; private set; }

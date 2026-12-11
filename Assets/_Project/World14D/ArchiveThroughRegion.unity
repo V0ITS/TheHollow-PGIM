@@ -4944,7 +4944,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 83180806}
-  m_Text: "Periksa: Catatan juru arsip"
+  m_Text: 'Periksa: Catatan juru arsip'
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -10127,7 +10127,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 244444243}
-  m_Text: "Memori Perisai"
+  m_Text: Memori Perisai
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1
@@ -12002,7 +12002,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 325643402}
-  m_Text: "Api"
+  m_Text: Api
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1
@@ -14915,8 +14915,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.StageClue
   stage: {fileID: 88026091}
-  title: "Catatan juru arsip"
-  text: "Fragmen-fragmen itu tercerai-berai setelah arsip runtuh. Satu buku besar yang salah tempat di Chamber of Names masih menggerakkan rak tersembunyi yang lama. Letak rak dan urutan penemuan bukanlah kronologi. Bandingkan ketiga saksi di Jurnal Memori."
+  title: Catatan juru arsip
+  text: Fragmen-fragmen itu tercerai-berai setelah arsip runtuh. Satu buku besar yang salah tempat di Chamber of Names masih menggerakkan rak tersembunyi yang lama. Letak rak dan urutan penemuan bukanlah kronologi. Bandingkan ketiga saksi di Jurnal Memori.
   contextualHint: 0
 --- !u!1001 &444115833
 PrefabInstance:
@@ -17629,7 +17629,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 526945340}
-  m_Text: "Memori Mata"
+  m_Text: Memori Mata
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1
@@ -18141,7 +18141,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 554481346}
-  m_Text: "Buku besar yang terbalik di rak"
+  m_Text: Buku besar yang terbalik di rak
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -21918,7 +21918,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 612509264}
-  m_Text: "Mata"
+  m_Text: Mata
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1
@@ -56431,7 +56431,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1546764490}
-  m_Text: "Perisai"
+  m_Text: Perisai
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1
@@ -57430,11 +57430,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1584380830}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 8, y: 0, z: 72}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: -0.7071068}
+  m_LocalPosition: {x: 4.700001, y: 0, z: 71.899994}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1605506527}
   m_Father: {fileID: 717659232}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1584380832
@@ -57450,7 +57451,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.StageClue
   stage: {fileID: 88026091}
-  title: "Indeks arsip"
+  title: Indeks arsip
   text: 
   contextualHint: 1
 --- !u!1 &1592341719
@@ -57665,6 +57666,109 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1596912358}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &1605506526
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1584380831}
+    m_Modifications:
+    - target: {fileID: 351903913258827545, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_Name
+      value: IndexLectern
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 351903913258827545, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1605506529}
+  m_SourcePrefab: {fileID: 100100000, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+--- !u!4 &1605506527 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2012716229106900766, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+  m_PrefabInstance: {fileID: 1605506526}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1605506528 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 351903913258827545, guid: 40f3421916be2aa41a4251199440cd84, type: 3}
+  m_PrefabInstance: {fileID: 1605506526}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1605506529
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1605506528}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.89999986, y: 2.5472326, z: 0.8928296}
+  m_Center: {x: 0, y: 1.4151293, z: 0}
 --- !u!1 &1606093024
 GameObject:
   m_ObjectHideFlags: 0
@@ -60390,7 +60494,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1710727307}
-  m_Text: "Catatan - saksi, bukan petunjuk arah"
+  m_Text: Catatan - saksi, bukan petunjuk arah
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -62058,9 +62162,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: archive.hidden-stacks
-  action: "Tarik buku besar yang salah tempat"
+  action: Tarik buku besar yang salah tempat
   pulledMessage: 
-  completeMessage: "Di belakangmu, sebuah mekanisme berderit. Sebagian rak berayun terbuka pada engsel tersembunyi."
+  completeMessage: Di belakangmu, sebuah mekanisme berderit. Sebagian rak berayun terbuka pada engsel tersembunyi.
   partners: []
   opens:
   - {fileID: 460391795}
@@ -62069,7 +62173,7 @@ MonoBehaviour:
   handleOn: {x: -75, y: 0, z: 0}
   handleSlide: {x: 0, y: 0.12, z: -0.1}
   onlyFrom: {x: 0, y: 0, z: 0}
-  wrongSideMessage: "Palangnya ada di sisi lain."
+  wrongSideMessage: Palangnya ada di sisi lain.
   interactionRadius: 2.3
   cue: {fileID: 0}
   hideWhenDone:
@@ -67285,7 +67389,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1935652350}
-  m_Text: "Periksa: Indeks arsip"
+  m_Text: 'Periksa: Indeks arsip'
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -70038,7 +70142,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2053562182}
-  m_Text: "Memori Api"
+  m_Text: Memori Api
   m_OffsetZ: 0
   m_CharacterSize: 0.14
   m_LineSpacing: 1

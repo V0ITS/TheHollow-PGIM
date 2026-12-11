@@ -40,9 +40,9 @@ namespace TheHollowBelow.Stage
         public string Feedback { get; private set; }
         public bool FeedbackVisible => Time.unscaledTime < feedbackUntil;
         public string Revelation => "Segel kuno itu mengurung The Unremembered, yang sentuhannya menghapus nama dan kehidupan. The Last Warden menjaganya demi dunia di atas. Ethan adalah orang luar yang tidak terikat sumpah lama: Hollow tidak menimbang kata-katanya, tetapi apa yang telah ia lakukan." +
-            (player.GetComponent<PlayerMemory>().HasFlag("memory.archive.last-guardian") ? " Your recovered Last Guardian memory gives his long vigil a name." : "") +
-            (player.GetComponent<PlayerMemory>().HasAbility(EchoEnergy.CounterAbility) ? " The guardian's remembered stand helped you reach this place." : "") +
-            (player.GetComponent<PlayerMemory>().HasFlag("memory.heart.witness") ? " The erased inscription asked that a stranger choose freely." : "");
+            (player.GetComponent<PlayerMemory>().HasFlag("memory.archive.last-guardian") ? " Ingatan tentang Penjaga Terakhir yang kamu pulihkan memberi nama pada penjagaannya yang panjang." : "") +
+            (player.GetComponent<PlayerMemory>().HasAbility(EchoEnergy.CounterAbility) ? " Pertahanan sang penjaga yang kamu ingat telah membantumu sampai ke tempat ini." : "") +
+            (player.GetComponent<PlayerMemory>().HasFlag("memory.heart.witness") ? " Prasasti yang terkikis itu meminta agar seorang asing memilih dengan bebas." : "");
         private HollowEnding fated;
         // Sealed in at the Unremembered's fall from the deeds recorded by ResolveLedger; computed live after a restore.
         public HollowEnding DeterminedEnding => fated != HollowEnding.None ? fated : ResolveLedger.Determine(player.GetComponent<PlayerMemory>());

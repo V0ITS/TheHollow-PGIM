@@ -9,7 +9,7 @@ namespace TheHollowBelow.Save
         private float alpha = 1;
         private bool finishing;
         private GUIStyle style, small;
-        public void Begin(string title) { location = string.IsNullOrEmpty(title) ? "the Hollow" : title; alpha = 1; finishing = false; }
+        public void Begin(string title) { location = string.IsNullOrEmpty(title) ? "Hollow" : title; alpha = 1; finishing = false; }
         public void Finish() => finishing = true;
         private void Update()
         {

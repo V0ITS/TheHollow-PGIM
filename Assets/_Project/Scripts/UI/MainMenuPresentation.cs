@@ -19,6 +19,7 @@ namespace TheHollowBelow.UI
         public Light echoLight;
         public enum Page { Home, Controls, Settings, Credits, Quit, LoadGame, NewGame }
         public enum HomeItem { Continue, LoadGame, NewGame, Settings, Controls, Credits, Quit }
+        private static string QualityLabel(string q)=>q=="Low"?"Rendah":q=="Medium"?"Sedang":q=="High"?"Tinggi":q=="Very Low"?"Sangat Rendah":q=="Very High"?"Sangat Tinggi":q=="Ultra"?"Ultra":q;
         private static string MenuLabel(string id)=>id=="Settings"?"PENGATURAN":id=="Controls"?"KONTROL":id=="Credits"?"KREDIT":id=="Quit"?"KELUAR":id=="Home"?"BERANDA":id.ToUpperInvariant();
         public Page CurrentPage {get;private set;}
         public int Selection {get;private set;}
@@ -346,7 +347,7 @@ namespace TheHollowBelow.UI
             if(CurrentPage==Page.Controls){var cs=new GUIStyle(small){fontSize=16,wordWrap=false};var ck=new GUIStyle(cs){fontStyle=FontStyle.Bold};var cn=new GUIStyle(cs){wordWrap=true};DrawControls(new Rect(p.x+50,p.y+92,p.width-100,440),21,(rc,tx,key)=>Shadowed(rc,tx,tx==ControlNotes?cn:key?ck:cs,key?Gold:Parchment));Row(0,"KEMBALI");return;}
             if(CurrentPage==Page.Settings)
             {
-                var r=resolutions[resolution];string[] labels={"Volume utama: "+Mathf.RoundToInt(PresentationSettings.Master*100)+"%","Volume musik: "+Mathf.RoundToInt(PresentationSettings.Music*100)+"%","Volume efek / suasana: "+Mathf.RoundToInt(PresentationSettings.Sfx*100)+"%","Resolusi: "+r.x+" x "+r.y,"Mode layar: "+(fullscreen?"Layar penuh":"Jendela"),"Kualitas: "+QualitySettings.names[quality],"TERAPKAN TAMPILAN (konfirmasi 15 dtk)","KEMBALI"};
+                var r=resolutions[resolution];string[] labels={"Volume utama: "+Mathf.RoundToInt(PresentationSettings.Master*100)+"%","Volume musik: "+Mathf.RoundToInt(PresentationSettings.Music*100)+"%","Volume efek / suasana: "+Mathf.RoundToInt(PresentationSettings.Sfx*100)+"%","Resolusi: "+r.x+" x "+r.y,"Mode layar: "+(fullscreen?"Layar penuh":"Jendela"),"Kualitas: "+QualityLabel(QualitySettings.names[quality]),"TERAPKAN TAMPILAN (konfirmasi 15 dtk)","KEMBALI"};
                 for(int i=0;i<8;i++)Row(i,labels[i]);
                 Shadowed(new Rect(p.xMax-300,p.y+100,250,260),"Kiri / Kanan mengubah baris yang dipilih.\n\nMouse: pilih baris, lalu gunakan − / +.\n\nPengaturan audio disimpan otomatis. Perubahan tampilan perlu dikonfirmasi.",small,small.normal.textColor);
                 var button=new GUIStyle(body){alignment=TextAnchor.MiddleCenter,fontSize=26};
