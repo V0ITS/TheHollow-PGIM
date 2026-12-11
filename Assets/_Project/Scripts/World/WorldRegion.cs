@@ -132,10 +132,13 @@ namespace TheHollowBelow.World
             foreach(var pair in bosses)pair.Value.RestoreWorldDefeat(state.Get("boss." + pair.Key) != 0);
         }
         internal void PublishRestore() => restored?.Invoke();
-        public void ReviveFoes()
+        // Shrine rest: authored foes and dungeon residents rise again and can reward experience again; bosses stay down.
+        public void ReviveFoes(TheHollowBelow.RPG.PlayerRpg rpg = null)
         {
             foreach(var pair in actors)
-                if(pair.Value != null && pair.Value.IsDead && pair.Value.TryGetComponent<EnemyBrain>(out var brain))brain.RestoreWorldDefeat(false);
+                if(pair.Value != null && pair.Value.IsDead && pair.Value.TryGetComponent<EnemyBrain>(out var brain))
+                { brain.RestoreWorldDefeat(false); rpg?.ReleaseWorldReward(Id + "/" + pair.Key); }
+            foreach(var population in GetComponentsInChildren<DungeonPopulation>(true))population.ReviveResidents(Id, rpg);
         }
         internal void MarkUnloaded() { GameplayActive = false; Lifecycle = RegionLifecycle.Unloaded; }
     }

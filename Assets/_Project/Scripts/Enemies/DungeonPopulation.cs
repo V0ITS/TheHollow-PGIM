@@ -54,6 +54,18 @@ namespace TheHollowBelow.Enemies
             }
             SpawnedCount = 0; graceUntil = Time.time + 2;
         }
+        // Shrine rest: fallen residents rise (respawned when the player comes near) and reward experience again.
+        public void ReviveResidents(string regionId, TheHollowBelow.RPG.PlayerRpg rpg)
+        {
+            foreach(var r in residents)
+            {
+                bool dead = r.defeated || (r.actor != null && r.actor.Health.IsDead);
+                if(!dead)continue;
+                if(r.actor != null){Destroy(r.actor.gameObject);SpawnedCount = Mathf.Max(0, SpawnedCount - 1);}
+                r.actor = null; r.defeated = false; rpg?.ReleaseWorldReward(regionId + "/" + r.stableId);
+            }
+            graceUntil = Time.time + 2;
+        }
         public int SpawnedCount { get; private set; }
         public int AliveActiveCount { get { int n=0;foreach(var r in residents)if(r.actor!=null && r.actor.gameObject.activeSelf && !r.actor.Health.IsDead)n++;return n; } }
         public bool Ready => player != null;

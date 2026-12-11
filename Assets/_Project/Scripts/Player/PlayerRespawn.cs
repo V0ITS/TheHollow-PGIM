@@ -23,7 +23,8 @@ namespace TheHollowBelow.Player
             if (!health.IsDead) return false;
             // Rising after death always restores full health: a checkpoint crossed while nearly dead must not
             // trap the player in a respawn-at-1-HP loop (the snapshot HP still applies to shrine loads and retries).
-            if(world != null){ if(!world.Restart()) return false; health.RestoreCurrentHP(health.MaxHP); return true; }
+            // Like the legacy AfterRespawn, two seconds of grace keep a foe whose post is near the flame from striking at once.
+            if(world != null){ if(!world.Restart()) return false; health.RestoreCurrentHP(health.MaxHP); health.GrantInvulnerability(2); return true; }
             ResetToCheckpoint();
             return true;
         }

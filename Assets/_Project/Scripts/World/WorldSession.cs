@@ -119,6 +119,9 @@ namespace TheHollowBelow.World
                 health.DeferWorldNotifications(false); memory.DeferWorldNotifications(false);
                 body.enabled = wasEnabled; Restoring = false; publishingRestore = false; Time.timeScale = scale;
             }
+            // Every arrival at a checkpoint (death, retry, load, fast travel) gets two seconds of grace: foes are reset
+            // to their posts, and one posted near the flame must not strike before the player can act.
+            Player.GetComponent<Health>().GrantInvulnerability(2);
             Player.SuppressActionsThisFrame(); return true;
         }
         // ---- Persistent save bridge -------------------------------------------------------------
@@ -138,7 +141,7 @@ namespace TheHollowBelow.World
             // Like a refilled flask: resting restores healing potions up to the starting allotment.
             if(Player.TryGetComponent<TheHollowBelow.RPG.PlayerRpg>(out var rpg))rpg.RefillPotions();
             // The flame rekindles the Hollow too: fallen foes rise again (bosses stay down; their reward ids stay claimed).
-            foreach(var region in loaded.Values)region.ReviveFoes();
+            var rewards = Player.GetComponent<TheHollowBelow.RPG.PlayerRpg>(); foreach(var region in loaded.Values)region.ReviveFoes(rewards);
             return Commit(checkpoint, true);
         }
         // Fast travel: rebuild the committed save with another attuned shrine as its checkpoint and restore into it.

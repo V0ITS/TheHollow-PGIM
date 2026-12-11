@@ -118,6 +118,8 @@ namespace TheHollowBelow.RPG
             return AddExperience(amount);
         }
         // Lost Echoes: experience left where Ethan fell, reclaimable by touching the stain.
+        // A foe that rises again at a shrine rest may reward its experience again (bosses never rise).
+        public void ReleaseWorldReward(string stableId) { if (!string.IsNullOrEmpty(stableId)) worldRewards.Remove(stableId); }
         public int ForfeitExperience() { int lost = Experience; Experience = 0; return lost; }
         public bool Reclaim(int amount) => amount > 0 && AddExperience(amount);
         private bool AddExperience(int amount)
