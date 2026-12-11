@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3103a2882b2473419b68f4ffa206c2e, type: 3}
+  m_Name: Greatsword
+  m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Combat.WeaponStyleDefinition
+  presentation: 1
+  heavyName: Charged Cleave
+  basic:
+    multiplier: 2.2
+    windup: 0.34
+    active: 0.1
+    recovery: 0.396
+    cooldown: 0.876
+    range: 2.9
+    arc: 105
+  heavy:
+    multiplier: 3.4
+    windup: 0.637
+    active: 0.12
+    recovery: 0.576
+    cooldown: 4
+    range: 3.2
+    arc: 135
+  combo:
+  - name: Heavy Slash
+    strike:
+      multiplier: 2.2
+      windup: 0.34
+      active: 0.1
+      recovery: 0.396
+      cooldown: 0.876
+      range: 2.9
+      arc: 105
+    bufferOpen: 0.39
+    followupWindow: 0.38
+    blendDuration: 0.18
+    animation: 3
+    finisher: 0
+  - name: Cross Slash
+    strike:
+      multiplier: 2.2
+      windup: 0.34
+      active: 0.1
+      recovery: 0.396
+      cooldown: 0.876
+      range: 2.9
+      arc: 105
+    bufferOpen: 0.39
+    followupWindow: 0.38
+    blendDuration: 0.18
+    animation: 4
+    finisher: 0
+  - name: Overhead Slam
+    strike:
+      multiplier: 2.8
+      windup: 0.468
+      active: 0.12
+      recovery: 0.562
+      cooldown: 1.189
+      range: 2.9
+      arc: 105
+    bufferOpen: 0
+    followupWindow: 0
+    blendDuration: 0.2
+    animation: 5
+    finisher: 1
+  bladeScale: {x: 1.7, y: 1.4, z: 1.4}
