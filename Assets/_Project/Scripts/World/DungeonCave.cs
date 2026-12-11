@@ -413,7 +413,8 @@ namespace TheHollowBelow.World
                     if (alongX != (C.size.x > C.size.z)) continue;
                     if (alongX ? Mathf.Abs(A.center.z - C.center.z) > .3f : Mathf.Abs(A.center.x - C.center.x) > .3f) continue;
                     float gapStart = alongX ? A.max.x : A.max.z, gapEnd = alongX ? C.min.x : C.min.z, gap = gapEnd - gapStart;
-                    if (gap < .4f || gap > 4.6f) continue;
+                    // Only doorway-wide gaps get a lintel: over a narrow slit the slab read as a dark block hanging in the air.
+                    if (gap < 1.6f || gap > 4.6f) continue;
                     if (walls.Any(w => w != A && w != C && (alongX ? (w.center.x > gapStart && w.center.x < gapEnd && Mathf.Abs(w.center.z - A.center.z) < .6f)
                                                                   : (w.center.z > gapStart && w.center.z < gapEnd && Mathf.Abs(w.center.x - A.center.x) < .6f)))) continue;
                     float floor = Mathf.Max(A.min.y, C.min.y), y = floor + 3.1f;

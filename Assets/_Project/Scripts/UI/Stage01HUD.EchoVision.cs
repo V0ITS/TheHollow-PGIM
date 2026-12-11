@@ -18,6 +18,8 @@ namespace TheHollowBelow.UI
             MemoryEchoPresence.OnRecovered += (echo, at) => { if (this != null) { visionEcho = echo; visionAt = Time.unscaledTime; OneShot("heal", .25f, .7f); } };
         }
 
+        // While the vision card is up it owns the upper screen; the separate journal strip waits so the two never overlap.
+        private bool EchoVisionActive => visionEcho != null && Time.unscaledTime - visionAt <= 6.5f;
         private void DrawEchoVision(float w, float h)
         {
             HookVision();
@@ -35,6 +37,7 @@ namespace TheHollowBelow.UI
             float boon = Mathf.Clamp01((t - 1.6f) * 2) * a;
             string gain = "Echo Boon  ·  Vitality +" + TheHollowBelow.RPG.PlayerRpg.EchoHealth + (memory.Count % 2 == 0 ? "   ·   Strength +1" : "");
             K.Shadowed(new Rect(0, y + 162, w, 24), gain, K.Style(K.DisplayBold, 15, K.Ember, TextAnchor.MiddleCenter, false), new Color(K.Ember.r, K.Ember.g, K.Ember.b, boon));
+            K.Shadowed(new Rect(0, y + 188, w, 22), "Journal updated", K.Style(K.Italic, 17, K.Bone, TextAnchor.MiddleCenter, false), new Color(.85f, .88f, .92f, boon * .85f));
         }
     }
 }

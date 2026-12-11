@@ -131,7 +131,7 @@ namespace TheHollowBelow.UI
                 K.Draw(new Rect(r.x + 88, r.center.y - 13, 26, 26), Art("level_up"), lu); K.Draw(new Rect(r.xMax - 114, r.center.y - 13, 26, 26), Art("level_up"), lu);
                 K.Shadowed(r, "LEVEL " + rpg.Level + " ATTAINED", K.Style(K.DisplayBold, 26, K.Ember, TextAnchor.MiddleCenter, false), new Color(K.Ember.r * 1.15f, K.Ember.g * 1.15f, K.Ember.b * 1.1f, a));
             }
-            if (Time.time < memoryNoticeUntil && !IsPaused && !InventoryOpen && !health.IsDead)
+            if (Time.time < memoryNoticeUntil && !IsPaused && !InventoryOpen && !health.IsDead && !EchoVisionActive)
             {
                 var r = new Rect(w / 2 - 280, 190, 560, 46); K.TextStrip(r, 1);
                 K.Shadowed(r, "Journal updated  —  " + memoryNotice, K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), K.Bone);

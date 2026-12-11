@@ -168,7 +168,7 @@ namespace TheHollowBelow.World
             foreach (var (p, n) in shell.WallFaces)
             {
                 if (placed >= 22) break;
-                if (existing.Any(e => (e - p).sqrMagnitude < 42f)) continue;
+                if (existing.Any(e => (e - p).sqrMagnitude < 42f) || !SconceClear(p + n * .18f)) continue;
                 Sconce(holder, p + n * .18f, n, mat); existing.Add(p); placed++;
             }
             foreach (var f in floors.OrderByDescending(f => f.bounds.size.x * f.bounds.size.z))
@@ -182,12 +182,19 @@ namespace TheHollowBelow.World
                     {
                         if (!Physics.Raycast(p, d, out var wall, 2.2f, ~0, QueryTriggerInteraction.Ignore) || Mathf.Abs(wall.normal.y) > .2f) continue;
                         var pos = wall.point + wall.normal * .18f;
+                        if (wall.collider.bounds.size.y < 2.5f || !SconceClear(pos)) continue;
                         Sconce(holder, pos, wall.normal, mat);
                         existing.Add(pos); placed++; break;
                     }
                 }
             }
         }
+
+        // A sconce belongs on bare wall: nothing solid around the bracket (a bookcase front, a pillar) and nothing
+        // just beneath it (the top of a low parapet or of furniture), which made torches look stuck onto props.
+        private static bool SconceClear(Vector3 pos) =>
+            !Physics.CheckSphere(pos, .3f, ~0, QueryTriggerInteraction.Ignore) &&
+            !Physics.Raycast(pos, Vector3.down, 1.9f, ~0, QueryTriggerInteraction.Ignore);
 
         private static void Sconce(Transform holder, Vector3 pos, Vector3 normal, Material embers)
         {

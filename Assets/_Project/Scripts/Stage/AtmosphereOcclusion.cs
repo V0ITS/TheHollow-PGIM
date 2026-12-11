@@ -11,8 +11,7 @@ namespace TheHollowBelow.Stage
         private bool[] originals;
         private Camera view;
         private Transform player;
-        private Health[] actors;
-        private float nextTick,nextActors;
+        private float nextTick;
         private void Awake()
         {
             originals=new bool[candidates.Length];
@@ -26,28 +25,18 @@ namespace TheHollowBelow.Stage
             if(view==null)view=Camera.main;
             if(player==null){var p=FindAnyObjectByType<PlayerCombat>();if(p!=null)player=p.transform;}
             if(view==null||player==null){Restore();return;}
-            if(actors==null||Time.time>=nextActors){actors=FindObjectsByType<Health>();nextActors=Time.time+.5f;}
+            // Decor and pillars stay visible even when they stand between the camera and an actor: popping them out
+            // of existence read as a bug in playtests. Only geometry the camera has actually entered is cut away,
+            // so the view never shows the inside of a mesh; the camera spring arm keeps the player in sight.
+            Vector3 eye=view.transform.position;
             for(int i=0;i<candidates.Length;i++)
             {
                 var r=candidates[i];if(r==null)continue;
-                bool hide=false;
-                if((r.bounds.center-player.position).sqrMagnitude<400)
-                    foreach(var actor in actors)
-                    {
-                         if(actor==null||actor.IsDead||!actor.gameObject.activeInHierarchy||(actor.transform.position-player.position).sqrMagnitude>144)continue;
-                         var screen=view.WorldToViewportPoint(actor.transform.position+Vector3.up*.9f);
-                         if(screen.z<=0||screen.x<-.05f||screen.x>1.05f||screen.y<-.05f||screen.y>1.05f)continue;
-                         if(Blocks(r.bounds,actor.transform.position+Vector3.up*.9f)){hide=true;break;}
-                    }
-                r.forceRenderingOff=originals[i]||hide;
+                var b=r.bounds;b.Expand(.25f);
+                // Large pieces (arches, wall runs) have loose bounds; the camera standing inside them is not inside the mesh.
+                bool inside=b.size.x<6&&b.size.z<6&&b.Contains(eye);
+                r.forceRenderingOff=originals[i]||inside;
             }
-        }
-        private bool Blocks(Bounds bounds,Vector3 target)
-        {
-            Vector3 delta=target-view.transform.position;float distance=delta.magnitude;
-            // Expand the visibility channel slightly to protect shoulders and attack windups.
-            bounds.Expand(.35f);
-            return bounds.IntersectRay(new Ray(view.transform.position,delta.normalized),out float hit)&&hit<distance-.4f;
         }
         public void Restore(){if(originals==null)return;for(int i=0;i<candidates.Length;i++)if(candidates[i]!=null)candidates[i].forceRenderingOff=originals[i];}
         private void OnDisable()=>Restore();

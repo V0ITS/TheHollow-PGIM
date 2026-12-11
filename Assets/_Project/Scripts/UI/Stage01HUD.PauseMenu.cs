@@ -324,7 +324,10 @@ namespace TheHollowBelow.UI
         {
             if (!SaveSystem.NoticeVisible) return;
             var old = GUI.color; float a = SaveSystem.NoticeFade;
-            var rect = new Rect((w - 620) / 2, 138, 620, 78);
+            // The body wraps onto as many lines as it needs; the panel grows with it instead of clipping the text.
+            var body = new GUIStyle(smallStyle) { wordWrap = true }; body.normal.textColor = new Color(.9f, .87f, .8f, a);
+            float bodyH = Mathf.Max(30, body.CalcHeight(new GUIContent(SaveSystem.NoticeBody), 620 - 100));
+            var rect = new Rect((w - 620) / 2, 138, 620, 48 + bodyH);
             GUI.color = new Color(1, 1, 1, a);
             Fill(rect, new Color(0, 0, 0, .7f * a));
             Color accent = SaveSystem.NoticeSuccess ? Ember : new Color(.75f, .35f, .3f);
@@ -335,8 +338,7 @@ namespace TheHollowBelow.UI
             GUI.color = new Color(1, .95f, .82f, a); GUI.DrawTexture(new Rect(rect.x + 28, rect.center.y - 14, 28, 28), Art(glyph), ScaleMode.ScaleToFit); GUI.color = new Color(1, 1, 1, a);
             var heading = new GUIStyle(headingStyle) { fontSize = 19 }; heading.normal.textColor = new Color(accent.r, accent.g, accent.b, a);
             GUI.Label(new Rect(rect.x + 82, rect.y + 12, rect.width - 100, 26), SaveSystem.NoticeTitle, heading);
-            var body = new GUIStyle(smallStyle); body.normal.textColor = new Color(.9f, .87f, .8f, a);
-            GUI.Label(new Rect(rect.x + 82, rect.y + 40, rect.width - 100, 34), SaveSystem.NoticeBody, body);
+            GUI.Label(new Rect(rect.x + 82, rect.y + 40, rect.width - 100, bodyH), SaveSystem.NoticeBody, body);
             GUI.color = old;
         }
     }
