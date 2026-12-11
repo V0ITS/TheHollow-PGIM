@@ -51,11 +51,11 @@ namespace TheHollowBelow.World
             {
                 bool restored=Session.ApplySave(pendingSave,out string error);
                 SaveSystem.Restoring=false;Time.timeScale=1;GetComponent<SaveRestoreVeil>()?.Finish();
-                if(restored)SaveSystem.Notify("JOURNEY RESTORED","Slot "+(SaveSystem.ActiveSlot+1)+"  ·  "+pendingSave.locationTitle+" — "+pendingSave.checkpointLabel,true);
-                else SaveSystem.Notify("SAVE COULD NOT BE RESTORED",error+" A new journey has begun instead.",false,6);
+                if(restored)SaveSystem.Notify("PERJALANAN DIPULIHKAN","Slot "+(SaveSystem.ActiveSlot+1)+"  ·  "+pendingSave.locationTitle+" — "+pendingSave.checkpointLabel,true);
+                else SaveSystem.Notify("DATA SIMPAN TIDAK DAPAT DIPULIHKAN",error+" Perjalanan baru dimulai sebagai gantinya.",false,6);
             }
             else if(newJourney&&SaveSystem.Write(SaveSystem.ActiveSlot,Session.CaptureSave(),out _))
-                SaveSystem.Notify("NEW JOURNEY","Slot "+(SaveSystem.ActiveSlot+1)+" created. Rest at Ember Shrines to save your progress.",true,5);
+                SaveSystem.Notify("PERJALANAN BARU","Slot "+(SaveSystem.ActiveSlot+1)+" dibuat. Beristirahatlah di Ember Shrine untuk menyimpan progres.",true,5);
         }
         private void Record(int i,float start){LoadMilliseconds[i]=(Time.realtimeSinceStartup-start)*1000;AllocatedAfterLoad[i]=UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong();}
         private IEnumerator Load(string path)

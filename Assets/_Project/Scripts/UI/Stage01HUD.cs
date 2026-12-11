@@ -22,10 +22,11 @@ namespace TheHollowBelow.UI
         private int selectedEcho;
         private Vector2 journalScroll;
         public bool JournalOpen { get; private set; }
-        private const string ForgottenPromise = "\n\nThe Forgotten Promise — Ethan, after the Warden\nHe kept the darkness below. I can understand the fear behind his vigil without surrendering my choice to it. Protecting the world need not mean choosing for everyone who follows.";
+        private const string ForgottenPromise = "\n\nJanji yang Terlupakan — Ethan, setelah sang Warden\nIa menahan kegelapan di bawah. Aku bisa memahami ketakutan di balik penjagaannya tanpa menyerahkan pilihanku kepadanya. Melindungi dunia tidak harus berarti memilihkan jalan bagi semua orang yang datang sesudahnya.";
         private MemoryEchoDefinition journalEcho;
         private bool journalAftermath;
         private string journalText;
+        private static string CategoryLabel(EchoCategory c) => c == EchoCategory.Ability ? "Echo Kemampuan" : c == EchoCategory.Puzzle ? "Echo Teka-teki" : c == EchoCategory.Story ? "Echo Cerita" : "Echo Kisah";
         public string JournalText
         {
             get
@@ -35,11 +36,12 @@ namespace TheHollowBelow.UI
                 if (journalText != null && journalEcho == echo && journalAftermath == aftermath) return journalText;
                 journalEcho = echo; journalAftermath = aftermath;
                 // Definitions are immutable authored content during play; derive context from restored authority.
-                return journalText = echo == null ? "No memories recovered yet." : echo.DisplayName + "\n" + echo.Category + " Echo | " + echo.Source +
+                return journalText = echo == null ? "Belum ada memori yang dipulihkan." : echo.DisplayName + "\n" + CategoryLabel(echo.Category) + " | " + echo.Source +
+                    (string.IsNullOrWhiteSpace(echo.CharacterValue) ? "" : "\n\nNILAI KARAKTER: " + echo.CharacterValue.ToUpperInvariant() + "\nPelajaran: " + echo.Lesson) +
                     "\n\n" + echo.Description + "\n\n" + echo.Lore +
-                    (string.IsNullOrWhiteSpace(echo.Reflection) ? "" : "\n\nEthan's reflection\n" + echo.Reflection) +
+                    (string.IsNullOrWhiteSpace(echo.Reflection) ? "" : "\n\nRenungan Ethan\n" + echo.Reflection) +
                     (aftermath ? ForgottenPromise : "") +
-                    (string.IsNullOrWhiteSpace(echo.AbilityUnlockId) ? "" : "\n\nUnlocked: " + echo.AbilityUnlockId);
+                    (string.IsNullOrWhiteSpace(echo.AbilityUnlockId) ? "" : "\n\nTerbuka: " + echo.AbilityUnlockId);
             }
         }
         private int selectedSlot;
@@ -151,7 +153,7 @@ namespace TheHollowBelow.UI
             GUI.Box(new Rect(12, 12, 440, 142), Status.Title);
             GUI.Label(new Rect(24, 38, 420, 24), $"Ethan HP: {health.CurrentHP}/{health.MaxHP} | {(rpg != null ? rpg.EquippedWeapon?.DisplayName : "Rusty Sword")}");
             GUI.Label(new Rect(24, 64, 420, 24), $"{player.HeavyName}: {player.SpecialRemaining:F1}s | Dodge: {player.DodgeRemaining:F1}s | Parry: {player.GetComponent<ParrySystem>().CooldownRemaining:F1}s");
-            GUI.Label(new Rect(24, 90, 420, 24), "Objective: " + Status.ObjectiveText);
+            GUI.Label(new Rect(24, 90, 420, 24), "Tujuan: " + Status.ObjectiveText);
             GUI.Label(new Rect(24, 116, 420, 24), Status.ProgressText);
             if (Status.FeedbackVisible) GUI.Box(new Rect(12, height - 144, width - 24, 76), Status.Feedback, new GUIStyle(GUI.skin.box) { wordWrap = true });
             if (!IsPaused && !health.IsDead && (worldMode || !Status.IsComplete) && interaction.Current != null)
@@ -169,7 +171,7 @@ namespace TheHollowBelow.UI
             {
                 float x = (width-680)/2, y = (height-340)/2;
                 var wrap = new GUIStyle(GUI.skin.label) { wordWrap = true };
-                GUI.Box(new Rect(x,y,680,340),endingStage.IsComplete ? "JOURNEY COMPLETE — " + Stage05Progress.EndingTitle(endingStage.Ending) : "FINAL CHOICE — " + Stage05Progress.EndingTitle(endingStage.PendingEnding));
+                GUI.Box(new Rect(x,y,680,340),endingStage.IsComplete ? "PERJALANAN SELESAI — " + Stage05Progress.EndingTitle(endingStage.Ending) : "PILIHAN TERAKHIR — " + Stage05Progress.EndingTitle(endingStage.PendingEnding));
                 GUI.Label(new Rect(x+20,y+36,640,110),endingStage.Revelation,wrap);
                 GUI.Label(new Rect(x+20,y+150,640,100),endingStage.IsComplete ? endingStage.EndingText : Stage05Progress.Consequence(endingStage.PendingEnding),wrap);
                 if (endingStage.IsComplete)
@@ -183,19 +185,19 @@ namespace TheHollowBelow.UI
             else if ((!worldMode && Status.IsComplete) || IsPaused || health.IsDead)
             {
                 float x = (width - 460) / 2, y = (height - 200) / 2;
-                GUI.Box(new Rect(x, y, 460, 200), !worldMode && Status.IsComplete ? Status.Title + " CLEARED" : health.IsDead ? "GAME OVER" : "PAUSED");
+                GUI.Box(new Rect(x, y, 460, 200), !worldMode && Status.IsComplete ? Status.Title + " TUNTAS" : health.IsDead ? "PERMAINAN BERAKHIR" : "JEDA");
                 if (!worldMode && Status.IsComplete)
                 {
-                    GUI.Label(new Rect(x + 20, y + 40, 420, 28), "The path ahead leads deeper into the Hollow.");
+                    GUI.Label(new Rect(x + 20, y + 40, 420, 28), "Jalan di depan mengarah lebih dalam ke Hollow.");
                     if (GUI.Button(new Rect(x + 20, y + 85, 420, 36), "Restart Stage — Enter / Cross")) Restart();
                     if (StageTravel.NextTitle(Status) != null && GUI.Button(new Rect(x + 20, y + 132, 420, 36),
-                        StageTravel.IsLoading ? "Loading..." : "Continue to " + StageTravel.NextTitle(Status) + " — E / Square")) StageTravel.TryContinue(Status);
+                        StageTravel.IsLoading ? "Memuat..." : "Lanjut ke " + StageTravel.NextTitle(Status) + " — E / Square")) StageTravel.TryContinue(Status);
                 }
                 else
                 {
                     if (GUI.Button(new Rect(x + 20, y + 45, 420, 36), health.IsDead ? "Respawn — Enter / Cross" : "Resume — Escape / Options / Circle"))
                     { if (health.IsDead) Respawn(); else SetPaused(false); }
-                    if (!health.IsDead && GUI.Button(new Rect(x + 20, y + 100, 420, 36), "Restart Stage")) Restart();
+                    if (!health.IsDead && GUI.Button(new Rect(x + 20, y + 100, 420, 36), "Ulangi tahap")) Restart();
                 }
             }
             var encounter = stage is Stage04Progress sanctum ? sanctum.Boss : stage is Stage05Progress heart ? heart.Boss : null;
@@ -218,8 +220,8 @@ namespace TheHollowBelow.UI
             for (int i = 0; i < rpg.Inventory.Capacity; i++)
             {
                 var slot = rpg.Inventory[i];
-                string label = slot.Item == null ? "Empty" : slot.Item.DisplayName + " x" + slot.Quantity;
-                if (i == rpg.Inventory.EquippedSlot) label += " [Equipped]";
+                string label = slot.Item == null ? "Kosong" : slot.Item.DisplayName + " x" + slot.Quantity;
+                if (i == rpg.Inventory.EquippedSlot) label += " [Dipakai]";
                 if (i == selectedSlot) label = "> " + label;
                 if (GUI.Button(new Rect(x + 16, y + 30 + i * 28, 468, 26), label)) selectedSlot = i;
             }

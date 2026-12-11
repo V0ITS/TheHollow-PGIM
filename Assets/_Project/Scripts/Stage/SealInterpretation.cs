@@ -18,14 +18,14 @@ namespace TheHollowBelow.Stage
         public bool Solved => Progress == (IsFinal ? 3 : 1);
         public bool CanRead => !Status.IsComplete && !(stage is Stage05Progress final && final.ChoicePending);
         public string Clue => IsFinal
-            ? "A restoration, not a choice of ending: the watch must be lit before the barrier can be renewed. Names can be recorded only once sheltered. Read the three role plates; each role is used once."
-            : "The oath reads: 'Not jailers of the innocent, we stand between the Hollow and the world above.' Which emblem represents that duty? Read the three role plates. This optional reading does not open the arena.";
+            ? "Ini pemulihan, bukan pilihan akhir: jaga harus dinyalakan sebelum penghalang bisa diperbarui. Nama hanya bisa dicatat setelah terlindungi. Baca ketiga lempeng peran; tiap peran dipakai satu kali."
+            : "Sumpah itu berbunyi: 'Kami bukan sipir bagi yang tak bersalah; kami berdiri di antara Hollow dan dunia di atas.' Lambang mana yang mewakili tugas itu? Baca ketiga lempeng peran. Bacaan opsional ini tidak membuka arena.";
         public string Hint => FailedAttempts < 2 ? Clue : IsFinal
-            ? "Optional hint: this is a restoration procedure, not the Archive's history. The watch enables protection; protection enables remembrance. Match roles to symbols."
-            : "Optional hint: consider the oath's purpose. Choose protection of the world, not the record or the keeper himself.";
+            ? "Petunjuk opsional: ini prosedur pemulihan, bukan sejarah Archive. Jaga memungkinkan perlindungan; perlindungan memungkinkan ingatan. Cocokkan peran dengan simbolnya."
+            : "Petunjuk opsional: pikirkan tujuan sumpah itu. Pilih perlindungan dunia, bukan catatan atau sang penjaga sendiri.";
         private void OnEnable() { Status.OnRestarting += ResetReading; Refresh(); }
         private void OnDisable() { if (stage != null) Status.OnRestarting -= ResetReading; }
-        public void Inspect() { if (CanRead) Status.Notify(Solved ? "The inscription is restored. " + Clue : Hint, 20); }
+        public void Inspect() { if (CanRead) Status.Notify(Solved ? "Prasasti telah dipulihkan. " + Clue : Hint, 20); }
         public bool Select(ArchiveSymbol symbol)
         {
             var player = Status.Player;
@@ -36,16 +36,16 @@ namespace TheHollowBelow.Stage
             if (symbol != expected)
             {
                 Progress = 0; FailedAttempts++;
-                Status.Notify("The reading contradicts the inscription. All marks reset; no health, items or ending choices lost." +
-                    (FailedAttempts >= 2 ? " Inspect the inscription for an optional hint." : " Compare the role plates."), 12);
+                Status.Notify("Tafsiranmu bertentangan dengan prasasti. Semua tanda diatur ulang; nyawa, item, dan pilihan akhir tidak hilang." +
+                    (FailedAttempts >= 2 ? " Periksa prasasti untuk petunjuk opsional." : " Bandingkan lempeng-lempeng peran."), 12);
             }
             else
             {
                 Progress++;
                 Status.Notify(Solved ? (IsFinal
-                    ? "The restored inscription glows: a keeper sustains the barrier so names endure. Understanding the mechanism does not decide its fate. Both choices remain yours."
-                    : "The oath relief glows: the guardians protected the world, not a prison within. The arena remains open; approach when ready.")
-                    : "The mark holds (" + Progress + "/3). Consider which role can now follow.", 16);
+                    ? "Prasasti yang pulih bercahaya: seorang penjaga menopang penghalang agar nama-nama tetap bertahan. Memahami cara kerjanya tidak menentukan nasibnya. Kedua pilihan tetap milikmu."
+                    : "Relief sumpah itu bercahaya: para penjaga melindungi dunia, bukan menjaga penjara di dalamnya. Arena tetap terbuka; dekati saat kamu siap.")
+                    : "Tanda itu bertahan (" + Progress + "/3). Pikirkan peran mana yang bisa menyusul.", 16);
             }
             Refresh(); return true;
         }

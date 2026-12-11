@@ -28,16 +28,16 @@ namespace TheHollowBelow.Stage
         public int PuzzleProgress { get; private set; }
         public bool PuzzleSolved { get; private set; }
         public int FailedAttempts { get; private set; }
-        public string ContextHint => FailedAttempts < 2 ? "Three events, not three locations. Recover the fragments and compare what happened before and after each event in the Journal." :
-            "Optional hint: the record belongs between the protection of the world and the keeper's final watch. Match each event to its symbol.";
+        public string ContextHint => FailedAttempts < 2 ? "Tiga peristiwa, bukan tiga lokasi. Pulihkan fragmennya dan bandingkan apa yang terjadi sebelum dan sesudah tiap peristiwa di Jurnal." :
+            "Petunjuk opsional: catatan itu berada di antara perlindungan dunia dan jaga terakhir sang penjaga. Cocokkan tiap peristiwa dengan simbolnya.";
         public int CompletionCount { get; private set; }
         public bool IsComplete => CompletionCount > 0;
-        public string ObjectiveText => IsComplete ? "Proceed toward the Broken Sanctum" : PuzzleSolved ? "Enter the Sealed Archive exit" :
-            FragmentCount == 3 ? (PuzzleProgress > 0 ? "Restore the archive seal" : "Discover the sequence in your Journal") : explored ? "Recover the three memory fragments" : "Explore the Forgotten Archive";
-        public string ProgressText => $"Fragments: {FragmentCount}/3 | Symbols: {PuzzleProgress}/{puzzle.Length}";
+        public string ObjectiveText => IsComplete ? "Lanjutkan ke Broken Sanctum" : PuzzleSolved ? "Masuki pintu keluar Sealed Archive" :
+            FragmentCount == 3 ? (PuzzleProgress > 0 ? "Pulihkan segel arsip" : "Temukan urutannya di Jurnal") : explored ? "Pulihkan tiga fragmen memori" : "Jelajahi Forgotten Archive";
+        public string ProgressText => $"Fragmen: {FragmentCount}/3 | Simbol: {PuzzleProgress}/{puzzle.Length}";
         public string Feedback { get; private set; }
         public bool FeedbackVisible => Time.unscaledTime < feedbackUntil;
-        public const string Revelation = "This dungeon contains The Unremembered; it was built to prevent its escape.\nThe Last Warden remains to protect the final seal.";
+        public const string Revelation = "Dungeon ini mengurung The Unremembered; ia dibangun agar makhluk itu tidak lolos.\nThe Last Warden tetap tinggal untuk melindungi segel terakhir.";
         public event Action OnRestarting;
         public event Action OnPuzzleChanged;
         public bool CanProgress => (worldRegion != null ? worldRegion.CanPlay : entry != null) && Time.timeScale > 0 && !health.IsDead && !IsComplete;
@@ -51,7 +51,7 @@ namespace TheHollowBelow.Stage
             var incoming = StageTravel.Consume(); if (incoming != null) incoming.Restore(player);
             entry = new PlayerStageSnapshot(player); Time.timeScale = 1;
             respawn.SetCheckpoint(startingCheckpoint); AfterRespawn();
-            Notify("An archive of forgotten lives. Recover its three memories; their symbols will restore the seal.", 9);
+            Notify("Arsip kehidupan yang terlupakan. Pulihkan tiga memorinya; simbol-simbolnya akan memulihkan segel.", 9);
         }
         public void Notify(string message, float seconds = 4) { Feedback = message; feedbackUntil = Time.unscaledTime + seconds; }
         public void EnterArchive() { if (CanProgress) explored = true; }
@@ -61,15 +61,15 @@ namespace TheHollowBelow.Stage
         {
             if (!CanProgress || player.State != CombatState.Normal || PuzzleSolved || !Enum.IsDefined(typeof(ArchiveSymbol), symbol) || lastSymbolFrame == Time.frameCount) return false;
             lastSymbolFrame = Time.frameCount;
-            if (FragmentCount != 3) { Notify($"The seal is incomplete. Recover all three memories ({FragmentCount}/3)."); return false; }
+            if (FragmentCount != 3) { Notify($"Segel belum lengkap. Pulihkan ketiga memori ({FragmentCount}/3)."); return false; }
             if (puzzle.Step(PuzzleProgress) != symbol)
-            { PuzzleProgress = 0; FailedAttempts++; Notify("Wrong order: the accounts contradict one another. All symbols fade (0/3); your fragments remain." +
-                (FailedAttempts >= 2 ? " Inspect the archive index for a hint." : " Compare before/after in the Journal."), 9); }
+            { PuzzleProgress = 0; FailedAttempts++; Notify("Urutan salah: kesaksiannya saling bertentangan. Semua simbol memudar (0/3); fragmenmu tetap aman." +
+                (FailedAttempts >= 2 ? " Periksa indeks arsip untuk petunjuk." : " Bandingkan sebelum/sesudah di Jurnal."), 9); }
             else
             {
                 PuzzleProgress++;
                 if (PuzzleProgress == puzzle.Length) { PuzzleSolved = true; gate.Open(); Notify(Revelation, 20); }
-                else Notify($"{symbol} restored — {PuzzleProgress}/{puzzle.Length}.");
+                else Notify($"{symbol.Label()} dipulihkan — {PuzzleProgress}/{puzzle.Length}.");
             }
             OnPuzzleChanged?.Invoke(); return true;
         }
@@ -87,7 +87,7 @@ namespace TheHollowBelow.Stage
             Time.timeScale = 1; restarting = true; OnRestarting?.Invoke();
             PuzzleProgress = CompletionCount = FailedAttempts = 0; PuzzleSolved = explored = false; lastSymbolFrame = -1;
             gate.ResetGate(); respawn.SetCheckpoint(startingCheckpoint); respawn.ResetToCheckpoint(); entry.Restore(player);
-            AfterRespawn(); restarting = false; OnPuzzleChanged?.Invoke(); Notify("Forgotten Archive restarted from your arrival loadout.");
+            AfterRespawn(); restarting = false; OnPuzzleChanged?.Invoke(); Notify("Forgotten Archive diulang dengan perlengkapan saat kamu tiba.");
         }
     }
 }

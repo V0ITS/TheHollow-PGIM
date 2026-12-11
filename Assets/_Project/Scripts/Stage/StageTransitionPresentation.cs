@@ -12,8 +12,8 @@ namespace TheHollowBelow.Stage
         private string title;
         private bool arrived;
         public float Opacity=>alpha;
-        private string heading="Descending to ";
-        public static void Begin(AsyncOperation load,string nextTitle)=>Begin(load,nextTitle,"Descending to ");
+        private string heading="Turun ke ";
+        public static void Begin(AsyncOperation load,string nextTitle)=>Begin(load,nextTitle,"Turun ke ");
         public static void Begin(AsyncOperation load,string nextTitle,string heading)
         {
             var view=new GameObject("StageTransitionPresentation").AddComponent<StageTransitionPresentation>();
@@ -39,7 +39,7 @@ namespace TheHollowBelow.Stage
             var style=new GUIStyle(GUI.skin.label){alignment=TextAnchor.MiddleCenter,fontSize=Mathf.Max(18,Screen.height/36)};
             GUI.Label(new Rect(0,Screen.height*.48f,Screen.width,60),heading+title,style);
             int dots=1+(int)(Time.unscaledTime*3)%3;
-            GUI.Label(new Rect(0,Screen.height*.58f,Screen.width,45),arrived?"The path continues":"Following the old passage"+new string('.',dots),style);
+            GUI.Label(new Rect(0,Screen.height*.58f,Screen.width,45),arrived?"Jalan berlanjut":"Menyusuri lorong tua"+new string('.',dots),style);
             GUI.color=color;GUI.matrix=matrix;GUI.depth=depth;
         }
         private void OnDestroy()

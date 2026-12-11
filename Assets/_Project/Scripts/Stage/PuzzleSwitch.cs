@@ -13,7 +13,7 @@ namespace TheHollowBelow.Stage
     public sealed class PuzzleSwitch : StageInteractable
     {
         [SerializeField] private string stateKey;
-        [SerializeField] private string action = "Pull the chain";
+        [SerializeField] private string action = "Tarik rantainya";
         [SerializeField, TextArea] private string pulledMessage;
         [SerializeField, TextArea] private string completeMessage;
         [SerializeField] private PuzzleSwitch[] partners = new PuzzleSwitch[0];
@@ -23,7 +23,7 @@ namespace TheHollowBelow.Stage
         [SerializeField] private Vector3 handleSlide;
         // Optional one-way rule: the player must stand on the side this (world) direction points to.
         [SerializeField] private Vector3 onlyFrom;
-        [SerializeField] private string wrongSideMessage = "The bar is on the other side.";
+        [SerializeField] private string wrongSideMessage = "Palangnya ada di sisi lain.";
         [SerializeField, Min(.5f)] private float interactionRadius = 2.3f;
         [SerializeField] private Light cue;
         // Hints that only make sense while the mechanism is unsolved ("barred", "two chains") hide once it is.

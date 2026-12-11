@@ -54,8 +54,8 @@ namespace TheHollowBelow.UI
             }
             if (i >= destinations.Count) { shrineTravel = false; shrineIndex = 0; return; }
             var d = destinations[i]; ShrineMenuOpen = false; menuShrine = null; Time.timeScale = 1;
-            if (WorldSession.Instance.TravelTo(d.region, d.checkpoint, out string error)) SaveSystem.Notify("THE FLAME CARRIES YOU", d.title, true, 4);
-            else SaveSystem.Notify("TRAVEL FAILED", error, false, 4);
+            if (WorldSession.Instance.TravelTo(d.region, d.checkpoint, out string error)) SaveSystem.Notify("API MEMBAWAMU", d.title, true, 4);
+            else SaveSystem.Notify("PERJALANAN GAGAL", error, false, 4);
         }
 
         private void DrawShrineMenu(float w, float h)
@@ -72,10 +72,10 @@ namespace TheHollowBelow.UI
             var labels = new List<string>();
             if (!shrineTravel)
             {
-                labels.Add(destinations.Count > 0 ? "Travel to another shrine" : "Travel  (no other shrine attuned yet)");
-                labels.Add("Rise and continue");
+                labels.Add(destinations.Count > 0 ? "Pindah ke shrine lain" : "Pindah  (belum ada shrine lain yang tersambung)");
+                labels.Add("Bangkit dan lanjutkan");
             }
-            else { foreach (var d in destinations) labels.Add(d.title); labels.Add("Back"); }
+            else { foreach (var d in destinations) labels.Add(d.title); labels.Add("Kembali"); }
             var style = K.Style(K.TextBold, 22, K.Bone, TextAnchor.MiddleCenter, false);
             for (int i = 0; i < labels.Count; i++)
             {
@@ -85,7 +85,7 @@ namespace TheHollowBelow.UI
                 K.Shadowed(r, labels[i], style, sel ? K.Bone : new Color(.7f, .66f, .6f, .8f));
                 if (GUI.Button(r, GUIContent.none, GUIStyle.none)) ChooseShrineOption(i);
             }
-            string foot = "Health and potions restored  ·  fallen foes have risen  ·  " + ShrineNetwork.Count + " shrine" + (ShrineNetwork.Count == 1 ? "" : "s") + " attuned";
+            string foot = "Nyawa dan ramuan dipulihkan  ·  musuh yang tumbang telah bangkit  ·  " + ShrineNetwork.Count + " shrine tersambung";
             K.Shadowed(new Rect(0, y + 100 + labels.Count * 48, w, 22), foot, K.Style(K.Text, 15, K.Bone, TextAnchor.MiddleCenter, false), new Color(.75f, .7f, .62f, .75f));
         }
 
@@ -177,7 +177,7 @@ namespace TheHollowBelow.UI
                 K.Draw(new Rect(r.center.x - 15, r.center.y - 15, 30, 30), K.Glow, new Color(1, .5f, .15f, ready ? .9f : .3f));
                 K.Draw(new Rect(r.center.x - 6, r.center.y - 6, 12, 12), K.Diamond, new Color(1, .65f, .3f, ready ? 1 : .4f));
                 if (cd > 0) K.Shadowed(new Rect(r.x, r.y, r.width, r.height), Mathf.CeilToInt(skill.CooldownRemaining).ToString(), hudCount, K.Bone);
-                K.Shadowed(new Rect(238, h - 166, 200, 18), "Ember Flare  [" + Hint("G", "D-pad Up", "D-pad Up") + "]", K.Style(K.Text, 13, K.Ember, TextAnchor.MiddleLeft, false), new Color(K.Ember.r, K.Ember.g, K.Ember.b, ready ? 1 : .55f));
+                K.Shadowed(new Rect(238, h - 166, 200, 18), "Ember Flare  [" + Hint("G", "D-pad Atas", "D-pad Atas") + "]", K.Style(K.Text, 13, K.Ember, TextAnchor.MiddleLeft, false), new Color(K.Ember.r, K.Ember.g, K.Ember.b, ready ? 1 : .55f));
                 K.Shadowed(new Rect(238, h - 150, 200, 16), EmberSkill.Cost + " Echo", K.Style(K.Text, 12, K.Echo, TextAnchor.MiddleLeft, false), new Color(K.Echo.r, K.Echo.g, K.Echo.b, .7f));
             }
         }
@@ -188,9 +188,9 @@ namespace TheHollowBelow.UI
         private const float LineSeconds = 5.2f, TitleSeconds = 4.5f, CreditSeconds = 16f;
         private static readonly string[] CreditLines =
         {
-            "THE HOLLOW BELOW", "", "A souls-like descent", "", "Design · Code · World", "V0ITS", "",
-            "Textures — ambientCG (CC0)", "Audio — Kenney, OpenGameArt contributors (CC0)", "Music — Juhani Junkala (CC0)",
-            "Fonts — Cinzel, Cormorant Garamond (SIL OFL)", "Models — Quaternius, KayKit, Kenney (CC0)", "", "Thank you for remembering.",
+            "THE HOLLOW BELOW", "", "Penjelajahan ke kedalaman bergaya souls-like", "", "Desain · Kode · Dunia", "V0ITS", "",
+            "Tekstur — ambientCG (CC0)", "Audio — Kenney, kontributor OpenGameArt (CC0)", "Musik — Juhani Junkala (CC0)",
+            "Fon — Cinzel, Cormorant Garamond (SIL OFL)", "Model — Quaternius, KayKit, Kenney (CC0)", "", "Terima kasih telah mengingat.",
         };
         private float EpilogueLength => TitleSeconds + (epilogueLines != null ? epilogueLines.Length : 0) * LineSeconds + CreditSeconds;
         private float EpilogueTime => epilogueStart < 0 ? 0 : Time.unscaledTime - epilogueStart + epilogueSkip;
@@ -202,7 +202,7 @@ namespace TheHollowBelow.UI
                 epilogueCompletion = finale.CompletionCount; epilogueStart = Time.unscaledTime; epilogueSkip = 0;
                 var lines = new List<string>();
                 foreach (var part in finale.EndingText.Split(new[] { ". " }, System.StringSplitOptions.RemoveEmptyEntries)) lines.Add(part.TrimEnd('.') + ".");
-                lines.Add(KeeperQuest.Stage >= 3 ? "Somewhere above, a statue that was once a man called Aldren lets out a long breath, and is still." : "Behind you, the Keeper's lantern gutters, unanswered.");
+                lines.Add(KeeperQuest.Stage >= 3 ? "Di suatu tempat di atas, sebuah patung yang dulunya lelaki bernama Aldren menghela napas panjang, lalu diam." : "Di belakangmu, lentera sang Keeper meredup tanpa jawaban.");
                 epilogueLines = lines.ToArray();
             }
             return EpilogueTime < EpilogueLength;
@@ -226,7 +226,7 @@ namespace TheHollowBelow.UI
                 float a = Mathf.Clamp01((t - .8f) / 1.2f) * Mathf.Clamp01((TitleSeconds - t) / .8f);
                 K.Draw(new Rect(w / 2 - 260, h / 2 - 130, 520, 260), K.Glow, new Color(accent.r, accent.g, accent.b, .18f * a));
                 K.Shadowed(new Rect(0, h / 2 - 50, w, 60), Stage05Progress.EndingTitle(finale.Ending), K.Style(K.DisplayBold, 52, accent, TextAnchor.MiddleCenter, false), new Color(accent.r, accent.g, accent.b, a));
-                K.Shadowed(new Rect(0, h / 2 + 16, w, 28), seal ? "The oath is renewed by one who owed it nothing." : "The door opens, and the dark follows him into the light.", K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), new Color(.85f, .8f, .72f, a));
+                K.Shadowed(new Rect(0, h / 2 + 16, w, 28), seal ? "Sumpah itu diperbarui oleh seseorang yang tak berutang apa pun padanya." : "Pintu terbuka, dan kegelapan mengikutinya menuju cahaya.", K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), new Color(.85f, .8f, .72f, a));
                 return;
             }
             float lt = t - TitleSeconds;
@@ -236,7 +236,7 @@ namespace TheHollowBelow.UI
                 float a = Mathf.Clamp01(local / 1f) * Mathf.Clamp01((LineSeconds - local) / .9f);
                 var style = K.Style(K.Italic, 26, K.Bone, TextAnchor.MiddleCenter);
                 K.Shadowed(new Rect(w * .16f, h / 2 - 70, w * .68f, 140), epilogueLines[i], style, new Color(.9f, .86f, .78f, a));
-                K.Shadowed(new Rect(0, h - 48, w, 20), "[" + Hint("Enter", "Cross", "South") + "]  continue", K.Style(K.Text, 14, K.Bone, TextAnchor.MiddleCenter, false), new Color(.6f, .58f, .52f, .5f));
+                K.Shadowed(new Rect(0, h - 48, w, 20), "[" + Hint("Enter", "Cross", "South") + "]  lanjutkan", K.Style(K.Text, 14, K.Bone, TextAnchor.MiddleCenter, false), new Color(.6f, .58f, .52f, .5f));
                 return;
             }
             float ct = lt - epilogueLines.Length * LineSeconds, rowH = 34, total = CreditLines.Length * rowH;

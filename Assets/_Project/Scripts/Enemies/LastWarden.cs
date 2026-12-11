@@ -22,7 +22,7 @@ namespace TheHollowBelow.Enemies
         [SerializeField] private Health target;
         [SerializeField] private string bossName = "The Last Warden";
         [SerializeField] private string firstPhaseName = "Guardian's Trial", secondPhaseName = "The Last Stand";
-        [SerializeField] private string defeatCue = "The oath is ended.";
+        [SerializeField] private string defeatCue = "Sumpah itu telah berakhir.";
         [SerializeField] private Strike[] strikes = {
             new Strike("Guardian Slash",16,2.4f,90,.8f,1.2f,1f,true),
             new Strike("Sweeping Strike",19,2.8f,160,1.05f,1.5f,1.25f,true),
@@ -79,7 +79,7 @@ namespace TheHollowBelow.Enemies
         public string BossName => bossName;
         public string PhaseName => Phase == 1 ? firstPhaseName : secondPhaseName;
         public string Cue => health.IsDead ? defeatCue : transitioning ? secondPhaseName.ToUpperInvariant() : State == EnemyState.Windup || State == EnemyState.Attack
-            ? CurrentStrike.name + (CurrentStrike.parryable ? " — PARRY / DODGE" : " — DODGE! UNPARRYABLE") : State == EnemyState.Staggered ? "STAGGERED" : State == EnemyState.Recovery ? "RECOVERY" : PhaseName;
+            ? CurrentStrike.name + (CurrentStrike.parryable ? " — TANGKIS / HINDARI" : " — HINDARI! TAK BISA DITANGKIS") : State == EnemyState.Staggered ? "GOYAH" : State == EnemyState.Recovery ? "MEMULIHKAN DIRI" : PhaseName;
         public event Action OnPhaseChanged;
         private void Awake()
         {

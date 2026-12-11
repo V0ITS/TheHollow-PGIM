@@ -9,7 +9,7 @@ namespace TheHollowBelow.Stage
         [SerializeField, Min(.1f)] private float interactionRadius = 2.5f;
         [SerializeField] private Transform handle;
         public int Id => leverId;
-        public override string Prompt => "Activate " + new[] { "I — Drain", "II — Inlet", "III — Gate hoist" }[leverId - 1];
+        public override string Prompt => "Aktifkan " + new[] { "I — Pembuangan", "II — Saluran Masuk", "III — Pengangkat Gerbang" }[leverId - 1];
         public override string InputPrompt => "[E] " + Prompt + " | [Square]";
         public override bool IsAvailable => !stage.PuzzleSolved;
         public override float GetInteractionRadius(float defaultRadius) => Mathf.Max(.1f, interactionRadius);

@@ -14,7 +14,7 @@ namespace TheHollowBelow.Stage
         }
         public void EnterWorld(bool firstEntry)
         {
-            if(firstEntry)Notify("The Last Warden still keeps his oath. Cross the rune threshold when ready; retreating resets the trial.",10);
+            if(firstEntry)Notify("The Last Warden masih memegang sumpahnya. Lewati ambang rune saat kamu siap; mundur akan mengulang ujiannya.",10);
         }
         public void CaptureWorld(RegionState state)
         {

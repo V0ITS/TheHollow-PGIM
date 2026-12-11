@@ -28,15 +28,15 @@ namespace TheHollowBelow.Stage
 
         private static readonly string[] Intro =
         {
-            "A stranger who still knows his own name... how rare. I was the Keeper of Names, before the Hollow ate mine.",
-            "The guardians below have forgotten why they guard. Their memories drift loose as echoes. Listen for the hum; it is how the lost call out.",
-            "Bring three of them back into the light. Carry them, and I will give you something to carry in return.",
+            "Orang asing yang masih ingat namanya sendiri... langka sekali. Dulu aku Keeper of Names, sebelum Hollow menelan namaku.",
+            "Para penjaga di bawah sana sudah lupa mengapa mereka berjaga. Ingatan mereka terlepas dan melayang sebagai echo. Dengarkan dengungnya; begitulah yang tersesat memanggil.",
+            "Bawa tiga di antaranya kembali ke cahaya. Bawalah mereka, dan aku akan memberimu sesuatu sebagai balasannya.",
         };
         private static readonly string[] Musings =
         {
-            "The Ember Shrines remember every traveller who kneels. Rest, and the flame will carry you between them.",
-            "A guard that breaks is a door that opens. Turn their blows aside until their footing fails.",
-            "When you fall, the Hollow keeps what you were becoming. Return to where you fell before it forgets you entirely.",
+            "Ember Shrine mengingat setiap pengembara yang berlutut. Beristirahatlah, dan apinya akan membawamu dari satu shrine ke shrine lain.",
+            "Pertahanan yang runtuh adalah pintu yang terbuka. Tangkis serangan mereka sampai kuda-kuda mereka goyah.",
+            "Saat kamu tumbang, Hollow menyimpan apa yang sedang kamu bangun. Kembalilah ke tempatmu tumbang sebelum ia melupakanmu sepenuhnya.",
         };
 
         public static KeeperOfNames Place(WorldRegion region, Checkpoint near, Vector3 avoid)
@@ -51,7 +51,7 @@ namespace TheHollowBelow.Stage
             var keeper = root.AddComponent<KeeperOfNames>(); keeper.region = region; return keeper;
         }
 
-        public override string Prompt => KeeperQuest.Stage == 0 ? "Listen to the weathered stag" : "Speak with the Keeper of Names";
+        public override string Prompt => KeeperQuest.Stage == 0 ? "Dengarkan rusa tua itu" : "Bicara dengan Keeper of Names";
         public override float GetInteractionRadius(float defaultRadius) => 3f;
         public override bool IsAvailable => region != null && region.GameplayActive && WorldSession.Instance != null && !WorldSession.Instance.Restoring &&
             !WorldSession.Instance.Player.GetComponent<Health>().IsDead;
@@ -71,28 +71,28 @@ namespace TheHollowBelow.Stage
                     if (memory != null && memory.Count >= 3)
                     {
                         KeeperQuest.Stage = 2; KeeperQuest.Line = 0; player.GetComponent<PlayerRpg>()?.RefillPotions();
-                        line = "Three voices... I hear them through you. Take my lantern oil: from now on every shrine rekindles one more draught for you.";
-                        TheHollowBelow.Save.SaveSystem.Notify("QUEST COMPLETE — THREE VOICES", "Healing potions restored at shrines: 3 → 4", true, 5);
+                        line = "Tiga suara... aku mendengarnya melalui dirimu. Ambillah minyak lenteraku: mulai sekarang setiap shrine akan mengisi satu ramuan lagi untukmu.";
+                        TheHollowBelow.Save.SaveSystem.Notify("MISI SELESAI — TIGA SUARA", "Ramuan penyembuh yang dipulihkan di shrine: 3 → 4", true, 5);
                     }
-                    else line = "Only " + (memory != null ? memory.Count : 0) + " of three. The hum is softer than it seems; follow it where the dark is quietest.";
+                    else line = "Baru " + (memory != null ? memory.Count : 0) + " dari tiga. Dengungnya lebih lirih daripada kelihatannya; ikuti ke tempat gelap yang paling sunyi.";
                     break;
                 case 2:
                     if (memory != null && memory.Count >= 6)
                     {
                         KeeperQuest.Stage = 3; ResolveLedger.Read("keeper/aldren");
-                        line = "Every voice returned. Should you stand before the Heart, it will know you. My name... I think it was Aldren. Thank you, Ethan.";
-                        TheHollowBelow.Save.SaveSystem.Notify("QUEST COMPLETE — THE KEEPER'S NAME", "Aldren remembers. The seal will remember you.", true, 5);
+                        line = "Semua suara telah kembali. Jika kelak kamu berdiri di hadapan Heart, ia akan mengenalmu. Namaku... kurasa Aldren. Terima kasih, Ethan.";
+                        TheHollowBelow.Save.SaveSystem.Notify("MISI SELESAI — NAMA SANG PENJAGA", "Aldren kembali ingat. Segel itu akan mengingatmu.", true, 5);
                     }
                     else
                     {
                         float lean = ResolveLedger.Vigil(memory) - ResolveLedger.Hunger();
                         line = KeeperQuest.Line % 2 == 1
-                            ? (lean < ResolveLedger.SealMargin * .5f ? "You smell of ash and haste. The Hollow lets the hungry leave... and keeps what they leave behind." : "You carry them gently. The seal remembers those who remember.")
+                            ? (lean < ResolveLedger.SealMargin * .5f ? "Kamu berbau abu dan ketergesaan. Hollow membiarkan yang serakah pergi... dan menyimpan apa yang mereka tinggalkan." : "Kamu membawa mereka dengan lembut. Segel itu mengingat mereka yang mau mengingat.")
                             : Musings[(KeeperQuest.Line / 2) % Musings.Length];
                         KeeperQuest.Line++;
                     }
                     break;
-                default: line = "Aldren rests easier now. Go on, Ethan. Whatever waits below, you did not walk it alone."; break;
+                default: line = "Aldren kini beristirahat lebih tenang. Lanjutkan, Ethan. Apa pun yang menunggu di bawah, kamu tidak menempuhnya sendirian."; break;
             }
             region.Status.Notify("Keeper of Names: “" + line + "”", 9);
             pulse = 1;

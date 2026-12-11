@@ -37,11 +37,11 @@ namespace TheHollowBelow.UI
         private static readonly Color Parchment=new Color(.92f,.88f,.77f),Gold=new Color(.76f,.59f,.32f),Blue=new Color(.4f,.71f,.8f);
         public string HealthText=>health==null?"":health.CurrentHP+" / "+health.MaxHP;
         public string EnergyText=>energy==null?"":energy.Current+" / "+energy.Maximum;
-        public string ExperienceText=>rpg==null?"":rpg.AtMaxLevel?"MAX LEVEL":rpg.Experience+" / "+rpg.NextThreshold+" EXP";
-        public string WeaponText=>rpg?.EquippedWeapon!=null?rpg.EquippedWeapon.DisplayName:"No weapon";
+        public string ExperienceText=>rpg==null?"":rpg.AtMaxLevel?"LEVEL MAKSIMAL":rpg.Experience+" / "+rpg.NextThreshold+" EXP";
+        public string WeaponText=>rpg?.EquippedWeapon!=null?rpg.EquippedWeapon.DisplayName:"Tanpa senjata";
         public string PotionText=>rpg==null?"0":rpg.PotionQuantity.ToString();
         public string ObjectiveText=>stage==null?"":Status.ObjectiveText;
-        public string InventorySlotText(int i){var slot=rpg?.Inventory[i];return slot?.Item==null?"Empty":slot.Item.DisplayName+" x"+slot.Quantity;}
+        public string InventorySlotText(int i){var slot=rpg?.Inventory[i];return slot?.Item==null?"Kosong":slot.Item.DisplayName+" x"+slot.Quantity;}
         public LastWarden PresentedBoss=>stage is Stage04Progress fourth?fourth.Boss:stage is Stage05Progress fifth?fifth.Boss:null;
         public bool BossVisible=>PresentedBoss!=null&&PresentedBoss.Engaged&&!PresentedBoss.Health.IsDead&&!InventoryOpen&&!IsPaused&&!health.IsDead&&!Status.IsComplete&&!(stage is Stage05Progress finale&&finale.ChoicePending);
         public int PauseSelection=>pauseSelection;
@@ -85,7 +85,7 @@ namespace TheHollowBelow.UI
             if(observedNotice==TheHollowBelow.Save.SaveSystem.NoticeSerial)return;
             observedNotice=TheHollowBelow.Save.SaveSystem.NoticeSerial;
             string title=TheHollowBelow.Save.SaveSystem.NoticeTitle??"";
-            Sound(!TheHollowBelow.Save.SaveSystem.NoticeSuccess?"ui_error":title.Contains("SAVED")||title.StartsWith("QUEST COMPLETE")?"ui_success_var_1":"ui_notification");
+            Sound(!TheHollowBelow.Save.SaveSystem.NoticeSuccess?"ui_error":title.Contains("TERSIMPAN")||title.StartsWith("MISI SELESAI")?"ui_success_var_1":"ui_notification");
         }
         private bool TryEquipSelected(){bool ok=rpg.TryEquip(selectedSlot);Sound(ok?"ui_equip":"ui_error");return ok;}
         private void Styles()
@@ -108,7 +108,9 @@ namespace TheHollowBelow.UI
         private bool Button(Rect rect,string text,bool selected=false,string sound="ui_confirm")
         {
             var old=GUI.backgroundColor;if(selected)GUI.backgroundColor=new Color(1.4f,1.2f,.75f);
-            bool clicked=GUI.Button(rect,(selected?">  ":"")+text,buttonStyle);GUI.backgroundColor=old;
+            var content=new GUIContent((selected?">  ":"")+text);var style=buttonStyle;
+            if(style.CalcSize(content).x>rect.width-10){style=new GUIStyle(buttonStyle){wordWrap=false};int fs=style.fontSize>0?style.fontSize:14;while(fs>9&&style.CalcSize(content).x>rect.width-10)style.fontSize=--fs;}
+            bool clicked=GUI.Button(rect,content,style);GUI.backgroundColor=old;
             if(clicked){player.SuppressActionsThisFrame();Sound(sound);}return clicked;
         }
         private void Bar(Rect rect,float value,string fill,float trail=-1,bool segments=false)
@@ -131,7 +133,7 @@ namespace TheHollowBelow.UI
             if(clicked){player.SuppressActionsThisFrame();Sound(sound);}return clicked;
         }
         private string ItemIcon(ItemDefinition item)=>item==null?"shield":item.Kind==ItemKind.Consumable?"potion":item.WeaponStyle!=null&&item.WeaponStyle.presentation==WeaponStyle.BattleAxe?"attack":"sword";
-        private string Category(ItemDefinition item)=>item==null?"":item.Kind==ItemKind.Consumable?"Consumable":item.WeaponStyle==null?"Sword":item.WeaponStyle.presentation==WeaponStyle.BattleAxe?"Battle Axe":item.WeaponStyle.presentation.ToString();
+        private string Category(ItemDefinition item)=>item==null?"":item.Kind==ItemKind.Consumable?"Habis pakai":item.WeaponStyle==null?"Pedang":item.WeaponStyle.presentation==WeaponStyle.BattleAxe?"Kapak Perang":item.WeaponStyle.presentation==WeaponStyle.Greatsword?"Pedang Besar":"Pedang";
         private void DrawDarkUI()
         {
             if(health==null||rpg?.Inventory==null)return;Styles();
@@ -157,8 +159,8 @@ namespace TheHollowBelow.UI
         private void DrawDarkInventory(float w,float h)
         {
             float x=(w-1000)/2,y=(h-550)/2;Fill(new Rect(0,0,w,h),new Color(0,0,0,.65f));Panel(new Rect(x,y,1000,550),"panel_ornate",26);
-            Icon(new Rect(x+30,y+25,30,30),JournalOpen?"scroll":"shield");Text(new Rect(x+74,y+22,700,40),JournalOpen?"MEMORY JOURNAL":"INVENTORY & EQUIPMENT",titleStyle);
-            Text(new Rect(x+30,y+65,910,25),JournalOpen?"Recovered voices of the Hollow":"Sword  /  Greatsword  /  Battle Axe    —    owned equipment only",smallStyle);
+            Icon(new Rect(x+30,y+25,30,30),JournalOpen?"scroll":"shield");Text(new Rect(x+74,y+22,700,40),JournalOpen?"JURNAL MEMORI":"INVENTARIS & PERLENGKAPAN",titleStyle);
+            Text(new Rect(x+30,y+65,910,25),JournalOpen?"Suara-suara Hollow yang telah dipulihkan":"Pedang  /  Pedang Besar  /  Kapak Perang    —    hanya perlengkapan yang dimiliki",smallStyle);
             Divider(x+30,y+96,940,.9f);
             if(IconButton(new Rect(x+922,y+20,48,48),"close")){InventoryOpen=JournalOpen=false;SetPaused(false);return;}
             if(JournalOpen)
@@ -168,7 +170,7 @@ namespace TheHollowBelow.UI
                 Panel(new Rect(x+335,y+106,630,370),"panel_inset",14);
                 float height=Mathf.Max(330,bodyStyle.CalcHeight(new GUIContent(JournalText),560));
                 journalScroll=GUI.BeginScrollView(new Rect(x+355,y+124,590,330),journalScroll,new Rect(0,0,560,height));Text(new Rect(0,0,560,height),JournalText);GUI.EndScrollView();
-                if(Button(new Rect(x+30,y+488,935,38),"Back to Inventory  ["+Hint("Enter","Cross","South")+"]",false,"ui_tab_switch"))JournalOpen=false;
+                if(Button(new Rect(x+30,y+488,935,38),"Kembali ke Inventaris  ["+Hint("Enter","Cross","South")+"]",false,"ui_tab_switch"))JournalOpen=false;
                 return;
             }
             for(int i=0;i<rpg.Inventory.Capacity;i++)
@@ -176,18 +178,18 @@ namespace TheHollowBelow.UI
                 var slot=rpg.Inventory[i];var rect=new Rect(x+30+(i%4)*116,y+110+(i/4)*142,102,126);
                 GUI.DrawTexture(rect,Art(i==selectedSlot?"slot_selected":rect.Contains(Event.current.mousePosition)?"slot_hover":"slot_empty"));
                 Text(new Rect(rect.x+8,rect.y+6,20,18),(i+1).ToString(),smallStyle);
-                if(slot.Item!=null){Icon(new Rect(rect.x+28,rect.y+14,46,46),ItemIcon(slot.Item));Text(new Rect(rect.x+7,rect.y+66,90,42),slot.Item.DisplayName,smallStyle);Text(new Rect(rect.x+8,rect.y+108,90,18),i==rpg.Inventory.EquippedSlot?"EQUIPPED":"x"+slot.Quantity,smallStyle);}
-                else Text(new Rect(rect.x+20,rect.y+48,70,24),"Empty",smallStyle);
+                if(slot.Item!=null){Icon(new Rect(rect.x+28,rect.y+14,46,46),ItemIcon(slot.Item));Text(new Rect(rect.x+7,rect.y+66,90,42),slot.Item.DisplayName,smallStyle);Text(new Rect(rect.x+8,rect.y+108,90,18),i==rpg.Inventory.EquippedSlot?"DIPAKAI":"x"+slot.Quantity,smallStyle);}
+                else Text(new Rect(rect.x+20,rect.y+48,70,24),"Kosong",smallStyle);
             }
-            Panel(new Rect(x+515,y+110,450,115),"panel_inset",14);Icon(new Rect(x+533,y+129,48,48),ItemIcon(rpg.EquippedWeapon));Text(new Rect(x+599,y+125,344,27),"EQUIPPED",headingStyle);Text(new Rect(x+599,y+153,344,27),WeaponText);Text(new Rect(x+533,y+191,402,25),Category(rpg.EquippedWeapon)+"  /  Attack "+player.GetComponent<TheHollowBelow.Player.PlayerStats>().Attack,smallStyle);
+            Panel(new Rect(x+515,y+110,450,115),"panel_inset",14);Icon(new Rect(x+533,y+129,48,48),ItemIcon(rpg.EquippedWeapon));Text(new Rect(x+599,y+125,344,27),"DIPAKAI",headingStyle);Text(new Rect(x+599,y+153,344,27),WeaponText);Text(new Rect(x+533,y+191,402,25),Category(rpg.EquippedWeapon)+"  /  Attack "+player.GetComponent<TheHollowBelow.Player.PlayerStats>().Attack,smallStyle);
             var selected=rpg.Inventory[selectedSlot];var item=selected?.Item;
             Panel(new Rect(x+515,y+242,450,192),"tooltip",14);
-            Text(new Rect(x+535,y+258,410,30),item==null?"Select an item":item.DisplayName,headingStyle);
-            Text(new Rect(x+535,y+291,410,81),item==null?"Arrow keys / D-pad select slots in numbered order. Confirm equips the selected weapon.":item.Description);
-            Text(new Rect(x+535,y+382,410,43),item==null?"":Category(item)+"  /  Quantity "+selected.Quantity+(item.Kind==ItemKind.Weapon?"  /  Attack bonus +"+item.AttackBonus:"  /  Healing "+item.Healing),smallStyle);
-            if(item!=null&&item.Kind==ItemKind.Weapon)GUI.Box(new Rect(x+515,y+446,450,38),selectedSlot==rpg.Inventory.EquippedSlot?"Equipped":"Equip  ["+Hint("Enter","Cross","South")+"]",selectedSlot==rpg.Inventory.EquippedSlot?disabledButtonStyle:buttonStyle);
-            if(Button(new Rect(x+30,y+412,450,46),"Memory Journal  ("+memory.Count+")",selectedSlot==rpg.Inventory.Capacity,"ui_tab_switch")){JournalOpen=true;selectedEcho=0;journalScroll=Vector2.zero;}
-            Text(new Rect(x+30,y+494,935,32),"Navigate: "+Hint("Arrow keys","D-pad / Left stick","D-pad / Left stick")+"     Confirm: "+Hint("Enter","Cross","South")+"     Close: "+Hint("Tab / Escape","Touchpad / Circle","Select / East"),smallStyle);
+            Text(new Rect(x+535,y+258,410,30),item==null?"Pilih item":item.DisplayName,headingStyle);
+            Text(new Rect(x+535,y+291,410,81),item==null?"Tombol panah / D-pad memilih slot sesuai urutan nomor. Konfirmasi untuk memakai senjata terpilih.":item.Description);
+            Text(new Rect(x+535,y+382,410,43),item==null?"":Category(item)+"  /  Jumlah "+selected.Quantity+(item.Kind==ItemKind.Weapon?"  /  Bonus serangan +"+item.AttackBonus:"  /  Penyembuhan "+item.Healing),smallStyle);
+            if(item!=null&&item.Kind==ItemKind.Weapon)GUI.Box(new Rect(x+515,y+446,450,38),selectedSlot==rpg.Inventory.EquippedSlot?"Dipakai":"Pakai  ["+Hint("Enter","Cross","South")+"]",selectedSlot==rpg.Inventory.EquippedSlot?disabledButtonStyle:buttonStyle);
+            if(Button(new Rect(x+30,y+412,450,46),"Jurnal Memori  ("+memory.Count+")",selectedSlot==rpg.Inventory.Capacity,"ui_tab_switch")){JournalOpen=true;selectedEcho=0;journalScroll=Vector2.zero;}
+            Text(new Rect(x+30,y+494,935,32),"Navigasi: "+Hint("Tombol panah","D-pad / Stik kiri","D-pad / Stik kiri")+"     Pilih: "+Hint("Enter","Cross","South")+"     Tutup: "+Hint("Tab / Escape","Touchpad / Circle","Select / East"),smallStyle);
         }
         private void DrawDarkModal(float w,float h)
         {
@@ -195,22 +197,22 @@ namespace TheHollowBelow.UI
             if(finale!=null&&(finale.ChoicePending||finale.IsComplete))
             {
                 float x=(w-780)/2,y=(h-460)/2;Fill(new Rect(0,0,w,h),new Color(0,0,0,.65f));Panel(new Rect(x,y,780,460),"panel_ornate",26);
-                Text(new Rect(x+28,y+25,724,60),(finale.IsComplete?"JOURNEY COMPLETE — ":"WHAT YOU HAVE BECOME — ")+Stage05Progress.EndingTitle(finale.IsComplete?finale.Ending:finale.PendingEnding),titleStyle);Divider(x+28,y+82,724,.85f);
+                Text(new Rect(x+28,y+25,724,60),(finale.IsComplete?"PERJALANAN SELESAI — ":"SIAPA DIRIMU KINI — ")+Stage05Progress.EndingTitle(finale.IsComplete?finale.Ending:finale.PendingEnding),titleStyle);Divider(x+28,y+82,724,.85f);
                 Text(new Rect(x+28,y+86,724,160),finale.IsComplete?finale.Revelation:finale.Reckoning,smallStyle);Text(new Rect(x+28,y+250,724,120),finale.IsComplete?finale.EndingText:Stage05Progress.Consequence(finale.PendingEnding));
-                if(finale.IsComplete){if(Button(new Rect(x+28,y+394,350,40),"Begin again"))Restart();if(Button(new Rect(x+402,y+394,350,40),"Return to title")&&!TheHollowBelow.Save.SaveSystem.ReturnToTitle(out string leaveError))TheHollowBelow.Save.SaveSystem.Notify("CANNOT LEAVE",leaveError,false);}
-                else {if(Button(new Rect(x+28,y+394,350,40),"Accept your fate ["+Hint("Enter","Cross","South")+"]"))finale.ConfirmChoice();if(Button(new Rect(x+402,y+394,350,40),"Not yet ["+Hint("Escape","Circle","East")+"]"))finale.CancelChoice();}return;
+                if(finale.IsComplete){if(Button(new Rect(x+28,y+394,350,40),"Mulai lagi"))Restart();if(Button(new Rect(x+402,y+394,350,40),"Kembali ke layar judul")&&!TheHollowBelow.Save.SaveSystem.ReturnToTitle(out string leaveError))TheHollowBelow.Save.SaveSystem.Notify("TIDAK DAPAT KELUAR",leaveError,false);}
+                else {if(Button(new Rect(x+28,y+394,350,40),"Terima takdirmu ["+Hint("Enter","Cross","South")+"]"))finale.ConfirmChoice();if(Button(new Rect(x+402,y+394,350,40),"Belum ["+Hint("Escape","Circle","East")+"]"))finale.CancelChoice();}return;
             }
             if(IsPaused&&!health.IsDead&&(worldMode||!Status.IsComplete)){DrawPauseMenu(w,h);return;}
             if(!IsPaused&&!health.IsDead&&(worldMode||!Status.IsComplete))return;
             float px=(w-520)/2,py=(h-300)/2;Fill(new Rect(0,0,w,h),new Color(0,0,0,.6f));Panel(new Rect(px,py,520,300),"panel_ornate",26);
             bool complete=!worldMode&&Status.IsComplete;
             float tx=health.IsDead&&!complete?px+70:px+28;if(tx>px+28)Icon(new Rect(px+28,py+31,32,32),"skull");
-            Text(new Rect(tx,py+27,464,45),complete?"PATH COMPLETED":health.IsDead?"YOU HAVE FALLEN":"PAUSED",titleStyle);Divider(px+28,py+74,464,.85f);
-            Text(new Rect(px+28,py+80,464,42),complete?"The path ahead leads deeper into the Hollow.":health.IsDead?"Return to the last flame.":"The Hollow waits.");
-            if(Button(new Rect(px+28,py+142,464,42),complete?"Restart Stage":health.IsDead?"Respawn":"Resume",pauseSelection==0)) {if(complete)Restart();else if(health.IsDead)Respawn();else SetPaused(false);}
-            if(complete){if(StageTravel.NextTitle(Status)!=null&&Button(new Rect(px+28,py+198,464,42),"Continue to "+StageTravel.NextTitle(Status)+" ["+Hint("E","Square","West")+"]"))StageTravel.TryContinue(Status);}
-            else if(!health.IsDead&&Button(new Rect(px+28,py+198,464,42),"Restart Stage",pauseSelection==1))Restart();
-            Text(new Rect(px+28,py+258,464,23),Hint("Arrows / Enter   ·   Escape to resume","D-pad / Cross   ·   Circle to resume","D-pad / South   ·   East to resume"),smallStyle);
+            Text(new Rect(tx,py+27,464,45),complete?"JALAN TERLEWATI":health.IsDead?"KAMU TUMBANG":"JEDA",titleStyle);Divider(px+28,py+74,464,.85f);
+            Text(new Rect(px+28,py+80,464,42),complete?"Jalan di depan mengarah lebih dalam ke Hollow.":health.IsDead?"Kembali ke api terakhir.":"Hollow menunggu.");
+            if(Button(new Rect(px+28,py+142,464,42),complete?"Ulangi tahap":health.IsDead?"Bangkit kembali":"Lanjutkan",pauseSelection==0)) {if(complete)Restart();else if(health.IsDead)Respawn();else SetPaused(false);}
+            if(complete){if(StageTravel.NextTitle(Status)!=null&&Button(new Rect(px+28,py+198,464,42),"Lanjut ke "+StageTravel.NextTitle(Status)+" ["+Hint("E","Square","West")+"]"))StageTravel.TryContinue(Status);}
+            else if(!health.IsDead&&Button(new Rect(px+28,py+198,464,42),"Ulangi tahap",pauseSelection==1))Restart();
+            Text(new Rect(px+28,py+258,464,23),Hint("Panah / Enter   ·   Escape untuk melanjutkan","D-pad / Cross   ·   Circle untuk melanjutkan","D-pad / South   ·   East untuk melanjutkan"),smallStyle);
         }
     }
 }

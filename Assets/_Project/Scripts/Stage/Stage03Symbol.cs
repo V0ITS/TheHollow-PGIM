@@ -10,7 +10,7 @@ namespace TheHollowBelow.Stage
         [SerializeField, Min(.1f)] private float interactionRadius = 2.5f;
         [SerializeField] private GameObject activatedVisual;
         public ArchiveSymbol Symbol => symbol;
-        public override string Prompt => "Restore " + symbol + (stage.FragmentCount < 3 ? " — recover all three fragments" : "");
+        public override string Prompt => "Pulihkan " + symbol.Label() + (stage.FragmentCount < 3 ? " — pulihkan ketiga fragmen dulu" : "");
         public override string InputPrompt => "[E] " + Prompt + " | [Square]";
         public override bool IsAvailable => !stage.PuzzleSolved && !stage.IsComplete;
         public override float GetInteractionRadius(float defaultRadius) => Mathf.Max(.1f, interactionRadius);

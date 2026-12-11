@@ -2042,7 +2042,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 64829288}
-  m_Text: 'Inspect: Keeper''s inventory'
+  m_Text: "Periksa: Catatan perbekalan penjaga"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -6869,7 +6869,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 199229881}
-  m_Text: Split-ring lock
+  m_Text: "Gembok cincin terbelah"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -30574,7 +30574,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 742353409}
-  m_Text: Barred from the far side
+  m_Text: "Terpalang dari sisi seberang"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -37804,9 +37804,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.shortcut
-  action: Lift the bar
+  action: "Angkat palangnya"
   pulledMessage: 
-  completeMessage: The bar falls away. A shortcut now links the barracks to the awakening corridor.
+  completeMessage: "Palangnya terlepas. Jalan pintas kini menghubungkan barak dengan koridor tempatmu terbangun."
   partners: []
   opens:
   - {fileID: 330942032}
@@ -37815,7 +37815,7 @@ MonoBehaviour:
   handleOn: {x: 0, y: 0, z: 70}
   handleSlide: {x: -1.2, y: 0.5, z: 0}
   onlyFrom: {x: -1, y: 0, z: 0}
-  wrongSideMessage: Barred from the other side.
+  wrongSideMessage: "Terpalang dari sisi seberang."
   interactionRadius: 2.6
   cue: {fileID: 0}
   hideWhenDone:
@@ -38653,8 +38653,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.StageClue
   stage: {fileID: 456233938}
-  title: Keeper's inventory
-  text: 'Supplies were counted here. The keeper locked the lock''s twin in the watch vault. Its portcullis answers two counterweights: one by this storeroom, one in the barracks across the hall.'
+  title: "Catatan perbekalan penjaga"
+  text: "Perbekalan dihitung di sini. Sang penjaga mengunci kembaran gembok itu di ruang simpan jaga. Jerujinya digerakkan dua pemberat: satu di dekat gudang ini, satu lagi di barak seberang aula."
   contextualHint: 0
 --- !u!1001 &962753042
 PrefabInstance:
@@ -49851,7 +49851,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1339994240}
-  m_Text: Split ring
+  m_Text: "Cincin terbelah"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -74848,9 +74848,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.counterweight.east
-  action: Release the east counterweight
-  pulledMessage: The counterweight drops and the vault portcullis shudders. Its twin chain hangs somewhere across the hall.
-  completeMessage: Both counterweights fall. The watch vault portcullis rises.
+  action: "Lepaskan pemberat timur"
+  pulledMessage: "Pemberat jatuh dan jeruji ruang simpan bergetar. Rantai kembarannya tergantung di suatu tempat di seberang aula."
+  completeMessage: "Kedua pemberat jatuh. Jeruji ruang simpan jaga terangkat."
   partners:
   - {fileID: 2089399852}
   opens:
@@ -74860,7 +74860,7 @@ MonoBehaviour:
   handleOn: {x: -45, y: 0, z: 0}
   handleSlide: {x: 0, y: 0, z: 0}
   onlyFrom: {x: 0, y: 0, z: 0}
-  wrongSideMessage: The bar is on the other side.
+  wrongSideMessage: "Palangnya ada di sisi lain."
   interactionRadius: 2.3
   cue: {fileID: 733032352}
   hideWhenDone:
@@ -76287,7 +76287,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1856838223}
-  m_Text: Watch vault - two chains
+  m_Text: "Ruang simpan jaga - dua rantai"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -80973,7 +80973,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1980713102}
-  m_Text: Split ring - supplies
+  m_Text: "Cincin terbelah - perbekalan"
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -84781,9 +84781,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.counterweight.west
-  action: Release the west counterweight
-  pulledMessage: "A counterweight crashes down in the barracks. The watch vault portcullis strains \u2014 one chain still holds it."
-  completeMessage: Both counterweights fall. Across the storeroom, the watch vault portcullis rises.
+  action: "Lepaskan pemberat barat"
+  pulledMessage: "Sebuah pemberat jatuh berdebam di barak. Jeruji ruang simpan jaga tertarik — satu rantai masih menahannya."
+  completeMessage: "Kedua pemberat jatuh. Di seberang gudang, jeruji ruang simpan jaga terangkat."
   partners:
   - {fileID: 1814491450}
   opens:
@@ -84793,7 +84793,7 @@ MonoBehaviour:
   handleOn: {x: -45, y: 0, z: 0}
   handleSlide: {x: 0, y: 0, z: 0}
   onlyFrom: {x: 0, y: 0, z: 0}
-  wrongSideMessage: The bar is on the other side.
+  wrongSideMessage: "Palangnya ada di sisi lain."
   interactionRadius: 2.3
   cue: {fileID: 570057591}
   hideWhenDone:

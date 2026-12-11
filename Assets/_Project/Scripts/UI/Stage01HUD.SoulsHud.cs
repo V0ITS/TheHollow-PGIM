@@ -98,13 +98,13 @@ namespace TheHollowBelow.UI
             K.Slot(new Rect(92, h - 124, 74, 74), potionIcon, PotionText, hudCount, rpg.PotionQuantity > 0 ? 1 : .45f);
             K.Shadowed(new Rect(172, h - 100, 60, 22), Hint("Q", "Triangle", "Y"), K.Style(K.DisplayBold, 13, K.Ember, TextAnchor.MiddleLeft, false), K.Ember);
             K.Shadowed(new Rect(36, h - 44, 320, 20), WeaponText, K.Style(K.Display, 14, K.Bone, TextAnchor.MiddleLeft, false), new Color(.9f, .86f, .76f, .9f));
-            K.Shadowed(new Rect(36, h - 26, 320, 18), Category(rpg.EquippedWeapon) + "   ·   " + Hint("Tab", "Touchpad", "Select") + "  Inventory", K.Style(K.Text, 13, K.Bone, TextAnchor.MiddleLeft, false), new Color(.75f, .72f, .65f, .7f));
+            K.Shadowed(new Rect(36, h - 26, 320, 18), Category(rpg.EquippedWeapon) + "   ·   " + Hint("Tab", "Touchpad", "Select") + "  Inventaris", K.Style(K.Text, 13, K.Bone, TextAnchor.MiddleLeft, false), new Color(.75f, .72f, .65f, .7f));
 
             // Controls primer: visible for the opening moments, then lives in Pause › Controls.
             float ca = Alpha(Time.unscaledTime - controlsShownAt, 35, 3) * .8f;
             if (ca > 0)
             {
-                string line = Hint("LMB Attack   ·   RMB ", "R2 Attack   ·   R1 ", "RT Attack   ·   RB ") + player.HeavyName + Hint("   ·   F Parry   ·   Space Dodge   ·   MMB Lock-on   ·   G Flare", "   ·   L1 Parry   ·   Cross Dodge   ·   R3 Lock-on", "   ·   LB Parry   ·   A Dodge   ·   RS Lock-on");
+                string line = Hint("LMB Serang   ·   RMB ", "R2 Serang   ·   R1 ", "RT Serang   ·   RB ") + player.HeavyName + Hint("   ·   F Tangkis   ·   Spasi Hindar   ·   MMB Kunci   ·   G Flare", "   ·   L1 Tangkis   ·   Cross Hindar   ·   R3 Kunci", "   ·   LB Tangkis   ·   A Hindar   ·   RS Kunci");
                 K.Shadowed(new Rect(w - 760, h - 30, 730, 20), line, K.Style(K.Text, 14, K.Bone, TextAnchor.MiddleRight, false), new Color(.8f, .77f, .7f, ca));
             }
 
@@ -112,8 +112,8 @@ namespace TheHollowBelow.UI
 
             // Context prompt: deathblow takes precedence over world interaction.
             var broken = NearestBroken();
-            if (!IsPaused && !health.IsDead && broken != null) Prompt(w, h, Hint("LMB", "R2", "RT"), "Deathblow", new Color(.8f, .15f, .1f));
-            else if (!IsPaused && !health.IsDead && AmbushTarget() != null) Prompt(w, h, Hint("LMB", "R2", "RT"), "Ambush", new Color(.85f, .35f, .1f));
+            if (!IsPaused && !health.IsDead && broken != null) Prompt(w, h, Hint("LMB", "R2", "RT"), "Pukulan Maut", new Color(.8f, .15f, .1f));
+            else if (!IsPaused && !health.IsDead && AmbushTarget() != null) Prompt(w, h, Hint("LMB", "R2", "RT"), "Sergap", new Color(.85f, .35f, .1f));
             else if (!IsPaused && !health.IsDead && interaction.Current != null) Prompt(w, h, Hint("E", "Square", "X"), interaction.Current.Prompt, K.Ember);
 
             if (Status.FeedbackVisible && !InventoryOpen && !IsPaused && !ShrineMenuOpen)
@@ -129,12 +129,12 @@ namespace TheHollowBelow.UI
                 float a = Alpha(lv, 2.2f, .8f); var r = new Rect(w / 2 - 260, 128, 520, 54); K.TextStrip(r, a);
                 var lu = new Color(K.Ember.r * 1.15f, K.Ember.g * 1.15f, K.Ember.b * 1.1f, a);
                 K.Draw(new Rect(r.x + 88, r.center.y - 13, 26, 26), Art("level_up"), lu); K.Draw(new Rect(r.xMax - 114, r.center.y - 13, 26, 26), Art("level_up"), lu);
-                K.Shadowed(r, "LEVEL " + rpg.Level + " ATTAINED", K.Style(K.DisplayBold, 26, K.Ember, TextAnchor.MiddleCenter, false), new Color(K.Ember.r * 1.15f, K.Ember.g * 1.15f, K.Ember.b * 1.1f, a));
+                K.Shadowed(r, "LEVEL " + rpg.Level + " TERCAPAI", K.Style(K.DisplayBold, 26, K.Ember, TextAnchor.MiddleCenter, false), new Color(K.Ember.r * 1.15f, K.Ember.g * 1.15f, K.Ember.b * 1.1f, a));
             }
             if (Time.time < memoryNoticeUntil && !IsPaused && !InventoryOpen && !health.IsDead && !EchoVisionActive)
             {
                 var r = new Rect(w / 2 - 280, 190, 560, 46); K.TextStrip(r, 1);
-                K.Shadowed(r, "Journal updated  —  " + memoryNotice, K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), K.Bone);
+                K.Shadowed(r, "Jurnal diperbarui  —  " + memoryNotice, K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), K.Bone);
             }
             DrawRegionTitle(w, h);
             DrawEchoVision(w, h);
@@ -163,7 +163,7 @@ namespace TheHollowBelow.UI
             K.Bar(new Rect(x, y, bw, 11), (float)boss.Health.CurrentHP / boss.Health.MaxHP, new Color(.58f, .07f, .06f), bossTrail);
             var posture = boss.Posture;
             if (posture != null && (posture.Ratio > .01f || posture.IsBroken)) K.CenterBar(new Rect(w / 2 - bw * .3f, y - 46, bw * .6f, 6), posture.Ratio, K.PostureColor, 1, posture.IsBroken);
-            string cue = boss.Cue; bool danger = cue.Contains("UNPARRYABLE");
+            string cue = boss.Cue; bool danger = cue.Contains("TAK BISA DITANGKIS");
             if (!string.IsNullOrEmpty(cue)) K.Shadowed(new Rect(x, y + 15, bw, 22), cue, K.Style(K.Display, 13, K.Bone, TextAnchor.UpperCenter, false), danger ? new Color(1, .35f, .25f) : new Color(.85f, .8f, .7f, .75f));
         }
         private float bossTrail = -1;
@@ -235,14 +235,14 @@ namespace TheHollowBelow.UI
                 var r = new Rect(0, h * .30f - 40 * grow, w, 80 * grow);
                 for (int i = 0; i < 16; i++) K.Fill(new Rect(0, r.center.y - 48 + i * 6, w, 6), new Color(.12f, 0, 0, .5f * a * (1 - Mathf.Abs(i - 8) / 8f)));
                 var style = new GUIStyle(hudBanner) { fontSize = Mathf.RoundToInt(54 * grow) };
-                K.Shadowed(r, "DEATHBLOW", style, new Color(.85f, .16f, .1f, a));
+                K.Shadowed(r, "PUKULAN MAUT", style, new Color(.85f, .16f, .1f, a));
                 EdgeVignette(w, h, new Color(.5f, 0, 0, 1), .35f * a);
             }
             float b = Time.unscaledTime - brokenBannerAt;
             if (b < 1.4f && d > .2f)
             {
                 float a = Alpha(b, .8f, .6f);
-                K.Shadowed(new Rect(0, h * .30f - 18, w, 36), "STANCE BROKEN", K.Style(K.DisplayBold, 24, K.Ember, TextAnchor.MiddleCenter, false), new Color(1, .75f, .4f, a));
+                K.Shadowed(new Rect(0, h * .30f - 18, w, 36), "KUDA-KUDA RUNTUH", K.Style(K.DisplayBold, 24, K.Ember, TextAnchor.MiddleCenter, false), new Color(1, .75f, .4f, a));
             }
         }
     }

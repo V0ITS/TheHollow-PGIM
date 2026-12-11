@@ -40,8 +40,8 @@ namespace TheHollowBelow.Memory
             if (!string.IsNullOrWhiteSpace(echo.AbilityUnlockId)) abilities.Add(echo.AbilityUnlockId);
             if (!string.IsNullOrWhiteSpace(echo.NarrativeFlag)) flags.Add(echo.NarrativeFlag);
             OnChanged?.Invoke();
-            if (Stage != null) Stage.Notify("Memory recovered: " + echo.DisplayName +
-                (string.IsNullOrWhiteSpace(echo.AbilityUnlockId) ? "" : " | Unlocked: " + echo.AbilityUnlockId) + " | Journal in Inventory", 7);
+            if (Stage != null) Stage.Notify("Memori pulih: " + echo.DisplayName +
+                (string.IsNullOrWhiteSpace(echo.AbilityUnlockId) ? "" : " | Terbuka: " + echo.AbilityUnlockId) + " | Lihat Jurnal di Inventaris", 7);
             return true;
         }
         public void ResetSession() { collected.Clear(); ids.Clear(); abilities.Clear(); flags.Clear(); OnChanged?.Invoke(); }

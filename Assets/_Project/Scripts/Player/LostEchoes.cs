@@ -65,7 +65,7 @@ namespace TheHollowBelow.Player
         {
             if (s != stain || rpg == null) return;
             int amount = s.Amount; rpg.Reclaim(amount); Reclaimed += amount; ClearStain();
-            TheHollowBelow.Save.SaveSystem.Notify("ECHOES RECLAIMED", "+" + amount + " EXP returned to you.", true, 3.5f);
+            TheHollowBelow.Save.SaveSystem.Notify("ECHO DIREBUT KEMBALI", "+" + amount + " EXP kembali kepadamu.", true, 3.5f);
             var clip = TheHollowBelow.UI.HollowAudioKit.Pick("pickup"); if (clip != null) AudioSource.PlayClipAtPoint(clip, transform.position, .6f * TheHollowBelow.UI.PresentationSettings.Sfx);
         }
         public void ResetJourney() { ClearStain(); deathSeen = false; }
@@ -76,7 +76,7 @@ namespace TheHollowBelow.Player
         public int Amount;
         internal LostEchoes Owner;
         private Light glow;
-        public override string Prompt => "Reclaim your lost echoes (" + Amount + " EXP)";
+        public override string Prompt => "Rebut kembali echo yang hilang (" + Amount + " EXP)";
         public override bool IsAvailable => Owner != null && Amount > 0;
         public override float GetInteractionRadius(float defaultRadius) => 2.2f;
         public override void Interact() { if (IsAvailable) Owner.Reclaim(this); }

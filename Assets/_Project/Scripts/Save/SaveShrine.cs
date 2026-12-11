@@ -17,7 +17,7 @@ namespace TheHollowBelow.Save
         private float flare, seed;
         private const float BaseIntensity = 1.7f;
 
-        public override string Prompt => "Rest at the Ember Shrine (save game)";
+        public override string Prompt => "Beristirahat di Ember Shrine (simpan permainan)";
         public override string InputPrompt => "E / Square — " + Prompt;
         public override float GetInteractionRadius(float defaultRadius) => 2.9f;
         public override bool IsAvailable
@@ -36,12 +36,12 @@ namespace TheHollowBelow.Save
             if (!IsAvailable) return;
             string where = Region.Status.Title + " — " + SaveSystem.Pretty(CheckpointId);
             if (!session.RestAt(Checkpoint))
-            { SaveSystem.Notify("THE FLAME FLICKERS", "Enemies stir nearby or the path is unstable. Try again in a moment.", false); return; }
+            { SaveSystem.Notify("API BERKEDIP", "Musuh bergerak di dekat sini atau jalannya belum stabil. Coba lagi sebentar lagi.", false); return; }
             RestCount++; flare = 1; TheHollowBelow.Stage.ResolveLedger.ShrineRests++; ShrineNetwork.Attune(Region.Id, CheckpointId);
             var restClip = TheHollowBelow.UI.HollowAudioKit.Pick("rest"); if (restClip != null) AudioSource.PlayClipAtPoint(restClip, transform.position + Vector3.up, .6f * TheHollowBelow.UI.PresentationSettings.Sfx);
             if (SaveSystem.Write(SaveSystem.ActiveSlot, session.CaptureSave(), out string error))
-                SaveSystem.Notify("PROGRESS SAVED", "Slot " + (SaveSystem.ActiveSlot + 1) + "  ·  " + where + "  ·  Health and potions restored", true);
-            else SaveSystem.Notify("CHECKPOINT SET — SAVE FAILED", error, false, 5);
+                SaveSystem.Notify("PROGRES TERSIMPAN", "Slot " + (SaveSystem.ActiveSlot + 1) + "  ·  " + where + "  ·  Nyawa dan ramuan dipulihkan", true);
+            else SaveSystem.Notify("CHECKPOINT DIPASANG — GAGAL MENYIMPAN", error, false, 5);
             Object.FindAnyObjectByType<TheHollowBelow.UI.Stage01HUD>()?.OpenShrineMenu(this);
         }
 

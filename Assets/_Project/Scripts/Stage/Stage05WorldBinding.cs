@@ -14,7 +14,7 @@ namespace TheHollowBelow.Stage
             worldRegion=region;player=sharedPlayer;
         }
         public void EnterWorld(bool firstEntry)
-        {if(firstEntry)Notify("The final seal lies ahead. Cross the arena runes when ready; retreat resets the encounter.",10);}
+        {if(firstEntry)Notify("Segel terakhir ada di depan. Lewati rune arena saat kamu siap; mundur akan mengulang pertarungan.",10);}
         public void CaptureWorld(RegionState state)
         {
             state.Set("heart.defeated",BossDefeated?1:0);state.Set("heart.ending",(int)Ending);

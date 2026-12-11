@@ -9,7 +9,7 @@ namespace TheHollowBelow.Stage
         [SerializeField] private string title;
         [SerializeField, TextArea] private string text;
         [SerializeField] private bool contextualHint;
-        public override string Prompt => "Inspect " + title;
+        public override string Prompt => "Periksa " + title;
         public override bool IsAvailable => !((IStageStatus)stage).IsComplete;
         public string Text => contextualHint && stage is Stage02Progress drowned ? drowned.ContextHint :
             contextualHint && stage is Stage03Progress archive ? archive.ContextHint : text;

@@ -5,6 +5,12 @@ namespace TheHollowBelow.Memory
 {
     public enum ArchiveSymbol { Shield, Eye, Flame }
 
+    public static class ArchiveSymbolText
+    {
+        // Player-facing names of the three archive symbols (Indonesian).
+        public static string Label(this ArchiveSymbol symbol) => symbol == ArchiveSymbol.Shield ? "Perisai" : symbol == ArchiveSymbol.Eye ? "Mata" : "Api";
+    }
+
     [CreateAssetMenu(menuName = "The Hollow Below/Archive Reconstruction")]
     public sealed class ArchiveReconstructionDefinition : ScriptableObject
     {
@@ -20,12 +26,12 @@ namespace TheHollowBelow.Memory
         {
             foreach (ArchiveSymbol symbol in Enum.GetValues(typeof(ArchiveSymbol)))
                 if (Fragment(symbol) == fragment)
-                    return "Symbol: " + symbol + ". " + (symbol == ArchiveSymbol.Shield
-                        ? "The barrier had already been raised when the chroniclers began recording the names."
+                    return "Simbol: " + symbol.Label() + ". " + (symbol == ArchiveSymbol.Shield
+                        ? "Penghalang sudah berdiri ketika para penulis kronik mulai mencatat nama-nama itu."
                         : symbol == ArchiveSymbol.Eye
-                        ? "The record was made after the barrier, but before the last keeper took his lonely watch."
-                        : "The keeper took his watch only after the record was entrusted to stone.") +
-                        " Compare the three accounts in the Journal; restore events, not the order in which you found them.";
+                        ? "Catatan itu dibuat setelah penghalang berdiri, tetapi sebelum penjaga terakhir memulai jaga sepinya."
+                        : "Sang penjaga baru mulai berjaga setelah catatan itu dipahatkan pada batu.") +
+                        " Bandingkan ketiga kesaksian di Jurnal; susun urutan peristiwanya, bukan urutan kamu menemukannya.";
             return "";
         }
         public int CollectedCount(PlayerMemory memory)

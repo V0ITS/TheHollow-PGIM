@@ -19,6 +19,7 @@ namespace TheHollowBelow.UI
         public Light echoLight;
         public enum Page { Home, Controls, Settings, Credits, Quit, LoadGame, NewGame }
         public enum HomeItem { Continue, LoadGame, NewGame, Settings, Controls, Credits, Quit }
+        private static string MenuLabel(string id)=>id=="Settings"?"PENGATURAN":id=="Controls"?"KONTROL":id=="Credits"?"KREDIT":id=="Quit"?"KELUAR":id=="Home"?"BERANDA":id.ToUpperInvariant();
         public Page CurrentPage {get;private set;}
         public int Selection {get;private set;}
         public bool Loading {get;private set;}
@@ -37,7 +38,7 @@ namespace TheHollowBelow.UI
         int oldWidth,oldHeight,oldQuality;FullScreenMode oldMode;float displayDeadline;
         AudioSource ambience,music,uiAudio;AudioClip moveClip,confirmClip,backClip;
         static readonly Color Parchment=new Color(.92f,.88f,.79f),Gold=new Color(.83f,.64f,.33f),Ember=new Color(1f,.55f,.2f);
-        public const string ControlsText="KEYBOARD / MOUSE                         DUALSHOCK 4\n\nWASD — Move                                  Left stick — Move\nMouse — Camera                               Right stick — Camera\nLMB — Basic attack                           R2 — Basic attack\nRMB — Weapon special attack                  R1 — Weapon special attack\nSpace — Dodge                                Cross — Dodge\nF — Deflect / hold Guard                     L1 — Deflect / hold Guard\nR — Echo Counter                             L2 — Echo Counter\nG — Ember Flare (25 Echo)                    D-pad up — Ember Flare\nMMB — Lock on / flick mouse to switch        R3 — Lock on / flick stick\nE — Interact / rest at Ember Shrine          Square — Interact / rest\nQ — Healing potion                           Triangle — Healing potion\nTab — Inventory                              Touchpad — Inventory\nEsc — Pause menu                             Options — Pause menu\n\nJournal: open Inventory, select the Journal slot, then Enter / Cross.\nSaving: rest at an Ember Shrine beside each checkpoint flame; attuned shrines allow fast travel.\nRed diamond above a foe: Perilous attack — cannot be deflected or guarded, dodge it.\nMenu: arrows / D-pad / left stick; Enter / Cross confirms; Esc / Circle returns.";
+        public const string ControlsText="KEYBOARD / MOUSE                         DUALSHOCK 4\n\nWASD — Bergerak                              Stik kiri — Bergerak\nMouse — Kamera                               Stik kanan — Kamera\nLMB — Serangan dasar                         R2 — Serangan dasar\nRMB — Serangan khusus senjata                R1 — Serangan khusus senjata\nSpasi — Menghindar                           Cross — Menghindar\nF — Tangkis / tahan untuk bertahan           L1 — Tangkis / tahan untuk bertahan\nR — Echo Counter                             L2 — Echo Counter\nG — Ember Flare (25 Echo)                    D-pad atas — Ember Flare\nMMB — Kunci target / gerakkan mouse          R3 — Kunci target / gerakkan stik\nE — Interaksi / istirahat di Ember Shrine    Square — Interaksi / istirahat\nQ — Ramuan penyembuh                         Triangle — Ramuan penyembuh\nTab — Inventaris                             Touchpad — Inventaris\nEsc — Menu jeda                              Options — Menu jeda\n\nJurnal: buka Inventaris, pilih slot Jurnal, lalu Enter / Cross.\nMenyimpan: beristirahat di Ember Shrine di dekat tiap api checkpoint; shrine yang sudah tersambung bisa dipakai untuk perjalanan cepat.\nBerlian merah di atas musuh: serangan berbahaya — tidak bisa ditangkis atau ditahan, hindari.\nMenu: panah / D-pad / stik kiri; Enter / Cross untuk memilih; Esc / Circle untuk kembali.";
 
         float W=>Screen.width/Scale; float H=>Screen.height/Scale; static float Scale=>Mathf.Max(.01f,Mathf.Min(Screen.width/1280f,Screen.height/720f));
         public bool HasSave=>slots.Any(s=>s!=null);
@@ -111,7 +112,7 @@ namespace TheHollowBelow.UI
         public bool LoadSlot(int slot)
         {
             if(Loading)return false;
-            if(slots[slot]==null){Error="Slot "+(slot+1)+" is empty.";return false;}
+            if(slots[slot]==null){Error="Slot "+(slot+1)+" kosong.";return false;}
             if(!SaveSystem.BeginLoad(slot,out string error)){Error=error;return false;}
             Loading=true;ui.Disable();return true;
         }
@@ -126,7 +127,7 @@ namespace TheHollowBelow.UI
                 switch(HomeItems[Selection])
                 {
                     case HomeItem.Continue:LoadSlot(RecentSlot);break;
-                    case HomeItem.LoadGame:if(HasSave)Open(Page.LoadGame);else Error="No save data yet. Begin a New Game and rest at an Ember Shrine.";break;
+                    case HomeItem.LoadGame:if(HasSave)Open(Page.LoadGame);else Error="Belum ada data simpan. Mulai Permainan Baru dan beristirahatlah di Ember Shrine.";break;
                     case HomeItem.NewGame:Open(Page.NewGame);{int free=Array.FindIndex(slots,s=>s==null);Selection=free>=0?free:0;}break;
                     case HomeItem.Settings:Open(Page.Settings);break;
                     case HomeItem.Controls:Open(Page.Controls);break;
@@ -246,10 +247,10 @@ namespace TheHollowBelow.UI
             if(CurrentPage==Page.Home&&!DisplayPending)DrawHome(w,h);else DrawPage(w,h);
             // Save-data indicator (top right) and version (bottom right).
             float since=Time.unscaledTime-openedAt;var right=new GUIStyle(small){alignment=TextAnchor.MiddleRight,fontSize=14};
-            if(since<1.6f){Shadowed(new Rect(w-330,18,280,24),"Checking for save data",right,new Color(.9f,.88f,.82f));Dot(new Vector2(w-34,30),12+Mathf.Sin(Time.unscaledTime*8)*4,new Color(.45f,.85f,1f,.9f));}
-            else{int count=slots.Count(s=>s!=null);Shadowed(new Rect(w-330,18,300,24),count>0?count+" save slot"+(count>1?"s":"")+" found":"No save data",right,new Color(.75f,.73f,.68f,Mathf.Clamp01(3.5f-since)));}
+            if(since<1.6f){Shadowed(new Rect(w-330,18,280,24),"Memeriksa data simpan",right,new Color(.9f,.88f,.82f));Dot(new Vector2(w-34,30),12+Mathf.Sin(Time.unscaledTime*8)*4,new Color(.45f,.85f,1f,.9f));}
+            else{int count=slots.Count(s=>s!=null);Shadowed(new Rect(w-330,18,300,24),count>0?count+" slot simpan ditemukan":"Belum ada data simpan",right,new Color(.75f,.73f,.68f,Mathf.Clamp01(3.5f-since)));}
             Shadowed(new Rect(w-260,h-34,230,22),"Ver. "+Application.version,right,new Color(.6f,.6f,.58f));
-            Shadowed(new Rect(0,h-34,w,22),Loading?"Opening the path…":Error!=""?Error:"The Hollow Below  ·  Original game project  ·  Asset credits in CREDITS",footer,Error!=""?new Color(1,.6f,.45f):new Color(.62f,.6f,.56f));
+            Shadowed(new Rect(0,h-34,w,22),Loading?"Membuka jalan…":Error!=""?Error:"The Hollow Below  ·  Proyek game orisinal  ·  Kredit aset ada di KREDIT",footer,Error!=""?new Color(1,.6f,.45f):new Color(.62f,.6f,.56f));
             GUI.matrix=matrix;
         }
 
@@ -262,13 +263,13 @@ namespace TheHollowBelow.UI
             Dot(c,520,new Color(.25f,.45f,.65f,.08f));
             Shadowed(new Rect(0,h*.3f-70,w,110),"THE HOLLOW BELOW",titleStyle,new Color(.88f,.87f,.84f),4);
             Fill(new Rect(w/2-300,h*.3f+44,600,1.5f),new Color(Gold.r,Gold.g,Gold.b,.55f));
-            Shadowed(new Rect(0,h*.3f+50,w,50),"EVERY MEMORY HAS MEANING",subtitleStyle,Gold,3);
+            Shadowed(new Rect(0,h*.3f+50,w,50),"SETIAP INGATAN PUNYA MAKNA",subtitleStyle,Gold,3);if(CurrentPage==Page.Home)Shadowed(new Rect(0,h*.3f+98,w,24),"Pulihkan ingatan yang hilang dan temukan enam nilai karakter: keberanian, kesabaran, empati, tanggung jawab, menghargai sesama, dan memahami konsekuensi.",footer,new Color(.86f,.8f,.66f));
             for(int i=0;i<HomeItems.Length;i++)
             {
                 var r=RowRect(i);bool selected=i==Selection&&!Loading;bool disabled=HomeItems[i]==HomeItem.LoadGame&&!HasSave;
                 if(selected)Brush(r,1);
-                string label=HomeItems[i]==HomeItem.Continue?"CONTINUE":HomeItems[i]==HomeItem.LoadGame?"LOAD GAME":HomeItems[i]==HomeItem.NewGame?"NEW GAME":HomeItems[i].ToString().ToUpperInvariant();
-                if(HomeItems[i]==HomeItem.Quit)label="QUIT GAME";
+                string label=HomeItems[i]==HomeItem.Continue?"LANJUTKAN":HomeItems[i]==HomeItem.LoadGame?"MUAT PERMAINAN":HomeItems[i]==HomeItem.NewGame?"PERMAINAN BARU":MenuLabel(HomeItems[i].ToString());
+                if(HomeItems[i]==HomeItem.Quit)label="KELUAR";
                 Shadowed(r,label,itemStyle,disabled?new Color(.5f,.48f,.45f):selected?new Color(1,.95f,.85f):new Color(.8f,.78f,.72f));
             }
             if(HasSave&&Selection<HomeItems.Length&&HomeItems[Selection]==HomeItem.Continue&&!Loading)
@@ -291,41 +292,41 @@ namespace TheHollowBelow.UI
         void DrawPage(float w,float h)
         {
             var p=PanelRect;GUI.Box(p,GUIContent.none,panelStyle);
-            string title=DisplayPending?"DISPLAY":CurrentPage==Page.LoadGame?"LOAD GAME":CurrentPage==Page.NewGame?"NEW GAME":CurrentPage==Page.Quit?"QUIT":CurrentPage.ToString().ToUpperInvariant();
+            string title=DisplayPending?"TAMPILAN":CurrentPage==Page.LoadGame?"MUAT PERMAINAN":CurrentPage==Page.NewGame?"PERMAINAN BARU":CurrentPage==Page.Quit?"KELUAR":MenuLabel(CurrentPage.ToString());
             Shadowed(new Rect(p.x+50,p.y+28,p.width-100,44),title,heading,Gold);
             Fill(new Rect(p.x+50,p.y+74,p.width-100,1.5f),new Color(Ember.r,Ember.g,Ember.b,.6f));
             if(DisplayPending)
             {
-                Shadowed(new Rect(p.x+50,p.y+150,p.width-100,90),"Keep these display settings?\nReverting in "+Mathf.CeilToInt(displayDeadline-Time.realtimeSinceStartup)+" seconds.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
-                Row(0,"KEEP",TextAnchor.MiddleCenter);Row(1,"REVERT",TextAnchor.MiddleCenter);return;
+                Shadowed(new Rect(p.x+50,p.y+150,p.width-100,90),"Pertahankan pengaturan tampilan ini?\nKembali ke semula dalam "+Mathf.CeilToInt(displayDeadline-Time.realtimeSinceStartup)+" detik.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
+                Row(0,"PERTAHANKAN",TextAnchor.MiddleCenter);Row(1,"KEMBALIKAN",TextAnchor.MiddleCenter);return;
             }
             if(CurrentPage==Page.LoadGame||CurrentPage==Page.NewGame)
             {
                 for(int i=0;i<SaveSystem.SlotCount;i++)DrawSlot(i,RowRect(i));
-                Row(SaveSystem.SlotCount,"BACK");
-                Shadowed(new Rect(p.x+330,p.yMax-58,p.width-380,40),CurrentPage==Page.NewGame?"Choose a slot for the new journey. An occupied slot asks before it is overwritten.":"Choose a journey to continue.",small,small.normal.textColor);
+                Row(SaveSystem.SlotCount,"KEMBALI");
+                Shadowed(new Rect(p.x+330,p.yMax-58,p.width-380,40),CurrentPage==Page.NewGame?"Pilih slot untuk perjalanan baru. Slot yang sudah terisi akan meminta konfirmasi sebelum ditimpa.":"Pilih perjalanan yang ingin dilanjutkan.",small,small.normal.textColor);
                 if(OverwritePending)
                 {
                     Fill(new Rect(0,0,w,h),new Color(0,0,0,.6f));var box=new Rect(w/2-360,250,720,250);GUI.Box(box,GUIContent.none,panelStyle);
                     var s=slots[overwriteSlot];
-                    Shadowed(new Rect(box.x+40,box.y+34,box.width-80,120),"Overwrite slot "+(overwriteSlot+1)+"?\n"+(s!=null?s.locationTitle+" — "+s.checkpointLabel+"  ·  Level "+s.level+"  ·  "+SaveData.FormatPlaytime(s.playtime):"")+"\nThis journey will be lost forever.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
-                    Row(0,"OVERWRITE",TextAnchor.MiddleCenter);Row(1,"CANCEL",TextAnchor.MiddleCenter);
+                    Shadowed(new Rect(box.x+40,box.y+34,box.width-80,120),"Timpa slot "+(overwriteSlot+1)+"?\n"+(s!=null?s.locationTitle+" — "+s.checkpointLabel+"  ·  Level "+s.level+"  ·  "+SaveData.FormatPlaytime(s.playtime):"")+"\nPerjalanan ini akan hilang selamanya.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
+                    Row(0,"TIMPA",TextAnchor.MiddleCenter);Row(1,"BATAL",TextAnchor.MiddleCenter);
                 }
                 return;
             }
-            if(CurrentPage==Page.Controls){Shadowed(new Rect(p.x+50,p.y+92,p.width-100,420),ControlsText,new GUIStyle(small){fontSize=16,wordWrap=false},Parchment);Row(0,"BACK");return;}
+            if(CurrentPage==Page.Controls){Shadowed(new Rect(p.x+50,p.y+92,p.width-100,420),ControlsText,new GUIStyle(small){fontSize=16,wordWrap=false},Parchment);Row(0,"KEMBALI");return;}
             if(CurrentPage==Page.Settings)
             {
-                var r=resolutions[resolution];string[] labels={"Master volume: "+Mathf.RoundToInt(PresentationSettings.Master*100)+"%","Music volume: "+Mathf.RoundToInt(PresentationSettings.Music*100)+"%","SFX / ambience volume: "+Mathf.RoundToInt(PresentationSettings.Sfx*100)+"%","Resolution: "+r.x+" x "+r.y,"Display: "+(fullscreen?"Fullscreen":"Windowed"),"Quality: "+QualitySettings.names[quality],"APPLY DISPLAY (15s confirmation)","BACK"};
+                var r=resolutions[resolution];string[] labels={"Volume utama: "+Mathf.RoundToInt(PresentationSettings.Master*100)+"%","Volume musik: "+Mathf.RoundToInt(PresentationSettings.Music*100)+"%","Volume efek / suasana: "+Mathf.RoundToInt(PresentationSettings.Sfx*100)+"%","Resolusi: "+r.x+" x "+r.y,"Mode layar: "+(fullscreen?"Layar penuh":"Jendela"),"Kualitas: "+QualitySettings.names[quality],"TERAPKAN TAMPILAN (konfirmasi 15 dtk)","KEMBALI"};
                 for(int i=0;i<8;i++)Row(i,labels[i]);
-                Shadowed(new Rect(p.xMax-300,p.y+100,250,260),"Left / Right adjusts the focused row.\n\nMouse: select a row, then use − / +.\n\nAudio preferences are remembered. Display changes need confirmation.",small,small.normal.textColor);
+                Shadowed(new Rect(p.xMax-300,p.y+100,250,260),"Kiri / Kanan mengubah baris yang dipilih.\n\nMouse: pilih baris, lalu gunakan − / +.\n\nPengaturan audio disimpan otomatis. Perubahan tampilan perlu dikonfirmasi.",small,small.normal.textColor);
                 var button=new GUIStyle(body){alignment=TextAnchor.MiddleCenter,fontSize=26};
                 foreach(var (rect,label) in new[]{(MinusRect,"−"),(PlusRect,"+")}){Fill(rect,new Color(.05f,.045f,.04f,.8f));Fill(new Rect(rect.x,rect.yMax-2,rect.width,2),Ember);Shadowed(rect,label,button,Parchment);}
                 return;
             }
-            if(CurrentPage==Page.Credits){Shadowed(new Rect(p.x+50,p.y+92,p.width-100,420),CreditPages[CreditPage],small,Parchment);Row(0,"PREVIOUS",TextAnchor.MiddleCenter);Row(1,"NEXT "+(CreditPage+1)+" / "+CreditPages.Length,TextAnchor.MiddleCenter);Row(2,"BACK",TextAnchor.MiddleCenter);return;}
-            Shadowed(new Rect(p.x+50,p.y+180,p.width-100,80),"Leave the Hollow?\nProgress since your last Ember Shrine save is not kept.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
-            Row(0,"QUIT GAME",TextAnchor.MiddleCenter);Row(1,"BACK",TextAnchor.MiddleCenter);
+            if(CurrentPage==Page.Credits){Shadowed(new Rect(p.x+50,p.y+92,p.width-100,420),CreditPages[CreditPage],small,Parchment);Row(0,"SEBELUMNYA",TextAnchor.MiddleCenter);Row(1,"BERIKUTNYA "+(CreditPage+1)+" / "+CreditPages.Length,TextAnchor.MiddleCenter);Row(2,"KEMBALI",TextAnchor.MiddleCenter);return;}
+            Shadowed(new Rect(p.x+50,p.y+180,p.width-100,80),"Tinggalkan Hollow?\nProgres sejak terakhir menyimpan di Ember Shrine tidak akan disimpan.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
+            Row(0,"KELUAR",TextAnchor.MiddleCenter);Row(1,"KEMBALI",TextAnchor.MiddleCenter);
         }
 
         void DrawSlot(int i,Rect r)
@@ -337,10 +338,10 @@ namespace TheHollowBelow.UI
             Dot(new Vector2(r.x+52,r.center.y),selected?64:46,s!=null?new Color(1,.55f,.2f,selected?.8f:.45f):new Color(.5f,.5f,.5f,.25f));
             Shadowed(new Rect(r.x+40,r.y,26,r.height),(i+1).ToString(),new GUIStyle(heading){alignment=TextAnchor.MiddleCenter,fontSize=26},Parchment);
             var title=new GUIStyle(body){font=HollowUIKit.TextBold,fontSize=24,wordWrap=false};
-            if(s==null){Shadowed(new Rect(r.x+110,r.y+38,r.width-140,34),"— Empty slot —",title,new Color(.6f,.58f,.54f));return;}
+            if(s==null){Shadowed(new Rect(r.x+110,r.y+38,r.width-140,34),"— Slot kosong —",title,new Color(.6f,.58f,.54f));return;}
             Shadowed(new Rect(r.x+110,r.y+14,r.width-140,30),s.locationTitle+"  —  "+s.checkpointLabel,title,selected?Color.white:Parchment);
-            Shadowed(new Rect(r.x+110,r.y+48,r.width-140,24),"Ethan  ·  Level "+s.level+"  ·  "+s.memories.Count+" memories  ·  Played "+SaveData.FormatPlaytime(s.playtime),small,new Color(.85f,.8f,.7f));
-            Shadowed(new Rect(r.x+110,r.y+74,r.width-140,24),"Saved "+s.SavedAtLocal.ToString("dddd, dd MMMM yyyy  HH:mm"),small,small.normal.textColor);
+            Shadowed(new Rect(r.x+110,r.y+48,r.width-140,24),"Ethan  ·  Level "+s.level+"  ·  "+s.memories.Count+" memori  ·  Waktu main "+SaveData.FormatPlaytime(s.playtime),small,new Color(.85f,.8f,.7f));
+            Shadowed(new Rect(r.x+110,r.y+74,r.width-140,24),"Disimpan "+s.SavedAtLocal.ToString("dddd, dd MMMM yyyy  HH:mm",TheHollowBelow.UI.Lokal.Id),small,small.normal.textColor);
         }
     }
 }

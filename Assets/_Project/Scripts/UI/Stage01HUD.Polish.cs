@@ -80,7 +80,7 @@ namespace TheHollowBelow.UI
                 float y = h * .42f; float rule = 420 * Mathf.SmoothStep(0, 1, Mathf.Clamp01(t / 1.1f));
                 Fill(new Rect(0, y - 60, w, 150), new Color(0, 0, 0, .35f * a));
                 var sub = cardSubStyle.normal.textColor; cardSubStyle.normal.textColor = new Color(.85f, .82f, .74f, a);
-                GUI.Label(new Rect(0, y - 52, w, 24), "REGION " + RegionNumerals[RegionIndex], cardSubStyle);
+                GUI.Label(new Rect(0, y - 52, w, 24), "WILAYAH " + RegionNumerals[RegionIndex], cardSubStyle);
                 ShadowText(new Rect(0, y - 26, w, 60), observedRegion.ToUpperInvariant(), cardStyle, new Color(Gold.r * 1.2f, Gold.g * 1.2f, Gold.b * 1.2f, a));
                 Fill(new Rect(w / 2 - rule / 2, y + 40, rule, 1.5f), new Color(1, .6f, .3f, .8f * a));
                 cardSubStyle.normal.textColor = sub;
@@ -92,7 +92,7 @@ namespace TheHollowBelow.UI
                 float y = h * .38f;
                 for (int i = 0; i < 20; i++) Fill(new Rect(0, y - 50 + i * 5, w, 5), new Color(0, 0, 0, .55f * a * (1 - Mathf.Abs(i - 10) / 10f)));
                 var style = new GUIStyle(cardStyle) { fontSize = 58 };
-                ShadowText(new Rect(0, y - 40, w, 70), "FOE VANQUISHED", style, new Color(1f, .78f, .4f, a));
+                ShadowText(new Rect(0, y - 40, w, 70), "MUSUH DITUMBANGKAN", style, new Color(1f, .78f, .4f, a));
                 var sub = cardSubStyle.normal.textColor; cardSubStyle.normal.textColor = new Color(.9f, .86f, .78f, a);
                 GUI.Label(new Rect(0, y + 30, w, 24), bannerBoss, cardSubStyle); cardSubStyle.normal.textColor = sub;
             }

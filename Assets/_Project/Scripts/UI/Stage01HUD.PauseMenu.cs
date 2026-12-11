@@ -11,17 +11,17 @@ namespace TheHollowBelow.UI
     {
         public enum PausePage { Main, Settings, Controls, Confirm }
         private enum PauseAction { Resume, Inventory, Retry, Load, Settings, Controls, Title, Quit }
-        private static readonly string[] PauseLabels = { "Resume", "Inventory & Journal", "Retry from Checkpoint", "Load Last Save", "Settings", "Controls", "Title Screen", "Quit Game" };
+        private static readonly string[] PauseLabels = { "Lanjutkan", "Inventaris & Jurnal", "Ulangi dari checkpoint", "Muat simpanan terakhir", "Pengaturan", "Kontrol", "Layar judul", "Keluar dari game" };
         private static readonly string[] PauseDescriptions =
         {
-            "Return to the Hollow.",
-            "Review equipment, items and recovered memories.",
-            "Return to the last checkpoint flame you touched. Progress since then is lost.",
-            "Reload the last Ember Shrine save of this slot.",
-            "Adjust master, music and effects volume.",
-            "Keyboard, mouse and controller bindings.",
-            "Leave the journey and return to the title screen.",
-            "Close the game."
+            "Kembali ke Hollow.",
+            "Lihat perlengkapan, item, dan memori yang telah dipulihkan.",
+            "Kembali ke api checkpoint terakhir yang kamu sentuh. Progres sejak saat itu akan hilang.",
+            "Muat ulang simpanan Ember Shrine terakhir di slot ini.",
+            "Atur volume utama, musik, dan efek.",
+            "Tombol keyboard, mouse, dan kontroler.",
+            "Tinggalkan perjalanan dan kembali ke layar judul.",
+            "Tutup game."
         };
         public PausePage CurrentPausePage { get; private set; }
         public int PauseIndex { get; private set; }
@@ -136,8 +136,8 @@ namespace TheHollowBelow.UI
             switch (action)
             {
                 case PauseAction.Retry: Restart(); return;
-                case PauseAction.Load: if (!SaveSystem.BeginLoad(SaveSystem.ActiveSlot, out error)) SaveSystem.Notify("CANNOT LOAD", error, false); return;
-                case PauseAction.Title: if (!SaveSystem.ReturnToTitle(out error)) SaveSystem.Notify("CANNOT LEAVE", error, false); return;
+                case PauseAction.Load: if (!SaveSystem.BeginLoad(SaveSystem.ActiveSlot, out error)) SaveSystem.Notify("TIDAK DAPAT MEMUAT", error, false); return;
+                case PauseAction.Title: if (!SaveSystem.ReturnToTitle(out error)) SaveSystem.Notify("TIDAK DAPAT KELUAR", error, false); return;
                 case PauseAction.Quit:
 #if UNITY_EDITOR
                     UnityEditor.EditorApplication.isPlaying = false;
@@ -154,13 +154,13 @@ namespace TheHollowBelow.UI
             {
                 switch (confirmAction)
                 {
-                    case PauseAction.Retry: return "Return to your last checkpoint?\n\nEverything since you last touched a checkpoint flame will be undone.";
+                    case PauseAction.Retry: return "Kembali ke checkpoint terakhir?\n\nSemua yang terjadi sejak kamu terakhir menyentuh api checkpoint akan dibatalkan.";
                     case PauseAction.Load:
                         var data = pauseSave;
-                        return "Load slot " + (SaveSystem.ActiveSlot + 1) + (data != null ? " — " + data.locationTitle + ", " + data.checkpointLabel + "\nSaved " + data.SavedAtLocal.ToString("dd MMM yyyy HH:mm") : "") +
-                            "?\n\nProgress since that save will be lost.";
-                    case PauseAction.Title: return "Return to the title screen?\n\nProgress since your last Ember Shrine save will be lost.";
-                    default: return "Quit the game?\n\nProgress since your last Ember Shrine save will be lost.";
+                        return "Muat slot " + (SaveSystem.ActiveSlot + 1) + (data != null ? " — " + data.locationTitle + ", " + data.checkpointLabel + "\nDisimpan " + data.SavedAtLocal.ToString("dd MMM yyyy HH:mm", TheHollowBelow.UI.Lokal.Id) : "") +
+                            "?\n\nProgres sejak simpanan itu akan hilang.";
+                    case PauseAction.Title: return "Kembali ke layar judul?\n\nProgres sejak terakhir menyimpan di Ember Shrine akan hilang.";
+                    default: return "Keluar dari game?\n\nProgres sejak terakhir menyimpan di Ember Shrine akan hilang.";
                 }
             }
         }
@@ -243,30 +243,30 @@ namespace TheHollowBelow.UI
 
             // Location + journey summary (right).
             var session = WorldSession.Instance;
-            string checkpoint = session != null && session.CheckpointId != null ? SaveSystem.Pretty(session.CheckpointId) : "Unmarked path";
+            string checkpoint = session != null && session.CheckpointId != null ? SaveSystem.Pretty(session.CheckpointId) : "Jalan tanpa nama";
             ShadowText(new Rect(w - 520, h - 206, 490, 70), Status.Title + ":\n" + checkpoint, locationStyle, new Color(1, .7f, .4f));
             var summary = new GUIStyle(smallStyle) { alignment = TextAnchor.UpperRight };
             string played = session != null ? SaveData.FormatPlaytime(session.Playtime) : "--:--:--";
             var save = pauseSave;
-            ShadowText(new Rect(w - 520, 30, 490, 22), "ETHAN  ·  LEVEL " + rpg.Level + "  ·  " + (memory != null ? memory.Count : 0) + " MEMORIES  ·  " + played, summary, new Color(.85f, .82f, .74f));
-            ShadowText(new Rect(w - 520, 52, 490, 22), "SLOT " + (SaveSystem.ActiveSlot + 1) + "  ·  " + (save != null ? "Last saved " + save.SavedAtLocal.ToString("dd MMM HH:mm") + " at " + save.checkpointLabel : "No shrine save yet"), summary, new Color(.7f, .68f, .62f));
+            ShadowText(new Rect(w - 520, 30, 490, 22), "ETHAN  ·  LEVEL " + rpg.Level + "  ·  " + (memory != null ? memory.Count : 0) + " MEMORI  ·  " + ValueCount() + " NILAI  ·  " + played, summary, new Color(.85f, .82f, .74f));
+            ShadowText(new Rect(w - 520, 52, 490, 22), "SLOT " + (SaveSystem.ActiveSlot + 1) + "  ·  " + (save != null ? "Terakhir disimpan " + save.SavedAtLocal.ToString("dd MMM HH:mm", TheHollowBelow.UI.Lokal.Id) + " di " + save.checkpointLabel : "Belum ada simpanan di shrine"), summary, new Color(.7f, .68f, .62f));
             // Description strip (bottom right) with angled ember rule.
             var strip = new Rect(w - 700, h - 96, 700, 70);
             for (int i = 0; i < 40; i++) Fill(new Rect(strip.x + i * 4 - 40, strip.y - i * .9f + 36, 6, 2), new Color(Ember.r, Ember.g, Ember.b, .8f));
             Fill(new Rect(strip.x, strip.y, strip.width, 1.6f), new Color(Ember.r, Ember.g, Ember.b, .9f));
             Fill(new Rect(strip.x, strip.y + 2, strip.width, strip.height), new Color(0, 0, 0, .55f));
             string description = CurrentPausePage == PausePage.Main ? PauseDescriptions[PauseIndex] :
-                CurrentPausePage == PausePage.Settings ? "Left / Right adjusts the selected volume. Saved automatically." :
-                CurrentPausePage == PausePage.Controls ? "Confirm or Back returns to the menu." : "Choose carefully.";
+                CurrentPausePage == PausePage.Settings ? "Kiri / Kanan mengatur volume terpilih. Tersimpan otomatis." :
+                CurrentPausePage == PausePage.Controls ? "Pilih atau Kembali untuk ke menu." : "Pilihlah dengan cermat.";
             ShadowText(new Rect(strip.x + 40, strip.y + 14, strip.width - 70, 44), description, bodyStyle, Parchment);
-            ShadowText(new Rect(44, h - 40, 600, 24), Hint("Arrows / Mouse  Select     Enter  Confirm     Esc  Back", "D-pad  Select     Cross  Confirm     Circle  Back", "D-pad  Select     South  Confirm     East  Back"), smallStyle, new Color(.75f, .72f, .66f));
+            ShadowText(new Rect(44, h - 40, 600, 24), Hint("Panah / Mouse  Pilih     Enter  Konfirmasi     Esc  Kembali", "D-pad  Pilih     Cross  Konfirmasi     Circle  Kembali", "D-pad  Pilih     South  Konfirmasi     East  Kembali"), smallStyle, new Color(.75f, .72f, .66f));
         }
 
         private void DrawPausePage(float w, float h, Vector2 mouse, bool mouseMoved, Event e)
         {
             float x = 470, y = 120, width = Mathf.Min(720, w - 520), height = CurrentPausePage == PausePage.Controls ? 440 : 330;
             Panel(new Rect(x, y, width, height), "panel_ornate", 26);
-            string title = CurrentPausePage == PausePage.Settings ? "SETTINGS" : CurrentPausePage == PausePage.Controls ? "CONTROLS" : PauseLabels[(int)confirmAction].ToUpperInvariant();
+            string title = CurrentPausePage == PausePage.Settings ? "PENGATURAN" : CurrentPausePage == PausePage.Controls ? "KONTROL" : PauseLabels[(int)confirmAction].ToUpperInvariant();
             Icon(new Rect(x + 32, y + 28, 32, 32), CurrentPausePage == PausePage.Settings ? "settings" : CurrentPausePage == PausePage.Controls ? "info" : "warning");
             Text(new Rect(x + 76, y + 26, width - 108, 36), title, titleStyle);
             Divider(x + 32, y + 70, width - 64, .9f);
@@ -274,12 +274,12 @@ namespace TheHollowBelow.UI
             {
                 var controls = new GUIStyle(smallStyle) { fontSize = 14, wordWrap = false };
                 Text(new Rect(x + 32, y + 80, width - 64, 300), MainMenuPresentation.ControlsText, controls);
-                PageButton(0, new Rect(x + 32, y + height - 62, 220, 40), "Back", mouse, mouseMoved, e);
+                PageButton(0, new Rect(x + 32, y + height - 62, 220, 40), "Kembali", mouse, mouseMoved, e);
                 return;
             }
             if (CurrentPausePage == PausePage.Settings)
             {
-                string[] labels = { "Master volume", "Music volume", "Effects / ambience volume", "Back" };
+                string[] labels = { "Volume utama", "Volume musik", "Volume efek / suasana", "Kembali" };
                 float[] values = { PresentationSettings.Master, PresentationSettings.Music, PresentationSettings.Sfx };
                 for (int i = 0; i < 4; i++)
                 {
@@ -302,8 +302,8 @@ namespace TheHollowBelow.UI
                 return;
             }
             Text(new Rect(x + 32, y + 86, width - 64, 140), ConfirmText);
-            PageButton(0, new Rect(x + 32, y + height - 70, (width - 84) / 2, 44), "Yes", mouse, mouseMoved, e);
-            PageButton(1, new Rect(x + 52 + (width - 84) / 2, y + height - 70, (width - 84) / 2, 44), "No", mouse, mouseMoved, e);
+            PageButton(0, new Rect(x + 32, y + height - 70, (width - 84) / 2, 44), "Ya", mouse, mouseMoved, e);
+            PageButton(1, new Rect(x + 52 + (width - 84) / 2, y + height - 70, (width - 84) / 2, 44), "Tidak", mouse, mouseMoved, e);
         }
 
         private void PageButton(int index, Rect rect, string label, Vector2 mouse, bool mouseMoved, Event e)
@@ -320,6 +320,12 @@ namespace TheHollowBelow.UI
             ShadowText(new Rect(rect.x + 18, rect.y, rect.width - 20, rect.height), label, new GUIStyle(bodyStyle) { alignment = TextAnchor.MiddleLeft }, selected ? Color.white : Parchment);
         }
 
+        private int ValueCount()
+        {
+            int n = 0; var seen = new System.Collections.Generic.HashSet<string>();
+            for (int i = 0; memory != null && i < memory.Count; i++) { var e = memory.GetEcho(i); if (e != null && !string.IsNullOrEmpty(e.CharacterValue) && seen.Add(e.CharacterValue)) n++; }
+            return n;
+        }
         private void DrawSaveNotice(float w, float h)
         {
             if (!SaveSystem.NoticeVisible) return;
@@ -334,7 +340,7 @@ namespace TheHollowBelow.UI
             Fill(new Rect(rect.x, rect.y, rect.width, 2), new Color(accent.r, accent.g, accent.b, a)); Fill(new Rect(rect.x, rect.yMax - 2, rect.width, 2), new Color(accent.r, accent.g, accent.b, a * .6f));
             float pulse = .8f + Mathf.Sin(Time.unscaledTime * 4) * .2f;
             Dot(new Vector2(rect.x + 42, rect.center.y), 54 * pulse, new Color(accent.r, accent.g * .9f, accent.b, .75f * a));
-            string glyph = !SaveSystem.NoticeSuccess ? "warning" : SaveSystem.NoticeTitle.StartsWith("QUEST COMPLETE") ? "trophy" : SaveSystem.NoticeTitle.Contains("ECHOES") ? "check" : "fire";
+            string glyph = !SaveSystem.NoticeSuccess ? "warning" : SaveSystem.NoticeTitle.StartsWith("MISI SELESAI") ? "trophy" : SaveSystem.NoticeTitle.Contains("ECHO") ? "check" : "fire";
             GUI.color = new Color(1, .95f, .82f, a); GUI.DrawTexture(new Rect(rect.x + 28, rect.center.y - 14, 28, 28), Art(glyph), ScaleMode.ScaleToFit); GUI.color = new Color(1, 1, 1, a);
             var heading = new GUIStyle(headingStyle) { fontSize = 19 }; heading.normal.textColor = new Color(accent.r, accent.g, accent.b, a);
             GUI.Label(new Rect(rect.x + 82, rect.y + 12, rect.width - 100, 26), SaveSystem.NoticeTitle, heading);

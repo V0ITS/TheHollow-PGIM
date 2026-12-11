@@ -16,7 +16,7 @@ namespace TheHollowBelow.Memory
             recipient = player;
             if(isActiveAndEnabled){recipient.OnChanged += RefreshVisual;RefreshVisual();}
         }
-        public override string Prompt => "Recover Memory: " + (definition != null ? definition.DisplayName : "Unknown");
+        public override string Prompt => "Pulihkan Memori: " + (definition != null ? definition.DisplayName : "Tak Dikenal");
         public override string InputPrompt => "[E] " + Prompt + " | [Square]";
         public override float GetInteractionRadius(float defaultRadius) => Mathf.Max(.1f, interactionRadius);
         public override bool IsAvailable => definition != null && recipient != null && !recipient.IsCollected(definition.Id);

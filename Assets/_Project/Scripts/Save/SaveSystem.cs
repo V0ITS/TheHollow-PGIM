@@ -45,13 +45,13 @@ namespace TheHollowBelow.Save
                 if (data == null || data.version > SaveData.CurrentVersion || string.IsNullOrEmpty(data.checkpointRegion)) return null;
                 data.slot = slot; return data;
             }
-            catch (Exception e) { Debug.LogWarning("Save slot " + (slot + 1) + " unreadable: " + e.Message); return null; }
+            catch (Exception e) { Debug.LogWarning("Slot simpan " + (slot + 1) + " unreadable: " + e.Message); return null; }
         }
 
         public static bool Write(int slot, SaveData data, out string error)
         {
             error = null;
-            if (data == null || slot < 0 || slot >= SlotCount) { error = "Nothing to save."; return false; }
+            if (data == null || slot < 0 || slot >= SlotCount) { error = "Tidak ada yang bisa disimpan."; return false; }
             try
             {
                 System.IO.Directory.CreateDirectory(Directory);
@@ -97,34 +97,34 @@ namespace TheHollowBelow.Save
         public static bool BeginNewGame(int slot, out string error)
         {
             ActiveSlot = Mathf.Clamp(slot, 0, SlotCount - 1); pendingLoad = null; pendingNewGame = true;
-            return LoadScene(GameScene, "Forsaken Gate", "Descending to ", out error);
+            return LoadScene(GameScene, "Forsaken Gate", "Turun ke ", out error);
         }
 
         public static bool BeginLoad(int slot, out string error)
         {
             var data = Read(slot);
-            if (data == null) { error = "Save slot " + (slot + 1) + " is empty or unreadable."; return false; }
+            if (data == null) { error = "Slot simpan " + (slot + 1) + " kosong atau tidak dapat dibaca."; return false; }
             ActiveSlot = slot; pendingLoad = data; pendingNewGame = false;
-            return LoadScene(GameScene, data.locationTitle, "Returning to ", out error);
+            return LoadScene(GameScene, data.locationTitle, "Kembali ke ", out error);
         }
 
         public static bool ReturnToTitle(out string error)
-        { pendingLoad = null; pendingNewGame = false; return LoadScene(MenuScene, "the surface", "Ascending to ", out error); }
+        { pendingLoad = null; pendingNewGame = false; return LoadScene(MenuScene, "permukaan", "Naik ke ", out error); }
 
         private static bool LoadScene(string path, string title, string heading, out string error)
         {
             error = null;
-            if (SceneLoading || StageTravel.IsLoading) { error = "Already travelling."; return false; }
+            if (SceneLoading || StageTravel.IsLoading) { error = "Perjalanan sedang berlangsung."; return false; }
             try
             {
                 StageTravel.ResetForNewGame(); Time.timeScale = 0; AudioListener.pause = false;
 #if UNITY_EDITOR
                 var op = UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(path, new LoadSceneParameters(LoadSceneMode.Single));
 #else
-                if (!Application.CanStreamedLevelBeLoaded(path)) throw new InvalidOperationException("Scene is missing from this build.");
+                if (!Application.CanStreamedLevelBeLoaded(path)) throw new InvalidOperationException("Scene tidak ada di build ini.");
                 var op = SceneManager.LoadSceneAsync(path, LoadSceneMode.Single);
 #endif
-                if (op == null) throw new InvalidOperationException("Unable to load the scene.");
+                if (op == null) throw new InvalidOperationException("Scene tidak dapat dimuat.");
                 SceneLoading = true; op.completed += _ => SceneLoading = false;
                 StageTransitionPresentation.Begin(op, title, heading);
                 return true;
@@ -150,7 +150,7 @@ namespace TheHollowBelow.Save
         {
             error = null;
             var rpg = player.GetComponent<PlayerRpg>();
-            if (data.items == null || data.items.Count != rpg.Inventory.Capacity) { error = "Save inventory layout does not match this build."; return null; }
+            if (data.items == null || data.items.Count != rpg.Inventory.Capacity) { error = "Susunan inventaris di data simpan tidak cocok dengan build ini."; return null; }
             var items = Index<ItemDefinition>(d => d.Id, rpg.Potion);
             var echoes = Index<MemoryEchoDefinition>(d => d.Id, null);
             var snapshot = new PlayerRpg.SessionSnapshot
@@ -163,7 +163,7 @@ namespace TheHollowBelow.Save
             {
                 var saved = data.items[i];
                 if (string.IsNullOrEmpty(saved.id) || saved.quantity <= 0) continue;
-                if (!items.TryGetValue(saved.id, out var item)) { error = "Unknown item '" + saved.id + "' in save."; return null; }
+                if (!items.TryGetValue(saved.id, out var item)) { error = "Item tak dikenal '" + saved.id + "' di data simpan."; return null; }
                 snapshot.Items[i] = item; snapshot.Quantities[i] = Mathf.Min(saved.quantity, item.MaxStack);
             }
             if (snapshot.Equipped >= 0 && (snapshot.Equipped >= snapshot.Items.Length || snapshot.Items[snapshot.Equipped] == null)) snapshot.Equipped = -1;

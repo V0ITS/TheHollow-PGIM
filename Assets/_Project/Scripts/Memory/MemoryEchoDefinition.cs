@@ -14,6 +14,9 @@ namespace TheHollowBelow.Memory
         [SerializeField, TextArea(3, 12)] private string lore;
         [SerializeField, TextArea(2, 4)] private string reflection;
         [SerializeField] private string source;
+        // Character-education layer: the value this memory teaches and a one-line lesson the player can carry outside the game.
+        [SerializeField] private string characterValue;
+        [SerializeField, TextArea(2, 4)] private string lesson;
         [SerializeField] private EchoCategory category;
         [SerializeField] private string abilityUnlockId;
         [SerializeField] private string narrativeFlag;
@@ -24,6 +27,8 @@ namespace TheHollowBelow.Memory
         public string Reflection => reflection;
         public string Lore => lore + (reconstruction != null ? "\n\n" + reconstruction.ClueFor(this) : "");
         public string Source => source;
+        public string CharacterValue => characterValue;
+        public string Lesson => lesson;
         public EchoCategory Category => category;
         public string AbilityUnlockId => abilityUnlockId;
         public string NarrativeFlag => narrativeFlag;

@@ -27,10 +27,10 @@ namespace TheHollowBelow.Save
             var color = GUI.color; int depth = GUI.depth; GUI.depth = -9000;
             GUI.color = new Color(.015f, .02f, .027f, alpha); GUI.DrawTexture(new Rect(0, 0, Screen.width, Screen.height), Texture2D.whiteTexture);
             GUI.color = new Color(.95f, .62f, .3f, alpha * .9f);
-            GUI.Label(new Rect(0, Screen.height * .46f, Screen.width, 60), "Rekindling the Ember Shrine", style);
+            GUI.Label(new Rect(0, Screen.height * .46f, Screen.width, 60), "Menyalakan kembali Ember Shrine", style);
             GUI.color = new Color(.86f, .83f, .72f, alpha * .8f);
             int dots = 1 + (int)(Time.unscaledTime * 3) % 3;
-            GUI.Label(new Rect(0, Screen.height * .55f, Screen.width, 45), "Returning to " + location + new string('.', dots), small);
+            GUI.Label(new Rect(0, Screen.height * .55f, Screen.width, 45), "Kembali ke " + location + new string('.', dots), small);
             GUI.color = color; GUI.depth = depth;
         }
     }

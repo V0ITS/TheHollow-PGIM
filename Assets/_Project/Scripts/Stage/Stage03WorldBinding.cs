@@ -14,7 +14,7 @@ namespace TheHollowBelow.Stage
         }
         public void EnterWorld(bool firstEntry)
         {
-            if(firstEntry)Notify("An archive of forgotten lives. Recover its three memories; their symbols will restore the seal.",9);
+            if(firstEntry)Notify("Arsip kehidupan yang terlupakan. Pulihkan tiga memorinya; simbol-simbolnya akan memulihkan segel.",9);
         }
         public void CaptureWorld(RegionState state)
         {

@@ -7,7 +7,7 @@ namespace TheHollowBelow.Stage
         [SerializeField] private Stage05Progress stage;
         [SerializeField] private HollowEnding choice;
         public HollowEnding Choice => choice;
-        public override string Prompt => "Lay your hand upon the heart of the seal";
+        public override string Prompt => "Letakkan tanganmu di jantung segel";
         public override string InputPrompt => "[E] " + Prompt + " | [Square]";
         // Only the altar of the fate Ethan's deeds have earned answers; the other stays cold.
         public override bool IsAvailable => stage.BossDefeated && !stage.IsComplete && !stage.ChoicePending && choice == stage.DeterminedEnding;

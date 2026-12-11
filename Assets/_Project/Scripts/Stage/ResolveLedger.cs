@@ -44,12 +44,19 @@ namespace TheHollowBelow.Stage
             int echoes = memory != null ? memory.Count : 0;
             var lines = new List<string>
             {
-                echoes == 0 ? "You carried no one's memory out of the dark." : "You carried " + echoes + (echoes == 1 ? " memory" : " memories") + " of the forgotten.",
-                Readings > 0 ? "You read " + Readings + (Readings == 1 ? " inscription" : " inscriptions") + " others had left to be found." : "You passed the old inscriptions by.",
-                "You knelt at the Ember Shrines " + ShrineRests + (ShrineRests == 1 ? " time" : " times") + " and turned aside " + Parries + (Parries == 1 ? " blow." : " blows."),
-                Deathblows > 0 ? "You ended " + Deathblows + " broken foes without pause." : "You never struck a broken foe in cold haste.",
-                Deaths > 0 ? "The Hollow brought you low " + Deaths + (Deaths == 1 ? " time." : " times.") : "The Hollow never brought you low.",
+                echoes == 0 ? "Kamu tidak membawa ingatan siapa pun keluar dari kegelapan." : "Kamu membawa " + echoes + " memori milik mereka yang terlupakan.",
+                Readings > 0 ? "Kamu membaca " + Readings + " prasasti yang ditinggalkan orang lain untuk ditemukan." : "Kamu melewati prasasti-prasasti tua begitu saja.",
+                "Kamu berlutut di Ember Shrine " + ShrineRests + " kali dan menangkis " + Parries + " serangan.",
+                Deathblows > 0 ? "Kamu menghabisi " + Deathblows + " musuh yang tak berdaya tanpa ragu." : "Kamu tidak pernah menyerang musuh tak berdaya dengan tergesa-gesa.",
+                Deaths > 0 ? "Hollow menjatuhkanmu " + Deaths + " kali." : "Hollow tidak pernah menjatuhkanmu.",
             };
+            var values = new List<string>();
+            for (int i = 0; memory != null && i < memory.Count; i++)
+            {
+                var e = memory.GetEcho(i);
+                if (e != null && !string.IsNullOrEmpty(e.CharacterValue) && !values.Contains(e.CharacterValue)) values.Add(e.CharacterValue);
+            }
+            lines.Add(values.Count > 0 ? "Nilai karakter yang kamu temukan: " + string.Join(", ", values.ToArray()) + "." : "Kamu belum menemukan nilai karakter apa pun dari ingatan mereka.");
             return string.Join(" ", lines.ToArray());
         }
     }

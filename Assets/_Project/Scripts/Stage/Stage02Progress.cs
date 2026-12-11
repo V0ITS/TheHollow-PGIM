@@ -27,15 +27,15 @@ namespace TheHollowBelow.Stage
         public int PuzzleProgress { get; private set; }
         public bool PuzzleSolved { get; private set; }
         public int FailedAttempts { get; private set; }
-        public string ContextHint => FailedAttempts < 2 ? "Inspect the sluice diagram and the lever function plates. The keeper's Echo explains why water pressure matters." :
-            "Optional hint: opening a loaded gate is unsafe. First stop incoming water, then empty the basin; only an empty basin releases the gate.";
+        public string ContextHint => FailedAttempts < 2 ? "Periksa diagram pintu air dan lempeng fungsi tuas. Echo sang penjaga menjelaskan mengapa tekanan air penting." :
+            "Petunjuk opsional: membuka gerbang yang tertahan air itu berbahaya. Hentikan dulu air yang masuk, lalu kosongkan kolam; hanya kolam kosong yang melepaskan gerbang.";
         public bool SwordCollected { get; private set; }
         public int CompletionCount { get; private set; }
         public bool IsComplete => CompletionCount > 0;
         public int SequenceLength => sequence.Length;
-        public string ObjectiveText => new[] { "Explore the Drowned Halls", "Find a way through the reservoir", "Discover the lever sequence",
-            "Activate the three levers", "Enter the Drainage Passage", "The Drowned Halls Cleared" }[objective];
-        public string ProgressText => $"Levers: {PuzzleProgress}/{SequenceLength} | Iron Sword: {(SwordCollected ? "Collected" : "Available after puzzle")}";
+        public string ObjectiveText => new[] { "Jelajahi Drowned Halls", "Cari jalan melewati waduk", "Temukan urutan tuas",
+            "Aktifkan ketiga tuas", "Masuki Drainage Passage", "The Drowned Halls tuntas" }[objective];
+        public string ProgressText => $"Tuas: {PuzzleProgress}/{SequenceLength} | Pedang Besi: {(SwordCollected ? "Didapat" : "Tersedia setelah teka-teki")}";
         public string Feedback { get; private set; }
         public bool FeedbackVisible => Time.unscaledTime < feedbackUntil;
         public event Action OnRestarting;
@@ -53,7 +53,7 @@ namespace TheHollowBelow.Stage
             if (incoming != null) incoming.Restore(player);
             entry = new PlayerStageSnapshot(player); Time.timeScale = 1;
             respawn.SetCheckpoint(startingCheckpoint); player.SuppressActionsThisFrame(); health.GrantInvulnerability(2);
-            Notify("Water whispers beneath the stones. The drainage gate must lead onward.", 8);
+            Notify("Air berbisik di bawah bebatuan. Gerbang pembuangan pasti mengarah lebih jauh.", 8);
         }
         public void Notify(string message, float seconds = 4) { Feedback = message; feedbackUntil = Time.unscaledTime + seconds; }
         public void EnterArea(int index)
@@ -73,8 +73,8 @@ namespace TheHollowBelow.Stage
             if (sequence[PuzzleProgress] != id)
             {
                 PuzzleProgress = 0; FailedAttempts++;
-                Notify("Wrong order: pressure trips the safety latch. All levers reset (0/3); no damage or lost items." +
-                    (FailedAttempts >= 2 ? " Inspect the sluice diagram for a hint." : " Compare the function plates."), 9);
+                Notify("Urutan salah: tekanan memicu kait pengaman. Semua tuas kembali (0/3); tidak ada kerusakan atau item yang hilang." +
+                    (FailedAttempts >= 2 ? " Periksa diagram pintu air untuk petunjuk." : " Bandingkan lempeng-lempeng fungsi."), 9);
             }
             else
             {
@@ -82,9 +82,9 @@ namespace TheHollowBelow.Stage
                 if (PuzzleProgress == sequence.Length)
                 {
                     PuzzleSolved = true; objective = 4; gate.Open();
-                    Notify("The drainage gate opens. An Iron Sword rests beside the passage.", 7);
+                    Notify("Gerbang pembuangan terbuka. Sebilah Pedang Besi tergeletak di samping lorong.", 7);
                 }
-                else Notify($"Lever accepted — {PuzzleProgress}/{sequence.Length}. " + (id == 2 ? "Inlet closed; no new water enters." : "Drain open; pressure falls."), 6);
+                else Notify($"Tuas diterima — {PuzzleProgress}/{sequence.Length}. " + (id == 2 ? "Saluran masuk tertutup; tidak ada air baru yang masuk." : "Pembuangan terbuka; tekanan menurun."), 6);
             }
             OnPuzzleChanged?.Invoke(); return true;
         }
@@ -92,14 +92,14 @@ namespace TheHollowBelow.Stage
         {
             if (!CanProgress || player.State != CombatState.Normal || !PuzzleSolved || SwordCollected) return false;
             if (!player.GetComponent<PlayerRpg>().Inventory.TryAdd(ironSword, 1))
-            { Notify("Inventory full. Make room, then return for the Iron Sword."); return false; }
-            SwordCollected = true; Notify("Iron Sword acquired (+2 ATK). Equip it from Inventory; Rusty Sword is retained.", 7); return true;
+            { Notify("Inventaris penuh. Kosongkan tempat, lalu kembali untuk mengambil Pedang Besi."); return false; }
+            SwordCollected = true; Notify("Pedang Besi didapat (+2 Serangan). Pakai dari Inventaris; Pedang Berkarat tetap disimpan.", 7); return true;
         }
         public bool CompleteStage()
         {
             if (!CanProgress || !PuzzleSolved || !gate.IsOpen) return false;
             CompletionCount++; objective = 5; if(worldRegion == null){player.SuppressActionsThisFrame(); Time.timeScale = 0;}
-            Notify("Beyond the drainage passage lies the Forgotten Archive.", 8); return true;
+            Notify("Di balik lorong pembuangan terbentang Forgotten Archive.", 8); return true;
         }
         private void BeforeRespawn() { foreach (var enemy in enemies) if (restarting || !enemy.Health.IsDead) enemy.ResetEnemy(); }
         private void AfterRespawn() { health.GrantInvulnerability(2); player.SuppressActionsThisFrame(); }
@@ -111,7 +111,7 @@ namespace TheHollowBelow.Stage
             objective = PuzzleProgress = CompletionCount = FailedAttempts = 0; PuzzleSolved = SwordCollected = false; lastLeverFrame = -1;
             gate.ResetGate(); respawn.SetCheckpoint(startingCheckpoint); respawn.ResetToCheckpoint();
             entry.Restore(player); health.GrantInvulnerability(2); player.SuppressActionsThisFrame();
-            restarting = false; OnPuzzleChanged?.Invoke(); Notify("Drowned Halls restarted from your arrival loadout.");
+            restarting = false; OnPuzzleChanged?.Invoke(); Notify("Drowned Halls diulang dengan perlengkapan saat kamu tiba.");
         }
     }
 }

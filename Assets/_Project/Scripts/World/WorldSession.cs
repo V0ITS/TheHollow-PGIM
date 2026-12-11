@@ -145,8 +145,8 @@ namespace TheHollowBelow.World
         public bool TravelTo(string regionId, string checkpointId, out string error)
         {
             error = null;
-            if(Restoring || publishingRestore || !ShrineNetwork.IsAttuned(regionId, checkpointId)){ error = "That shrine's flame does not know you."; return false; }
-            var data = CaptureSave(); if(data == null){ error = "No committed journey to travel from."; return false; }
+            if(Restoring || publishingRestore || !ShrineNetwork.IsAttuned(regionId, checkpointId)){ error = "Api shrine itu belum mengenalmu."; return false; }
+            var data = CaptureSave(); if(data == null){ error = "Belum ada perjalanan tersimpan untuk memulai perpindahan."; return false; }
             data.checkpointRegion = regionId; data.checkpointId = checkpointId;
             return ApplySave(data, out error);
         }
@@ -186,7 +186,7 @@ namespace TheHollowBelow.World
         {
             error = null;
             if(data == null || data.checkpointRegion == null || !loaded.TryGetValue(data.checkpointRegion, out var region) || region.Resolve(data.checkpointId) == null)
-            { error = "The saved shrine no longer exists in this world."; return false; }
+            { error = "Shrine yang tersimpan sudah tidak ada di dunia ini."; return false; }
             var player = SaveSystem.ReadPlayer(data, Player, out error); if(player == null)return false;
             var states = new Dictionary<string, RegionState>();
             foreach(var saved in data.regions)
@@ -210,7 +210,7 @@ namespace TheHollowBelow.World
                 return true;
             }
             committed = oldCommitted; playerSnapshot = oldPlayer; energy = oldEnergy; cooldown = oldCooldown; CheckpointRegion = oldRegion; CheckpointId = oldId;
-            error = "The world was not ready to restore this save."; return false;
+            error = "Dunia belum siap memulihkan data simpan ini."; return false;
         }
         public bool CanUnload(WorldRegion region) => !Restoring && !publishingRestore && region != null && loaded.ContainsKey(region.Id)
             && Current != region && CheckpointRegion != region.Id && !region.GameplayActive && region.SafeToUnload;
