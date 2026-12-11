@@ -2042,7 +2042,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 64829288}
-  m_Text: "Periksa: Catatan perbekalan penjaga"
+  m_Text: 'Periksa: Catatan perbekalan penjaga'
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -6869,7 +6869,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 199229881}
-  m_Text: "Gembok cincin terbelah"
+  m_Text: Gembok cincin terbelah
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -30574,7 +30574,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 742353409}
-  m_Text: "Terpalang dari sisi seberang"
+  m_Text: Terpalang dari sisi seberang
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -33283,7 +33283,7 @@ Transform:
   m_GameObject: {fileID: 807257631}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.0000005, z: 0}
+  m_LocalPosition: {x: 0, y: 1.1000001, z: 0}
   m_LocalScale: {x: 0.6666667, y: 50, z: 0.6666667}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -37804,9 +37804,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.shortcut
-  action: "Angkat palangnya"
+  action: Angkat palangnya
   pulledMessage: 
-  completeMessage: "Palangnya terlepas. Jalan pintas kini menghubungkan barak dengan koridor tempatmu terbangun."
+  completeMessage: Palangnya terlepas. Jalan pintas kini menghubungkan barak dengan koridor tempatmu terbangun.
   partners: []
   opens:
   - {fileID: 330942032}
@@ -37815,7 +37815,7 @@ MonoBehaviour:
   handleOn: {x: 0, y: 0, z: 70}
   handleSlide: {x: -1.2, y: 0.5, z: 0}
   onlyFrom: {x: -1, y: 0, z: 0}
-  wrongSideMessage: "Terpalang dari sisi seberang."
+  wrongSideMessage: Terpalang dari sisi seberang.
   interactionRadius: 2.6
   cue: {fileID: 0}
   hideWhenDone:
@@ -38653,8 +38653,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.StageClue
   stage: {fileID: 456233938}
-  title: "Catatan perbekalan penjaga"
-  text: "Perbekalan dihitung di sini. Sang penjaga mengunci kembaran gembok itu di ruang simpan jaga. Jerujinya digerakkan dua pemberat: satu di dekat gudang ini, satu lagi di barak seberang aula."
+  title: Catatan perbekalan penjaga
+  text: 'Perbekalan dihitung di sini. Sang penjaga mengunci kembaran gembok itu di ruang simpan jaga. Jerujinya digerakkan dua pemberat: satu di dekat gudang ini, satu lagi di barak seberang aula.'
   contextualHint: 0
 --- !u!1001 &962753042
 PrefabInstance:
@@ -43144,7 +43144,7 @@ Transform:
   m_GameObject: {fileID: 1126878197}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.0000005, z: 0}
+  m_LocalPosition: {x: 0, y: 1.1000001, z: 0}
   m_LocalScale: {x: 0.6666667, y: 50, z: 0.6666667}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -49851,7 +49851,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1339994240}
-  m_Text: "Cincin terbelah"
+  m_Text: Cincin terbelah
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -58313,7 +58313,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5346614148916447647, guid: 06bb76db5dec2a049a36355fd357b9f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.6
+      value: 5.70093
       objectReference: {fileID: 0}
     - target: {fileID: 5346614148916447647, guid: 06bb76db5dec2a049a36355fd357b9f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -58325,7 +58325,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5346614148916447647, guid: 06bb76db5dec2a049a36355fd357b9f8, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: -0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 5346614148916447647, guid: 06bb76db5dec2a049a36355fd357b9f8, type: 3}
       propertyPath: m_LocalRotation.x
@@ -74848,9 +74848,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.counterweight.east
-  action: "Lepaskan pemberat timur"
-  pulledMessage: "Pemberat jatuh dan jeruji ruang simpan bergetar. Rantai kembarannya tergantung di suatu tempat di seberang aula."
-  completeMessage: "Kedua pemberat jatuh. Jeruji ruang simpan jaga terangkat."
+  action: Lepaskan pemberat timur
+  pulledMessage: Pemberat jatuh dan jeruji ruang simpan bergetar. Rantai kembarannya tergantung di suatu tempat di seberang aula.
+  completeMessage: Kedua pemberat jatuh. Jeruji ruang simpan jaga terangkat.
   partners:
   - {fileID: 2089399852}
   opens:
@@ -74860,7 +74860,7 @@ MonoBehaviour:
   handleOn: {x: -45, y: 0, z: 0}
   handleSlide: {x: 0, y: 0, z: 0}
   onlyFrom: {x: 0, y: 0, z: 0}
-  wrongSideMessage: "Palangnya ada di sisi lain."
+  wrongSideMessage: Palangnya ada di sisi lain.
   interactionRadius: 2.3
   cue: {fileID: 733032352}
   hideWhenDone:
@@ -76287,7 +76287,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1856838223}
-  m_Text: "Ruang simpan jaga - dua rantai"
+  m_Text: Ruang simpan jaga - dua rantai
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -80973,7 +80973,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1980713102}
-  m_Text: "Cincin terbelah - perbekalan"
+  m_Text: Cincin terbelah - perbekalan
   m_OffsetZ: 0
   m_CharacterSize: 0.085
   m_LineSpacing: 1
@@ -84781,9 +84781,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.PuzzleSwitch
   stateKey: forsaken.counterweight.west
-  action: "Lepaskan pemberat barat"
-  pulledMessage: "Sebuah pemberat jatuh berdebam di barak. Jeruji ruang simpan jaga tertarik — satu rantai masih menahannya."
-  completeMessage: "Kedua pemberat jatuh. Di seberang gudang, jeruji ruang simpan jaga terangkat."
+  action: Lepaskan pemberat barat
+  pulledMessage: "Sebuah pemberat jatuh berdebam di barak. Jeruji ruang simpan jaga tertarik \u2014 satu rantai masih menahannya."
+  completeMessage: Kedua pemberat jatuh. Di seberang gudang, jeruji ruang simpan jaga terangkat.
   partners:
   - {fileID: 1814491450}
   opens:
@@ -84793,7 +84793,7 @@ MonoBehaviour:
   handleOn: {x: -45, y: 0, z: 0}
   handleSlide: {x: 0, y: 0, z: 0}
   onlyFrom: {x: 0, y: 0, z: 0}
-  wrongSideMessage: "Palangnya ada di sisi lain."
+  wrongSideMessage: Palangnya ada di sisi lain.
   interactionRadius: 2.3
   cue: {fileID: 570057591}
   hideWhenDone:

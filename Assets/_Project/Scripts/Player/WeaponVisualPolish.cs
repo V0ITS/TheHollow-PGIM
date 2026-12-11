@@ -24,6 +24,8 @@ namespace TheHollowBelow.Player
         private readonly LineRenderer[] sparks = new LineRenderer[8];
         private readonly float[] sparkUntil = new float[8];
         private readonly Vector3[] sparkOrigins = new Vector3[8];
+        // The blade smear (CombatVFX) and particle sparks are the only swing/hit visuals; these legacy lines stay off.
+        private const bool DrawLines = false;
         private float arcUntil;
         private int nextSpark;
         public int ImpactFrame { get; private set; } = -1;
@@ -77,7 +79,7 @@ namespace TheHollowBelow.Player
         private void Swing(bool heavy,float range,float angle)
         {
             if(!Available)return;
-            ImpactFrame=Time.frameCount;arcUntil=Time.time+.16f;arc.enabled=true;
+            ImpactFrame=Time.frameCount;arcUntil=Time.time+.16f;arc.enabled=DrawLines;
             Color color=combat.EchoAttack?new Color(.25f,.7f,.95f):combat.Style==WeaponStyle.Greatsword?new Color(.95f,.78f,.46f):new Color(.7f,.82f,.88f);
             arc.startColor=color;arc.endColor=new Color(color.r,color.g,color.b,0);
             bool reverse=combat.IsComboStrike && (combat.ComboStepIndex==1);
@@ -94,7 +96,7 @@ namespace TheHollowBelow.Player
         private void Hit(Vector3 point)
         {
             if(!Available)return;
-            int i=nextSpark;nextSpark=(nextSpark+1)%sparks.Length;ConfirmedBursts++;sparkOrigins[i]=point;sparkUntil[i]=Time.time+.14f;sparks[i].enabled=true;
+            int i=nextSpark;nextSpark=(nextSpark+1)%sparks.Length;ConfirmedBursts++;sparkOrigins[i]=point;sparkUntil[i]=Time.time+.14f;sparks[i].enabled=DrawLines;
             sparks[i].startColor=combat.EchoAttack?Color.cyan:new Color(1,.8f,.42f);sparks[i].endColor=new Color(1,.55f,.2f,0);
             UpdateSpark(i);
         }
@@ -105,7 +107,7 @@ namespace TheHollowBelow.Player
             if(!Available)return;
             int i=nextSpark;nextSpark=(nextSpark+1)%sparks.Length;
             sparkOrigins[i]=rig!=null&&rig.sword!=null?rig.sword.position:transform.position+Vector3.up;
-            sparkUntil[i]=Time.time+(perfect?.14f:.07f);sparks[i].enabled=true;
+            sparkUntil[i]=Time.time+(perfect?.14f:.07f);sparks[i].enabled=DrawLines;
             sparks[i].startColor=perfect?new Color(1,.94f,.65f):new Color(.65f,.65f,.6f,.5f);
             sparks[i].endColor=new Color(1,.7f,.25f,0);UpdateSpark(i);
         }

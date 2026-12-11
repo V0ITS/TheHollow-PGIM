@@ -51,13 +51,33 @@ namespace TheHollowBelow.Player
             if (additive != null)
             {
                 trail = new GameObject("Weapon trail").AddComponent<TrailRenderer>();
-                trail.sharedMaterial = additive; trail.time = .13f; trail.minVertexDistance = .03f; trail.emitting = false;
-                trail.widthCurve = new AnimationCurve(new Keyframe(0, .16f), new Keyframe(1, 0)); trail.shadowCastingMode = ShadowCastingMode.Off;
-                var g = new Gradient(); g.SetKeys(new[] { new GradientColorKey(new Color(1, .93f, .8f), 0), new GradientColorKey(new Color(1, .55f, .25f), 1) }, new[] { new GradientAlphaKey(.55f, 0), new GradientAlphaKey(0, 1) });
-                trail.colorGradient = g;
+                var smear = SmearMaterial();
+                trail.sharedMaterial = smear != null ? smear : additive; trail.time = .09f; trail.minVertexDistance = .02f; trail.emitting = false;
+                trail.alignment = LineAlignment.TransformZ; trail.textureMode = LineTextureMode.Stretch; trail.numCapVertices = 0;
+                trail.widthCurve = new AnimationCurve(new Keyframe(0, 1), new Keyframe(1, .35f)); trail.shadowCastingMode = ShadowCastingMode.Off; trail.receiveShadows = false;
+                TintTrail(false);
             }
         }
 
+        // Soft band across the ribbon width (bright through the middle, fading at the edges); the length fade comes
+        // from the trail gradient. Streak textures (trace_06) are vertical and only light a sliver of a trail.
+        private Material SmearMaterial()
+        {
+            if (additive == null) return null;
+            var tex = new Texture2D(8, 32, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, name = "Blade smear" };
+            for (int y = 0; y < 32; y++) { float v = y / 31f, a = Mathf.Pow(Mathf.Sin(v * Mathf.PI), 1.6f); for (int x = 0; x < 8; x++) tex.SetPixel(x, y, new Color(1, 1, 1, a)); }
+            tex.Apply(false, true);
+            var m = new Material(additive) { name = "Vfx blade smear" }; if (m.HasProperty("_BaseMap")) m.SetTexture("_BaseMap", tex); if (m.HasProperty("_MainTex")) m.SetTexture("_MainTex", tex);
+            return m;
+        }
+        // Pale steel smear; Echo strikes keep their blue identity.
+        private void TintTrail(bool echo)
+        {
+            if (trail == null) return;
+            Color head = echo ? new Color(.45f, .8f, 1f) : new Color(.92f, .9f, .86f), tail = echo ? new Color(.2f, .55f, .9f) : new Color(.85f, .72f, .58f);
+            var g = new Gradient(); g.SetKeys(new[] { new GradientColorKey(head, 0), new GradientColorKey(tail, 1) }, new[] { new GradientAlphaKey(echo ? .4f : .3f, 0), new GradientAlphaKey(0, 1) });
+            trail.colorGradient = g;
+        }
         private static ParticleSystem System(string name, Transform parent, Material material, int max, bool stretched)
         {
             var go = new GameObject(name); go.transform.SetParent(parent, false);
@@ -152,9 +172,9 @@ namespace TheHollowBelow.Player
         private void Hit(Vector3 point)
         {
             bool heavy = combat.HeavyAttack;
-            Burst(sparks, point, heavy ? 22 : 12, new Color(1, .85f, .55f), new Color(1, .45f, .15f), 2.5f, heavy ? 7 : 5, .03f, .07f, .12f, .32f, 1.2f);
+            Burst(sparks, point, heavy ? 12 : 7, new Color(1, .5f, .18f, .45f), new Color(.8f, .22f, .06f, .35f), 2f, heavy ? 5.5f : 4, .02f, .04f, .1f, .22f, 1.2f, .14f);
             Burst(ash, point, heavy ? 8 : 4, new Color(.35f, .03f, .02f, .8f), new Color(.15f, .02f, .02f, .6f), .3f, 1.2f, .12f, .3f, .3f, .6f, .2f);
-            Flash(point, new Color(1, .6f, .3f), heavy ? 2.2f : 1.2f, .08f);
+            Flash(point, new Color(1, .5f, .22f), heavy ? 1.3f : .7f, .07f);
             HitStop(heavy ? .07f : .035f, .08f);
             ThirdPersonCamera.Shake(heavy ? .09f : .045f, .18f);
         }
@@ -162,8 +182,8 @@ namespace TheHollowBelow.Player
         private void Parried()
         {
             var p = BladePoint;
-            Burst(sparks, p, 34, Color.white, new Color(1, .75f, .35f), 4, 9, .025f, .06f, .12f, .4f, 1.6f);
-            Burst(flash, p, 2, new Color(1, .95f, .8f), new Color(1, .8f, .5f), 0, .1f, .9f, 1.3f, .07f, .1f, 0, .01f);
+            Burst(sparks, p, 26, new Color(1, .86f, .6f), new Color(1, .6f, .25f), 4, 8, .02f, .05f, .12f, .35f, 1.6f);
+            Burst(flash, p, 1, new Color(1, .82f, .55f, .8f), new Color(1, .7f, .4f, .7f), 0, .1f, .6f, .85f, .06f, .09f, 0, .01f);
             Flash(p, new Color(1, .85f, .6f), 5.5f, .12f);
             HitStop(.09f, .05f); ThirdPersonCamera.Shake(.08f, .2f);
         }
@@ -225,10 +245,27 @@ namespace TheHollowBelow.Player
             {
                 trailWeapon = weapon; trail.Clear();
                 if (weapon == null) { trail.transform.SetParent(null, false); trail.emitting = false; return; }
-                trail.transform.SetParent(weapon, false); trail.transform.localPosition = TipOf(weapon);
+                trail.transform.SetParent(weapon, false); PlaceSmear(weapon);
             }
             bool swinging = weapon != null && weapon.gameObject.activeInHierarchy && combat.State == CombatState.Attacking && Time.timeScale > 0;
+            if (swinging && !trail.emitting) TintTrail(combat.EchoAttack);
             trail.emitting = swinging;
+        }
+        // Centre the ribbon on the blade, as wide as the blade, facing the blade's flat (thinnest axis) so the smear
+        // lies in the plane the edge sweeps through.
+        private void PlaceSmear(Transform weapon)
+        {
+            Vector3 tip = TipOf(weapon); var filter = weapon.GetComponentInChildren<MeshFilter>(true);
+            Vector3 flat = Vector3.forward;
+            if (filter != null && filter.sharedMesh != null)
+            {
+                var e = filter.sharedMesh.bounds.extents; int thin = e.x < e.y ? (e.x < e.z ? 0 : 2) : (e.y < e.z ? 1 : 2);
+                Vector3 n = Vector3.zero; n[thin] = 1; flat = weapon.InverseTransformDirection(filter.transform.TransformDirection(n)).normalized;
+            }
+            Vector3 along = tip.sqrMagnitude > .0001f ? tip.normalized : Vector3.up;
+            if (Mathf.Abs(Vector3.Dot(flat, along)) > .95f) flat = Vector3.Cross(along, Vector3.right).normalized;
+            trail.transform.localPosition = tip * .58f; trail.transform.localRotation = Quaternion.LookRotation(flat, along);
+            trail.widthMultiplier = Mathf.Clamp(tip.magnitude * .7f, .25f, 1.1f);
         }
         // Blade tip: far end of the weapon mesh's longest local axis (relative to its grip origin).
         private static Vector3 TipOf(Transform weapon)
