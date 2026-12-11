@@ -244,7 +244,7 @@ namespace TheHollowBelow.UI
             // Location + journey summary (right).
             var session = WorldSession.Instance;
             string checkpoint = session != null && session.CheckpointId != null ? SaveSystem.Pretty(session.CheckpointId) : "Jalan tanpa nama";
-            ShadowText(new Rect(w - 520, h - 206, 490, 70), Status.Title + ":\n" + checkpoint, locationStyle, new Color(1, .7f, .4f));
+            if (CurrentPausePage != PausePage.Controls) ShadowText(new Rect(w - 520, h - 206, 490, 70), Status.Title + ":\n" + checkpoint, locationStyle, new Color(1, .7f, .4f));
             var summary = new GUIStyle(smallStyle) { alignment = TextAnchor.UpperRight };
             string played = session != null ? SaveData.FormatPlaytime(session.Playtime) : "--:--:--";
             var save = pauseSave;
@@ -264,7 +264,7 @@ namespace TheHollowBelow.UI
 
         private void DrawPausePage(float w, float h, Vector2 mouse, bool mouseMoved, Event e)
         {
-            float x = 470, y = 120, width = Mathf.Min(720, w - 520), height = CurrentPausePage == PausePage.Controls ? 440 : 330;
+            bool controlsPage = CurrentPausePage == PausePage.Controls; float x = 470, y = controlsPage ? 96 : 120, width = Mathf.Min(720, w - 520), height = controlsPage ? 524 : 330;
             Panel(new Rect(x, y, width, height), "panel_ornate", 26);
             string title = CurrentPausePage == PausePage.Settings ? "PENGATURAN" : CurrentPausePage == PausePage.Controls ? "KONTROL" : PauseLabels[(int)confirmAction].ToUpperInvariant();
             Icon(new Rect(x + 32, y + 28, 32, 32), CurrentPausePage == PausePage.Settings ? "settings" : CurrentPausePage == PausePage.Controls ? "info" : "warning");
@@ -273,7 +273,8 @@ namespace TheHollowBelow.UI
             if (CurrentPausePage == PausePage.Controls)
             {
                 var controls = new GUIStyle(smallStyle) { fontSize = 14, wordWrap = false };
-                Text(new Rect(x + 32, y + 80, width - 64, 300), MainMenuPresentation.ControlsText, controls);
+                var keys = new GUIStyle(controls) { fontStyle = FontStyle.Bold }; keys.normal.textColor = new Color(.95f, .78f, .45f); var notes = new GUIStyle(controls) { wordWrap = true };
+                MainMenuPresentation.DrawControls(new Rect(x + 32, y + 80, width - 64, height - 150), 18, (rc, tx, key) => Text(rc, tx, tx == MainMenuPresentation.ControlNotes ? notes : key ? keys : controls));
                 PageButton(0, new Rect(x + 32, y + height - 62, 220, 40), "Kembali", mouse, mouseMoved, e);
                 return;
             }

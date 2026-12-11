@@ -38,7 +38,36 @@ namespace TheHollowBelow.UI
         int oldWidth,oldHeight,oldQuality;FullScreenMode oldMode;float displayDeadline;
         AudioSource ambience,music,uiAudio;AudioClip moveClip,confirmClip,backClip;
         static readonly Color Parchment=new Color(.92f,.88f,.79f),Gold=new Color(.83f,.64f,.33f),Ember=new Color(1f,.55f,.2f);
-        public const string ControlsText="KEYBOARD / MOUSE                         DUALSHOCK 4\n\nWASD — Bergerak                              Stik kiri — Bergerak\nMouse — Kamera                               Stik kanan — Kamera\nLMB — Serangan dasar                         R2 — Serangan dasar\nRMB — Serangan khusus senjata                R1 — Serangan khusus senjata\nSpasi — Menghindar                           Cross — Menghindar\nF — Tangkis / tahan untuk bertahan           L1 — Tangkis / tahan untuk bertahan\nR — Echo Counter                             L2 — Echo Counter\nG — Ember Flare (25 Echo)                    D-pad atas — Ember Flare\nMMB — Kunci target / gerakkan mouse          R3 — Kunci target / gerakkan stik\nE — Interaksi / istirahat di Ember Shrine    Square — Interaksi / istirahat\nQ — Ramuan penyembuh                         Triangle — Ramuan penyembuh\nTab — Inventaris                             Touchpad — Inventaris\nEsc — Menu jeda                              Options — Menu jeda\n\nJurnal: buka Inventaris, pilih slot Jurnal, lalu Enter / Cross.\nMenyimpan: beristirahat di Ember Shrine di dekat tiap api checkpoint; shrine yang sudah tersambung bisa dipakai untuk perjalanan cepat.\nBerlian merah di atas musuh: serangan berbahaya — tidak bisa ditangkis atau ditahan, hindari.\nMenu: panah / D-pad / stik kiri; Enter / Cross untuk memilih; Esc / Circle untuk kembali.";
+        // Controls as a real table: proportional fonts cannot be aligned with spaces.
+        public static readonly string[][] ControlRows={
+            new[]{"WASD","Bergerak","Stik kiri","Bergerak"},
+            new[]{"Mouse","Kamera","Stik kanan","Kamera"},
+            new[]{"LMB","Serangan dasar","R2","Serangan dasar"},
+            new[]{"RMB","Serangan khusus senjata","R1","Serangan khusus senjata"},
+            new[]{"Spasi","Menghindar","Cross","Menghindar"},
+            new[]{"F","Tangkis / tahan untuk bertahan","L1","Tangkis / tahan untuk bertahan"},
+            new[]{"R","Echo Counter","L2","Echo Counter"},
+            new[]{"G","Ember Flare (25 Echo)","D-pad atas","Ember Flare"},
+            new[]{"MMB","Kunci target / gerakkan mouse","R3","Kunci target / gerakkan stik"},
+            new[]{"E","Interaksi / istirahat di Ember Shrine","Square","Interaksi / istirahat"},
+            new[]{"Q","Ramuan penyembuh","Triangle","Ramuan penyembuh"},
+            new[]{"Tab","Inventaris","Touchpad","Inventaris"},
+            new[]{"Esc","Menu jeda","Options","Menu jeda"}};
+        public const string ControlNotes="Jurnal: buka Inventaris, pilih slot Jurnal, lalu Enter / Cross.\nMenyimpan: beristirahat di Ember Shrine di dekat tiap api checkpoint; shrine yang sudah tersambung bisa dipakai untuk perjalanan cepat.\nBerlian merah di atas musuh: serangan berbahaya — tidak bisa ditangkis atau ditahan, hindari.\nMenu: panah / D-pad / stik kiri; Enter / Cross untuk memilih; Esc / Circle untuk kembali.";
+        // Draws header, rows and notes inside r; draw(rect,text,isKey) lets each screen keep its own text style.
+        public static void DrawControls(Rect r,float line,System.Action<Rect,string,bool> draw)
+        {
+            float half=r.width*.5f,keyW=Mathf.Min(110,half*.28f);
+            draw(new Rect(r.x,r.y,half,line),"KEYBOARD / MOUSE",true);draw(new Rect(r.x+half,r.y,half,line),"DUALSHOCK 4",true);
+            float y=r.y+line*1.5f;
+            foreach(var row in ControlRows)
+            {
+                draw(new Rect(r.x,y,keyW,line),row[0],true);draw(new Rect(r.x+keyW,y,half-keyW-12,line),row[1],false);
+                draw(new Rect(r.x+half,y,keyW,line),row[2],true);draw(new Rect(r.x+half+keyW,y,half-keyW,line),row[3],false);
+                y+=line;
+            }
+            draw(new Rect(r.x,y+line*.5f,r.width,Mathf.Max(line*4,r.yMax-y-line*.5f)),ControlNotes,false);
+        }
 
         float W=>Screen.width/Scale; float H=>Screen.height/Scale; static float Scale=>Mathf.Max(.01f,Mathf.Min(Screen.width/1280f,Screen.height/720f));
         public bool HasSave=>slots.Any(s=>s!=null);
@@ -314,7 +343,7 @@ namespace TheHollowBelow.UI
                 }
                 return;
             }
-            if(CurrentPage==Page.Controls){Shadowed(new Rect(p.x+50,p.y+92,p.width-100,420),ControlsText,new GUIStyle(small){fontSize=16,wordWrap=false},Parchment);Row(0,"KEMBALI");return;}
+            if(CurrentPage==Page.Controls){var cs=new GUIStyle(small){fontSize=16,wordWrap=false};var ck=new GUIStyle(cs){fontStyle=FontStyle.Bold};var cn=new GUIStyle(cs){wordWrap=true};DrawControls(new Rect(p.x+50,p.y+92,p.width-100,440),21,(rc,tx,key)=>Shadowed(rc,tx,tx==ControlNotes?cn:key?ck:cs,key?Gold:Parchment));Row(0,"KEMBALI");return;}
             if(CurrentPage==Page.Settings)
             {
                 var r=resolutions[resolution];string[] labels={"Volume utama: "+Mathf.RoundToInt(PresentationSettings.Master*100)+"%","Volume musik: "+Mathf.RoundToInt(PresentationSettings.Music*100)+"%","Volume efek / suasana: "+Mathf.RoundToInt(PresentationSettings.Sfx*100)+"%","Resolusi: "+r.x+" x "+r.y,"Mode layar: "+(fullscreen?"Layar penuh":"Jendela"),"Kualitas: "+QualitySettings.names[quality],"TERAPKAN TAMPILAN (konfirmasi 15 dtk)","KEMBALI"};
