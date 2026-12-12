@@ -216,6 +216,8 @@ namespace TheHollowBelow.Editor
             h.axeCombo = new[] { A("TreeChopping_Loop", 0f, .16f, .55f), A("OverhandThrow", .08f, .27f, .8f), A("Sword_Attack", .08f, .3f, .75f) };
             h.hitClips = new[] { EthanClip("Hit_Chest"), EthanClip("Hit_Head") };
             h.dodgeClip = EthanClip("Sword_Dash_RM"); h.deathClip = EthanClip("Death01");
+            h.wakeClip = EthanClip("LayToIdle"); h.interactClip = EthanClip("Interact"); h.pickupClip = EthanClip("PickUp_Table");
+            h.chestClip = EthanClip("Chest_Open"); h.consumeClip = EthanClip("Consume");
         }
         static void Ethan()
         {

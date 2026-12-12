@@ -22,6 +22,7 @@ namespace TheHollowBelow.Player
         private float gait, hitUntil, interactUntil;
         private bool wide;
         private QuaterniusPresentation skinned;
+        private HumanoidAnimation humanoid;
         private Quaternion comboBody,comboRight,comboLeft,comboLeftLeg,comboRightLeg;
         private int visualSequence=-1;
         private bool comboVisual;
@@ -41,7 +42,7 @@ namespace TheHollowBelow.Player
         private void Awake()
         {
             combat = GetComponent<PlayerCombat>(); health = GetComponent<Health>();
-            skinned = GetComponent<QuaterniusPresentation>();
+            skinned = GetComponent<QuaterniusPresentation>(); humanoid = GetComponent<HumanoidAnimation>();
             parry = GetComponent<ParrySystem>(); interaction = GetComponent<StageInteraction>();
             visual = transform.Find("VisualRoot"); body = visual != null ? visual.Find("Body") : null;
             if (body != null)
@@ -97,7 +98,7 @@ namespace TheHollowBelow.Player
             RefreshAvailability();
             Vector3 displacement = Vector3.ProjectOnPlane(transform.position - lastPosition, Vector3.up);
             lastPosition = transform.position;
-            if (UsingFallback || Time.timeScale <= 0) return;
+            if (UsingFallback || (Time.timeScale <= 0 && (humanoid == null || !humanoid.EvaluateWhilePaused))) return;
             float speed = displacement.magnitude / Mathf.Max(.0001f, Time.deltaTime);
             if (health != null && health.IsDead) Pose = EthanPose.Death;
             else if (combat != null && combat.State == CombatState.Attacking) Pose = wide ? EthanPose.WideSlash : EthanPose.BasicAttack;

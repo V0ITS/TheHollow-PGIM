@@ -96,6 +96,8 @@ namespace TheHollowBelow.RPG
             int missing = startingPotions + TheHollowBelow.Stage.KeeperQuest.PotionBonus - PotionQuantity;
             return missing > 0 && Inventory.TryAdd(potion, missing) ? missing : 0;
         }
+        // Presentation hook (Ethan drinks); fired after a potion was actually consumed.
+        public event System.Action OnPotionUsed;
         public bool TryUsePotion()
         {
             if (Time.timeScale <= 0 || stats.Health.IsDead || stats.Health.CurrentHP >= stats.MaxHP ||
@@ -103,7 +105,7 @@ namespace TheHollowBelow.RPG
             for (int i = 0; i < Inventory.Capacity; i++)
             {
                 if (Inventory[i].Item != potion || !Inventory.TryRemove(i, 1)) continue;
-                combat.InvalidateCombo();lastPotionFrame = Time.frameCount; stats.Health.Heal(potion.Healing); return true;
+                combat.InvalidateCombo();lastPotionFrame = Time.frameCount; stats.Health.Heal(potion.Healing); OnPotionUsed?.Invoke(); return true;
             }
             return false;
         }

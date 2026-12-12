@@ -79,7 +79,9 @@ namespace TheHollowBelow.UI
             ObserveGameplayAudio();
             if (TheHollowBelow.Save.SaveSystem.Restoring || TheHollowBelow.Save.SaveSystem.SceneLoading) return;
             ObserveChapters();
+            ObserveBossIntro();
             if (UpdatePrologue()) return;
+            UpdateWake();
             if (stage is Stage05Progress finale && finale.ChoicePending)
             {
                 var submit = player.GetComponent<UnityEngine.InputSystem.PlayerInput>().actions.FindAction("UI/Submit",true);

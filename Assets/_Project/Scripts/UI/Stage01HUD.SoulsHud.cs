@@ -139,6 +139,7 @@ namespace TheHollowBelow.UI
             }
             DrawRegionTitle(w, h);
             DrawChapterClosing(w, h);
+            DrawBossIntro(w, h);
             DrawEchoVision(w, h);
             if (BossVisible) DrawBossBar(w, h);
             DrawCombatBanners(w, h);

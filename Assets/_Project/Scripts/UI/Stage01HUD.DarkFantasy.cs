@@ -144,6 +144,7 @@ namespace TheHollowBelow.UI
             {
                 // The pause menu owns the whole screen; gameplay panels stay hidden beneath it.
                 if(PrologueActive){DrawPrologue(w,h);return;}
+                DrawPrologueFade(w,h);
                 if(IsPaused&&!InventoryOpen&&!health.IsDead&&(worldMode||!Status.IsComplete)){DrawPauseMenu(w,h);return;}
                 DrawPolishUnder(w,h);
                 if(stage is Stage05Progress ending&&EpiloguePlaying(ending)){DrawEpilogue(w,h,ending);return;}

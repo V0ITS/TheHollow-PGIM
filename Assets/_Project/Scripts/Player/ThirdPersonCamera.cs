@@ -38,6 +38,10 @@ namespace TheHollowBelow.Player
         private Vector3 pivot, pivotVelocity, lastTargetPosition;
 
         public float Yaw => yaw;
+        public float DefaultPitch => defaultPitch;
+        public float Pitch => pitch;
+        // Scripted framing (the awakening): the caller sets the view every frame while it owns the shot.
+        public void SetView(float newYaw, float newPitch) { yaw = Mathf.Repeat(newYaw, 360f); pitch = Mathf.Clamp(newPitch, minPitch, maxPitch); }
         private Vector2 smoothedLook; private int settleFrames; private float lastLookTime, recenterUntil;
         // Lock-on pressed with nothing to lock: swing the view behind Ethan.
         public static void Recenter() { if (active != null) active.recenterUntil = Time.unscaledTime + .35f; }

@@ -27,6 +27,41 @@ namespace TheHollowBelow.Player
         public ActionClip swordHeavy, greatswordHeavy, axeHeavy, echoStrike, emberCast;
         public ActionClip[] greatswordCombo, axeCombo;
         public AnimationClip[] hitClips;
+        // Cosmetic gestures (waking up, reaching for a lever, opening a chest, picking up, drinking). They never lock
+        // gameplay: a gesture yields at once to movement or any combat action.
+        public AnimationClip wakeClip, interactClip, pickupClip, chestClip, consumeClip;
+        private AnimationClip gestureClip; private float gestureStart, gestureHold, gestureLength, gestureFrom, gestureTo; private bool gestureLocked;
+        private StageInteractionTarget pendingTarget;
+        private struct StageInteractionTarget { public TheHollowBelow.Stage.StageInteractable target; public bool available, on; }
+        private TheHollowBelow.Stage.StageInteraction interaction; private TheHollowBelow.RPG.PlayerRpg rpg; private PlayerController controller;
+        public bool GestureActive => gestureClip != null && Time.time - gestureStart < gestureHold + gestureLength;
+        public string GestureName => GestureActive ? gestureClip.name : "";
+        // hold: seconds the first frame is held (lying still before getting up); locked: movement does not cancel it.
+        public void PlayGesture(AnimationClip clip, float from, float to, float seconds, float hold = 0, bool locked = false)
+        {
+            if (clip == null || !clip.humanMotion || combat == null || combat.State != CombatState.Normal || (!locked && speed > .6f)) return;
+            gestureClip = clip; gestureFrom = from; gestureTo = to; gestureLength = Mathf.Max(.1f, seconds); gestureHold = hold; gestureLocked = locked; gestureStart = Time.time;
+        }
+        public void CancelGesture() => gestureClip = null;
+        // The prologue freezes time but shows Ethan lying where he fell: the pose keeps being evaluated while paused.
+        public bool EvaluateWhilePaused { get; set; }
+        private void BeforeInteract(TheHollowBelow.Stage.StageInteractable target)
+        { pendingTarget = new StageInteractionTarget { target = target, available = target != null && target.IsAvailable, on = target is TheHollowBelow.Stage.PuzzleSwitch s && s.On }; }
+        private void AfterInteract()
+        {
+            var p = pendingTarget; pendingTarget = default; var t = p.target; if (t == null) return;
+            // Only an interaction that did something is acted out (a refused one, e.g. the bar from the wrong side, is not).
+            bool acted = t is TheHollowBelow.Stage.Stage02Lever || t is TheHollowBelow.Stage.Stage03Symbol ||
+                (t is TheHollowBelow.Stage.PuzzleSwitch s ? s.On && !p.on : p.available && !t.IsAvailable);
+            if (!acted) return;
+            if (t is TheHollowBelow.Stage.StageKey) PlayGesture(chestClip, .05f, .95f, 1.25f);
+            else if (t is TheHollowBelow.Stage.Stage02Sword || t is TheHollowBelow.Stage.Stage04Sword || t is LostEchoStain) PlayGesture(pickupClip, 0, 1, .95f);
+            else if (t is TheHollowBelow.Memory.MemoryEchoPickup || t is TheHollowBelow.Stage.PuzzleSwitch || t is TheHollowBelow.Stage.Stage02Lever ||
+                t is TheHollowBelow.Stage.Stage03Symbol || t is TheHollowBelow.Stage.StageGateInteraction) PlayGesture(interactClip, .1f, .75f, 1.1f);
+            else return;
+            if (GestureActive && controller != null) { var d = t.transform.position - transform.position; d.y = 0; if (d.sqrMagnitude > .01f) controller.FaceTowards(d); }
+        }
+        private void PotionUsed() => PlayGesture(consumeClip, .05f, .95f, 1.05f);
         // Instant strikes (damage on the press) keep their follow-through this long while Ethan stands still.
         public const float InstantFollowThrough = .5f;
         // ...and their authored anticipation is compressed into this snap so the blow visibly lands right after the press.
@@ -117,7 +152,14 @@ namespace TheHollowBelow.Player
             player=AnimationClipPlayable.Create(graph,clip);player.SetApplyFootIK(false);player.SetSpeed(0);
             graph.Connect(player,0,mixer,input);loaded=clip;
         }
-        private void OnEnable(){health=GetComponent<Health>();if(health!=null)health.OnDamaged+=Damaged;}
+        private void OnEnable()
+        {
+            health=GetComponent<Health>();if(health!=null)health.OnDamaged+=Damaged;
+            interaction=GetComponent<TheHollowBelow.Stage.StageInteraction>();rpg=GetComponent<TheHollowBelow.RPG.PlayerRpg>();controller=GetComponent<PlayerController>();
+            TheHollowBelow.Stage.StageInteraction.OnAnyInteracting+=BeforeInteract;
+            if(interaction!=null)interaction.OnInteracted+=AfterInteract;
+            if(rpg!=null)rpg.OnPotionUsed+=PotionUsed;
+        }
         private void Damaged(int amount)
         {
             if(hitClips==null || hitClips.Length==0)return;
@@ -157,6 +199,17 @@ namespace TheHollowBelow.Player
             {
                 action=emberCast;windup=EmberSkill.ReleaseDelay;time=Sample(action,ember.CastElapsed,EmberSkill.ReleaseDelay,EmberSkill.CastDuration-EmberSkill.ReleaseDelay);return true;
             }
+            if(gestureClip!=null)
+            {
+                float e=Time.time-gestureStart;
+                bool over=combat.State!=CombatState.Normal || e>=gestureHold+gestureLength || (!gestureLocked && e>.2f && speed>.6f);
+                if(!over)
+                {
+                    float u=Mathf.Lerp(gestureFrom,gestureTo,Mathf.Clamp01((e-gestureHold)/gestureLength));
+                    action=new ActionClip{clip=gestureClip,start=gestureFrom,impact=gestureFrom,end=gestureTo};time=u*gestureClip.length;windup=.25f;return true;
+                }
+                gestureClip=null;
+            }
             // Follow-through of an instant strike after the short gameplay lock, until Ethan moves or acts.
             if(combat.State==CombatState.Normal && tailSequence==combat.AttackSequence && tailAction.Valid && speed<.6f)
             {
@@ -177,18 +230,25 @@ namespace TheHollowBelow.Player
             if(rig.model!=null){rig.model.localPosition=modelPosition;rig.model.localRotation=modelRotation;}
             if(rig.sword!=null)rig.sword.localPosition=anchorPosition;
         }
-        private void OnDisable(){if(health!=null)health.OnDamaged-=Damaged;Release();if(graph.IsValid())graph.Destroy();}
+        private void OnDisable()
+        {
+            if(health!=null)health.OnDamaged-=Damaged;
+            TheHollowBelow.Stage.StageInteraction.OnAnyInteracting-=BeforeInteract;
+            if(interaction!=null)interaction.OnInteracted-=AfterInteract;
+            if(rpg!=null)rpg.OnPotionUsed-=PotionUsed;
+            gestureClip=null;Release();if(graph.IsValid())graph.Destroy();
+        }
         private void OnDestroy(){if(parry!=null){parry.OnStarted-=BeginParry;parry.OnSucceeded-=ParrySucceeded;parry.OnFailed-=ParryFailed;}if(graph.IsValid())graph.Destroy();}
         private void BeginParry(){if(defense!=null)defense.Begin();}
         private void ParrySucceeded()=>defense?.Succeeded();
         private void ParryFailed()=>defense?.Failed();
         public void ResetMotion()
-        {Release();phase=gait=0;previous=transform.position;frame=-1;speed=visualSpeed=directionAngle=0;localVelocity=Vector3.zero;}
+        {gestureClip=null;Release();phase=gait=0;previous=transform.position;frame=-1;speed=visualSpeed=directionAngle=0;localVelocity=Vector3.zero;}
         public bool Apply()
         {
             if(!Ready || joints==null || !rig.IsReady || pose==null || !pose.enabled || pose.UsingFallback || combat==null)
             {Release();return false;}
-            if(Time.timeScale<=0 && OwnsSkeleton)return true;
+            if(Time.timeScale<=0 && OwnsSkeleton && !EvaluateWhilePaused)return true;
             if(frame!=Time.frameCount)
             {
                 Vector3 delta=Vector3.ProjectOnPlane(transform.position-previous,Vector3.up);previous=transform.position;frame=Time.frameCount;
@@ -332,7 +392,8 @@ namespace TheHollowBelow.Player
                 if(hips!=null){var local=rig.model.InverseTransformPoint(hips.position);local.x=0;local.z=0;hips.position=rig.model.TransformPoint(local);}
             }
             if(guarding)defense.Apply();
-            float blend=blendDuration<=0?1:Mathf.SmoothStep(0,1,(Time.time-blendStart)/blendDuration);
+            // Frozen time (a pose evaluated while paused) cannot advance a cross-fade: show the target pose directly.
+            float blend=blendDuration<=0 || Time.timeScale<=0?1:Mathf.SmoothStep(0,1,(Time.time-blendStart)/blendDuration);
             if(blend<1)for(int i=0;i<joints.Length;i++)
             {
                 joints[i].localPosition=Vector3.Lerp(fromPosition[i],joints[i].localPosition,blend);
