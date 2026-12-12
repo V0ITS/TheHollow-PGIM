@@ -31,10 +31,14 @@ namespace TheHollowBelow.Combat
             currentHP = MaxHP;
         }
 
+        // HP a single blow cannot push below (a boss phase threshold); 0 means no floor.
+        public int DamageFloor { get; set; }
+
         public int TakeDamage(int amount)
         {
             if (amount <= 0 || IsDead || IsInvulnerable) return 0;
-            int applied = Mathf.Min(amount, currentHP);
+            int applied = Mathf.Min(amount, currentHP - Mathf.Clamp(DamageFloor, 0, currentHP));
+            if (applied <= 0) return 0;
             currentHP -= applied;
             bool died = currentHP == 0;
             OnDamaged?.Invoke(applied);

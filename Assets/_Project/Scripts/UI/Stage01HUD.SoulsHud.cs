@@ -87,7 +87,8 @@ namespace TheHollowBelow.UI
             string objective = ObjectiveText;
             if (objective != seenObjective) { seenObjective = objective; objectiveChangedAt = Time.unscaledTime; }
             float oa = Mathf.Lerp(.42f, 1, Alpha(Time.unscaledTime - objectiveChangedAt, 6, 1.5f));
-            K.Shadowed(new Rect(w - 434, 24, 400, 18), Status.Title.ToUpperInvariant(), hudRegion, new Color(K.Ember.r, K.Ember.g, K.Ember.b, oa));
+            int chapter = ChapterOf(Status);
+            K.Shadowed(new Rect(w - 434, 24, 400, 18), (chapter >= 0 ? ChapterNumber[chapter] + "  ·  " : "") + Status.Title.ToUpperInvariant(), hudRegion, new Color(K.Ember.r, K.Ember.g, K.Ember.b, oa));
             K.Draw(new Rect(w - 260, 44, 226, 1), K.Strip, new Color(K.Ember.r, K.Ember.g, K.Ember.b, .55f * oa));
             K.Shadowed(new Rect(w - 434, 50, 400, 52), objective, hudObjective, new Color(K.Bone.r, K.Bone.g, K.Bone.b, oa));
             K.Shadowed(new Rect(w - 434, 100, 400, 20), Status.ProgressText, K.Style(K.Text, 15, K.Bone, TextAnchor.UpperRight, false), new Color(.8f, .76f, .68f, .75f * oa));
@@ -137,6 +138,7 @@ namespace TheHollowBelow.UI
                 K.Shadowed(r, "Jurnal diperbarui  —  " + memoryNotice, K.Style(K.Italic, 20, K.Bone, TextAnchor.MiddleCenter, false), K.Bone);
             }
             DrawRegionTitle(w, h);
+            DrawChapterClosing(w, h);
             DrawEchoVision(w, h);
             if (BossVisible) DrawBossBar(w, h);
             DrawCombatBanners(w, h);

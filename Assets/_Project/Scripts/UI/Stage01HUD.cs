@@ -31,7 +31,9 @@ namespace TheHollowBelow.UI
         {
             get
             {
-                var echo = memory != null ? memory.GetEcho(selectedEcho) : null;
+                // Entry 0 is the chronicle; the recovered echoes follow it.
+                if (selectedEcho == 0) return StoryText;
+                var echo = memory != null ? memory.GetEcho(selectedEcho - 1) : null;
                 bool aftermath = echo != null && echo.Id == "echo.archive.last-guardian" && stage is Stage04Progress sanctum && sanctum.BossDefeated;
                 if (journalText != null && journalEcho == echo && journalAftermath == aftermath) return journalText;
                 journalEcho = echo; journalAftermath = aftermath;
@@ -76,6 +78,8 @@ namespace TheHollowBelow.UI
             ObservePolish();
             ObserveGameplayAudio();
             if (TheHollowBelow.Save.SaveSystem.Restoring || TheHollowBelow.Save.SaveSystem.SceneLoading) return;
+            ObserveChapters();
+            if (UpdatePrologue()) return;
             if (stage is Stage05Progress finale && finale.ChoicePending)
             {
                 var submit = player.GetComponent<UnityEngine.InputSystem.PlayerInput>().actions.FindAction("UI/Submit",true);
@@ -109,7 +113,7 @@ namespace TheHollowBelow.UI
                     {
                         if (Mathf.Abs(navigation.y) > .5f)
                         {
-                            int count = Mathf.Max(1, memory.Count);
+                            int count = memory.Count + 1;
                             selectedEcho = (selectedEcho + delta + count) % count; journalScroll = Vector2.zero; Sound("ui_page_turn");
                         }
                     }

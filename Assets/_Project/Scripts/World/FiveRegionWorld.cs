@@ -41,7 +41,7 @@ namespace TheHollowBelow.World
             float start=Time.realtimeSinceStartup;yield return Load(FirstConnectionWorld.FirstPath);
             First=Find<ProductionRegion>(FirstConnectionWorld.FirstPath);First.Bind(Session);
             gameplayCamera.gameObject.SetActive(true);player.gameObject.SetActive(true);First.ActivateAndRegister(Session);
-            hud.BindWorld(First.Region.Status);hud.gameObject.SetActive(true);First.Region.Enter();Physics.SyncTransforms();Session.Commit(First.Region.Resolve("AwakeningCheckpoint"));ShrineNetwork.Attune(First.Region.Id,"AwakeningCheckpoint");Record(0,start);
+            hud.BindWorld(First.Region.Status);hud.gameObject.SetActive(true);if(newJourney)hud.BeginPrologue();First.Region.Enter();Physics.SyncTransforms();Session.Commit(First.Region.Resolve("AwakeningCheckpoint"));ShrineNetwork.Attune(First.Region.Id,"AwakeningCheckpoint");Record(0,start);
             start=Time.realtimeSinceStartup;yield return Load(ThreeRegionWorld.SecondPath);Second=Find<ProductionRegion>(ThreeRegionWorld.SecondPath);Second.Bind(Session);Second.ActivateAndRegister(Session);Record(1,start);
             start=Time.realtimeSinceStartup;yield return Load(FourRegionWorld.ThirdPath);Third=Find<ArchiveProductionRegion>(FourRegionWorld.ThirdPath);Third.Bind(Session);Third.ActivateAndRegister(Session);Record(2,start);
             start=Time.realtimeSinceStartup;yield return Load(FourthPath);Fourth=Find<SanctumProductionRegion>(FourthPath);Fourth.Bind(Session);Fourth.ActivateAndRegister(Session);Record(3,start);

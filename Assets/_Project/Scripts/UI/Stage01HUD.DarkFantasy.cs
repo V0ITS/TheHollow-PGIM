@@ -143,6 +143,7 @@ namespace TheHollowBelow.UI
             try
             {
                 // The pause menu owns the whole screen; gameplay panels stay hidden beneath it.
+                if(PrologueActive){DrawPrologue(w,h);return;}
                 if(IsPaused&&!InventoryOpen&&!health.IsDead&&(worldMode||!Status.IsComplete)){DrawPauseMenu(w,h);return;}
                 DrawPolishUnder(w,h);
                 if(stage is Stage05Progress ending&&EpiloguePlaying(ending)){DrawEpilogue(w,h,ending);return;}
@@ -160,13 +161,13 @@ namespace TheHollowBelow.UI
         {
             float x=(w-1000)/2,y=(h-550)/2;Fill(new Rect(0,0,w,h),new Color(0,0,0,.65f));Panel(new Rect(x,y,1000,550),"panel_ornate",26);
             Icon(new Rect(x+30,y+25,30,30),JournalOpen?"scroll":"shield");Text(new Rect(x+74,y+22,700,40),JournalOpen?"JURNAL MEMORI":"INVENTARIS & PERLENGKAPAN",titleStyle);
-            Text(new Rect(x+30,y+65,910,25),JournalOpen?"Suara-suara Hollow yang telah dipulihkan":"Pedang  /  Pedang Besar  /  Kapak Perang    —    hanya perlengkapan yang dimiliki",smallStyle);
+            Text(new Rect(x+30,y+65,910,25),JournalOpen?"Kisah perjalanan Ethan dan suara-suara Hollow yang telah dipulihkan":"Pedang  /  Pedang Besar  /  Kapak Perang    —    hanya perlengkapan yang dimiliki",smallStyle);
             Divider(x+30,y+96,940,.9f);
             if(IconButton(new Rect(x+922,y+20,48,48),"close")){InventoryOpen=JournalOpen=false;SetPaused(false);return;}
             if(JournalOpen)
             {
                 int first=Mathf.Max(0,selectedEcho-8);
-                for(int i=first;i<Mathf.Min(memory.Count,first+9);i++)if(Button(new Rect(x+30,y+106+(i-first)*39,285,35),memory.GetEcho(i).DisplayName,i==selectedEcho,"ui_page_turn")){selectedEcho=i;journalScroll=Vector2.zero;}
+                for(int i=first;i<Mathf.Min(memory.Count+1,first+9);i++)if(Button(new Rect(x+30,y+106+(i-first)*39,285,35),i==0?StorySoFar:memory.GetEcho(i-1).DisplayName,i==selectedEcho,"ui_page_turn")){selectedEcho=i;journalScroll=Vector2.zero;}
                 Panel(new Rect(x+335,y+106,630,370),"panel_inset",14);
                 float height=Mathf.Max(330,bodyStyle.CalcHeight(new GUIContent(JournalText),560));
                 journalScroll=GUI.BeginScrollView(new Rect(x+355,y+124,590,330),journalScroll,new Rect(0,0,560,height));Text(new Rect(0,0,560,height),JournalText);GUI.EndScrollView();

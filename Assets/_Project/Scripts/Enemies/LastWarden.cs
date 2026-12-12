@@ -111,6 +111,8 @@ namespace TheHollowBelow.Enemies
             foreach (var c in colliders) c.enabled = true;
             hit = null; stagger.ResetStagger(); health.ResetHealth(); health.GrantInvulnerability(float.MaxValue);
             Engaged = transitioning = false; Phase = 1; TransitionCount = patternIndex = StrikeIndex = 0;
+            // No blow (a heavy Deathblow at high level) may skip the second phase: phase one stops at the threshold.
+            health.DamageFloor = Mathf.Max(1, Mathf.FloorToInt(health.MaxHP * phaseThreshold));
             agent.enabled = true; agent.speed = speed; agent.angularSpeed = 240; agent.acceleration = 10;
             if (agent.isOnNavMesh) agent.Warp(spawn); nextPath = 0; SetState(EnemyState.Idle); Stop(); RefreshVisuals();
         }
@@ -138,7 +140,7 @@ namespace TheHollowBelow.Enemies
             }
             if (Phase == 1 && health.CurrentHP <= health.MaxHP*phaseThreshold)
             {
-                Phase = 2; TransitionCount++; patternIndex = 0; transitioning = true; hit = null; Stop(); stagger.ResetStagger(); posture.ResetPosture();
+                Phase = 2; health.DamageFloor = 0; TransitionCount++; patternIndex = 0; transitioning = true; hit = null; Stop(); stagger.ResetStagger(); posture.ResetPosture();
                 SetState(EnemyState.Alert,transitionPause); OnPhaseChanged?.Invoke(); return;
             }
             if (transitioning) { if (Time.time < until) return; transitioning = false; SetState(EnemyState.Recovery,.5f); }

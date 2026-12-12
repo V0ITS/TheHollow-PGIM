@@ -37,7 +37,8 @@ namespace TheHollowBelow.Stage
         private void Awake() { health = player.GetComponent<Health>(); respawn = player.GetComponent<PlayerRespawn>(); }
         private void OnEnable() { if(worldRegion != null)return; respawn.OnRespawning += BeforeRespawn; respawn.OnRespawned += AfterRespawn; }
         private void OnDisable() { if(worldRegion != null)return; respawn.OnRespawning -= BeforeRespawn; respawn.OnRespawned -= AfterRespawn; }
-        private void Start() => Notify("Di mana... aku? Tempat ini terasa asing. Aku harus mencari jalan keluar.", 9);
+        public const string AwakeningLine = "Di mana... aku? Tempat ini terasa asing. Aku harus mencari jalan keluar.";
+        private void Start() => Notify(AwakeningLine, 9);
         public void Notify(string message, float seconds = 4) { Feedback = message; feedbackUntil = Time.unscaledTime + seconds; }
         private void Advance(StageObjective objective) { Objective = objective; Notify("Tujuan: " + ObjectiveText); }
         public void EnterHall()
