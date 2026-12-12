@@ -46,7 +46,7 @@ namespace TheHollowBelow.World
             start=Time.realtimeSinceStartup;yield return Load(FourRegionWorld.ThirdPath);Third=Find<ArchiveProductionRegion>(FourRegionWorld.ThirdPath);Third.Bind(Session);Third.ActivateAndRegister(Session);Record(2,start);
             start=Time.realtimeSinceStartup;yield return Load(FourthPath);Fourth=Find<SanctumProductionRegion>(FourthPath);Fourth.Bind(Session);Fourth.ActivateAndRegister(Session);Record(3,start);
             start=Time.realtimeSinceStartup;yield return Load(FifthPath);Fifth=Find<HeartProductionRegion>(FifthPath);Fifth.Bind(Session);Fifth.ActivateAndRegister(Session);Record(4,start);
-            Ready=true;Loading=false;
+            Ready=true;Loading=false;RegionRenderCull.Ensure(gameObject);
             if(pendingSave!=null)
             {
                 bool restored=Session.ApplySave(pendingSave,out string error);

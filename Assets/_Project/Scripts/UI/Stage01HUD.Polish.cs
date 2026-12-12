@@ -74,7 +74,8 @@ namespace TheHollowBelow.UI
             }
             if (InventoryOpen || IsPaused || health.IsDead) return;
             float t = Time.unscaledTime - regionCardAt;
-            if (t < 4.2f)
+            // Re-entering a region shows its name briefly; the first entry already has the chapter card.
+            if (t < 4.2f && !RegionTitleShowing && !EchoVisionActive && !PrologueActive)
             {
                 float a = t < .8f ? t / .8f : t > 3.2f ? 1 - (t - 3.2f) : 1; a = Mathf.Clamp01(a);
                 float y = h * .42f; float rule = 420 * Mathf.SmoothStep(0, 1, Mathf.Clamp01(t / 1.1f));

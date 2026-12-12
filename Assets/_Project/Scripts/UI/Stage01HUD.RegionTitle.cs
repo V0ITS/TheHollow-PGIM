@@ -9,13 +9,19 @@ namespace TheHollowBelow.UI
     public sealed partial class Stage01HUD
     {
         private const float RegionTitleSeconds = 7f;
+        // The first-entry chapter card is on screen (the short re-entry name card stays away meanwhile).
+        private bool RegionTitleShowing
+        {
+            get { float t = Time.unscaledTime - Mathf.Max(WorldRegion.FirstEnteredAt, prologueEndedAt); return WorldRegion.FirstEntered != null && t >= 0 && t <= RegionTitleSeconds; }
+        }
 
         private void DrawRegionTitle(float w, float h)
         {
             var region = WorldRegion.FirstEntered;
             // A region entered while the prologue covered the screen is announced when the prologue ends.
             float t = Time.unscaledTime - Mathf.Max(WorldRegion.FirstEnteredAt, prologueEndedAt);
-            if (region == null || region.Status == null || t < 0 || t > RegionTitleSeconds || IsPaused || InventoryOpen) return;
+            // A Memory Echo recovered right after entering takes the upper screen; the two cards never stack.
+            if (region == null || region.Status == null || t < 0 || t > RegionTitleSeconds || IsPaused || InventoryOpen || EchoVisionActive) return;
             float a = Mathf.Clamp01(t < .9f ? t / .9f : t > RegionTitleSeconds - 1.4f ? (RegionTitleSeconds - t) / 1.4f : 1);
             float rise = (1 - Mathf.SmoothStep(0, 1, Mathf.Clamp01(t / 1.2f))) * 10f;
             float y = h * .2f + rise;

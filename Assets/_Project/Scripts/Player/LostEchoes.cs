@@ -64,7 +64,7 @@ namespace TheHollowBelow.Player
         internal void Reclaim(LostEchoStain s)
         {
             if (s != stain || rpg == null) return;
-            int amount = s.Amount; rpg.Reclaim(amount); Reclaimed += amount; ClearStain();
+            int amount = s.Amount; s.Amount = 0; rpg.Reclaim(amount); Reclaimed += amount; ClearStain(); // spent at once, not at frame end
             TheHollowBelow.Save.SaveSystem.Notify("ECHO DIREBUT KEMBALI", "+" + amount + " EXP kembali kepadamu.", true, 3.5f);
             var clip = TheHollowBelow.UI.HollowAudioKit.Pick("pickup"); if (clip != null) AudioSource.PlayClipAtPoint(clip, transform.position, .6f * TheHollowBelow.UI.PresentationSettings.Sfx);
         }
