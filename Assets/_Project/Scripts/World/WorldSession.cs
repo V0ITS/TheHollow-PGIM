@@ -81,7 +81,28 @@ namespace TheHollowBelow.World
             var playerState = new PlayerStageSnapshot(Player);
             var echo = Player.GetComponent<EchoEnergy>(); energy = echo.Current; cooldown = echo.CooldownRemaining;
             committed = snapshot; playerSnapshot = playerState; CheckpointRegion = Current.Id; CheckpointId = id;
+            // A shrine rest (force) writes its own save; any other new checkpoint is an autosave.
+            if(!force)TryAutosave();
             return true;
+        }
+        // Finishing a region (puzzle solved, boss fallen) refreshes the timeline at the active checkpoint and autosaves,
+        // so a crash or quit right after a hard-won victory never loses it.
+        private bool observedComplete; private WorldRegion observedRegion;
+        // Armed by the world once a journey started from the menu (new or loaded) is fully in place, so the boot-time
+        // commit and a save being restored never overwrite the slot.
+        public bool AutosaveArmed { get; set; }
+        private void TryAutosave() { if(AutosaveArmed && !SaveSystem.Restoring && !Restoring)SaveSystem.Autosave(CaptureSave()); }
+        private void ObserveCompletion()
+        {
+            if(Current == null || Restoring || publishingRestore || SaveSystem.Restoring)return;
+            bool complete = Current.Status.IsComplete;
+            if(Current != observedRegion){ observedRegion = Current; observedComplete = complete; return; }
+            if(complete && !observedComplete && CheckpointRegion == Current.Id)
+            {
+                var cp = ResolveCheckpoint();
+                if(cp != null && Commit(cp, true))TryAutosave();
+            }
+            observedComplete = complete;
         }
         public bool Restart()
         {
@@ -126,7 +147,7 @@ namespace TheHollowBelow.World
         }
         // ---- Persistent save bridge -------------------------------------------------------------
         public float Playtime { get; private set; }
-        private void Update() { if(!Restoring && Current != null && Time.timeScale > 0) Playtime += Time.unscaledDeltaTime; }
+        private void Update() { if(!Restoring && Current != null && Time.timeScale > 0) Playtime += Time.unscaledDeltaTime; ObserveCompletion(); }
         public WorldRegion OwnerOf(Checkpoint checkpoint)
         { foreach(var region in loaded.Values)if(region.CheckpointId(checkpoint) != null)return region; return null; }
         // Rest: full health, then a forced commit at this checkpoint. Entering the owning region first

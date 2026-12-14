@@ -26,6 +26,8 @@ namespace TheHollowBelow.UI
         public bool Loading {get;private set;}
         public bool DisplayPending {get;private set;}
         public bool OverwritePending {get;private set;}
+        public bool DeletePending {get;private set;}
+        int deleteSlot;
         public string Error {get;private set;}="";
         public string[] CreditPages {get;private set;}
         public int CreditPage {get;private set;}
@@ -104,10 +106,10 @@ namespace TheHollowBelow.UI
             HomeItems=items.ToArray();
         }
         void OnDestroy(){if(DisplayPending)RevertDisplay();if(actions!=null){ui.Disable();Destroy(actions);}if(glow!=null)Destroy(glow);}
-        int Rows=>DisplayPending||OverwritePending?2:CurrentPage==Page.Home?HomeItems.Length:CurrentPage==Page.Settings?8:CurrentPage==Page.Credits?3:CurrentPage==Page.Quit?2:CurrentPage==Page.LoadGame||CurrentPage==Page.NewGame?SaveSystem.SlotCount+1:1;
+        int Rows=>DisplayPending||OverwritePending||DeletePending?2:CurrentPage==Page.Home?HomeItems.Length:CurrentPage==Page.Settings?8:CurrentPage==Page.Credits?3:CurrentPage==Page.Quit?2:CurrentPage==Page.LoadGame||CurrentPage==Page.NewGame?SaveSystem.SlotCount+1:1;
         public void Open(Page page)
         {
-            if(Loading)return;if(DisplayPending)RevertDisplay();OverwritePending=false;
+            if(Loading)return;if(DisplayPending)RevertDisplay();OverwritePending=DeletePending=false;
             var from=CurrentPage;CurrentPage=page;held=true;Error="";RefreshSlots();
             Selection=0;
             if(page==Page.Home&&from!=Page.Home){int i=Array.IndexOf(HomeItems,from==Page.LoadGame?HomeItem.LoadGame:from==Page.NewGame?HomeItem.NewGame:from==Page.Settings?HomeItem.Settings:from==Page.Controls?HomeItem.Controls:from==Page.Credits?HomeItem.Credits:HomeItem.Quit);Selection=Mathf.Max(0,i);}
@@ -152,6 +154,7 @@ namespace TheHollowBelow.UI
             Play(confirmClip);
             if(DisplayPending){if(Selection==0)ConfirmDisplay();else RevertDisplay();return;}
             if(OverwritePending){OverwritePending=false;if(Selection==0)StartNewGame(overwriteSlot);else Selection=overwriteSlot;return;}
+            if(DeletePending){DeletePending=false;if(Selection==0)DeleteSlot(deleteSlot);else Selection=deleteSlot;return;}
             if(CurrentPage==Page.Home)
             {
                 switch(HomeItems[Selection])
@@ -178,11 +181,28 @@ namespace TheHollowBelow.UI
             else Open(Page.Home);
         }
         int overwriteSlot;
+        // Deleting asks first; the slot list (and the home menu, which hides Continue without saves) refreshes after.
+        public void RequestDelete(int slot)
+        {
+            if(Loading||DisplayPending||OverwritePending||DeletePending)return;
+            if((CurrentPage!=Page.LoadGame&&CurrentPage!=Page.NewGame)||slot<0||slot>=SaveSystem.SlotCount||slots[slot]==null)return;
+            DeletePending=true;deleteSlot=slot;Selection=1;Play(moveClip);
+        }
+        public bool DeleteSlot(int slot)
+        {
+            if(!SaveSystem.Delete(slot)){Error="Slot "+(slot+1)+" tidak dapat dihapus.";return false;}
+            RefreshSlots();Error="";Notice="Slot "+(slot+1)+" dihapus.";noticeAt=Time.unscaledTime;
+            if(CurrentPage==Page.LoadGame&&!HasSave)Open(Page.Home);else Selection=slot;
+            return true;
+        }
+        string Notice="";float noticeAt=-99;
+        Rect DeleteRect(int i){var r=RowRect(i);return new Rect(r.xMax-150,r.y+r.height/2-19,130,38);}
         public void Back()
         {
             Play(backClip);
             if(DisplayPending){RevertDisplay();return;}
             if(OverwritePending){OverwritePending=false;Selection=overwriteSlot;return;}
+            if(DeletePending){DeletePending=false;Selection=deleteSlot;return;}
             Open(CurrentPage==Page.Home?Page.Quit:Page.Home);
         }
         public void Quit()
@@ -203,6 +223,10 @@ namespace TheHollowBelow.UI
             var pointer=point.ReadValue<Vector2>();
             pointer=new Vector2(pointer.x/Scale,(Screen.height-pointer.y)/Scale);
             bool moved=(pointer-lastPointer).sqrMagnitude>1;lastPointer=pointer;
+            bool slotPage=(CurrentPage==Page.LoadGame||CurrentPage==Page.NewGame)&&!OverwritePending&&!DeletePending;
+            if(slotPage&&click.WasPressedThisFrame())for(int i=0;i<SaveSystem.SlotCount;i++)if(slots[i]!=null&&DeleteRect(i).Contains(pointer)){RequestDelete(i);return;}
+            if(slotPage&&Selection<SaveSystem.SlotCount&&((Keyboard.current!=null&&(Keyboard.current.deleteKey.wasPressedThisFrame||Keyboard.current.xKey.wasPressedThisFrame))||(Gamepad.current!=null&&Gamepad.current.buttonNorth.wasPressedThisFrame)))
+            {RequestDelete(Selection);return;}
             for(int i=0;i<Rows;i++)if(RowRect(i).Contains(pointer))
             {
                 if(moved&&Selection!=i){Selection=i;Play(moveClip);}
@@ -214,8 +238,8 @@ namespace TheHollowBelow.UI
             if(active&&(!held||Time.unscaledTime>repeatAt))
             {
                 bool vertical=Mathf.Abs(n.y)>=Mathf.Abs(n.x);
-                if(vertical&&!(DisplayPending||OverwritePending||CurrentPage==Page.Quit))MoveSelection(n.y<0?1:-1);
-                else if(!vertical&&(DisplayPending||OverwritePending||CurrentPage==Page.Quit||CurrentPage==Page.Credits))MoveSelection(n.x>0?1:-1);
+                if(vertical&&!(DisplayPending||OverwritePending||DeletePending||CurrentPage==Page.Quit))MoveSelection(n.y<0?1:-1);
+                else if(!vertical&&(DisplayPending||OverwritePending||DeletePending||CurrentPage==Page.Quit||CurrentPage==Page.Credits))MoveSelection(n.x>0?1:-1);
                 else if(!vertical)Adjust(n.x>0?1:-1);
                 repeatAt=Time.unscaledTime+(held?.15f:.4f);
             }
@@ -231,7 +255,7 @@ namespace TheHollowBelow.UI
         Rect RowRect(int i)
         {
             var p=PanelRect;
-            if(DisplayPending||OverwritePending)return new Rect(W/2-330+i*340,OverwritePending?430:400,320,50);
+            if(DisplayPending||OverwritePending||DeletePending)return new Rect(W/2-330+i*340,OverwritePending||DeletePending?430:400,320,50);
             if(CurrentPage==Page.Home)return new Rect(W/2-170,H*.555f+i*37,340,33);
             if(CurrentPage==Page.LoadGame||CurrentPage==Page.NewGame)return i<SaveSystem.SlotCount?new Rect(p.x+60,p.y+100+i*128,p.width-120,112):new Rect(p.x+60,p.yMax-62,240,44);
             if(CurrentPage==Page.Settings)return new Rect(p.x+50,p.y+92+i*56,p.width-380,44);
@@ -334,7 +358,15 @@ namespace TheHollowBelow.UI
             {
                 for(int i=0;i<SaveSystem.SlotCount;i++)DrawSlot(i,RowRect(i));
                 Row(SaveSystem.SlotCount,"KEMBALI");
-                Shadowed(new Rect(p.x+330,p.yMax-58,p.width-380,40),CurrentPage==Page.NewGame?"Pilih slot untuk perjalanan baru. Slot yang sudah terisi akan meminta konfirmasi sebelum ditimpa.":"Pilih perjalanan yang ingin dilanjutkan.",small,small.normal.textColor);
+                string hint=(CurrentPage==Page.NewGame?"Pilih slot untuk perjalanan baru. Slot terisi meminta konfirmasi sebelum ditimpa.":"Pilih perjalanan yang ingin dilanjutkan.")+"\nHapus slot: Delete / X  ·  Triangle  ·  atau klik HAPUS";
+                Shadowed(new Rect(p.x+330,p.yMax-62,p.width-380,48),Time.unscaledTime-noticeAt<3?Notice:hint,small,Time.unscaledTime-noticeAt<3?new Color(1,.75f,.45f):small.normal.textColor);
+                if(DeletePending)
+                {
+                    Fill(new Rect(0,0,w,h),new Color(0,0,0,.6f));var box=new Rect(w/2-360,250,720,250);GUI.Box(box,GUIContent.none,panelStyle);
+                    var d=slots[deleteSlot];
+                    Shadowed(new Rect(box.x+40,box.y+34,box.width-80,120),"Hapus slot "+(deleteSlot+1)+"?\n"+(d!=null?d.locationTitle+" — "+d.checkpointLabel+"  ·  Level "+d.level+"  ·  "+SaveData.FormatPlaytime(d.playtime):"")+"\nData ini tidak dapat dikembalikan.",new GUIStyle(body){alignment=TextAnchor.UpperCenter},Parchment);
+                    Row(0,"HAPUS",TextAnchor.MiddleCenter);Row(1,"BATAL",TextAnchor.MiddleCenter);
+                }
                 if(OverwritePending)
                 {
                     Fill(new Rect(0,0,w,h),new Color(0,0,0,.6f));var box=new Rect(w/2-360,250,720,250);GUI.Box(box,GUIContent.none,panelStyle);
@@ -361,7 +393,7 @@ namespace TheHollowBelow.UI
 
         void DrawSlot(int i,Rect r)
         {
-            bool selected=Selection==i&&!OverwritePending;var s=slots[i];
+            bool selected=Selection==i&&!OverwritePending&&!DeletePending;var s=slots[i];
             Fill(r,selected?new Color(.45f,.18f,.05f,.6f):new Color(.05f,.045f,.04f,.78f));
             Fill(new Rect(r.x,r.y,4,r.height),selected?Ember:new Color(.7f,.58f,.45f,.45f));
             if(selected){Fill(new Rect(r.x,r.y,r.width,1.5f),Ember);Fill(new Rect(r.x,r.yMax-1.5f,r.width,1.5f),Ember);}
@@ -371,7 +403,13 @@ namespace TheHollowBelow.UI
             if(s==null){Shadowed(new Rect(r.x+110,r.y+38,r.width-140,34),"— Slot kosong —",title,new Color(.6f,.58f,.54f));return;}
             Shadowed(new Rect(r.x+110,r.y+14,r.width-140,30),s.locationTitle+"  —  "+s.checkpointLabel,title,selected?Color.white:Parchment);
             Shadowed(new Rect(r.x+110,r.y+48,r.width-140,24),"Ethan  ·  Level "+s.level+"  ·  "+s.memories.Count+" memori  ·  Waktu main "+SaveData.FormatPlaytime(s.playtime),small,new Color(.85f,.8f,.7f));
-            Shadowed(new Rect(r.x+110,r.y+74,r.width-140,24),"Disimpan "+s.SavedAtLocal.ToString("dddd, dd MMMM yyyy  HH:mm",TheHollowBelow.UI.Lokal.Id),small,small.normal.textColor);
+            Shadowed(new Rect(r.x+110,r.y+74,r.width-300,24),(s.autosave?"Simpan otomatis ":"Disimpan ")+s.SavedAtLocal.ToString("dddd, dd MMMM yyyy  HH:mm",TheHollowBelow.UI.Lokal.Id),small,small.normal.textColor);
+            if(!OverwritePending&&!DeletePending)
+            {
+                var d=DeleteRect(i);bool hover=d.Contains(lastPointer);
+                Fill(d,hover?new Color(.55f,.12f,.08f,.85f):new Color(.12f,.05f,.04f,.75f));Fill(new Rect(d.x,d.yMax-2,d.width,2),new Color(.85f,.3f,.2f,hover?1:.6f));
+                Shadowed(d,"HAPUS",new GUIStyle(small){alignment=TextAnchor.MiddleCenter,fontSize=16},hover?Color.white:new Color(.9f,.7f,.62f));
+            }
         }
     }
 }

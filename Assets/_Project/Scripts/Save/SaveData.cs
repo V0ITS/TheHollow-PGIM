@@ -25,6 +25,8 @@ namespace TheHollowBelow.Save
         public List<string> attunedShrines = new List<string>();
         public int keeperStage, keeperLine;
         public int stainAmount; public float stainX, stainY, stainZ;
+        // Written by an autosave (checkpoint reached or region finished) rather than a shrine rest.
+        public bool autosave;
 
         public DateTime SavedAtLocal =>
             DateTime.TryParse(savedAtUtc, null, System.Globalization.DateTimeStyles.RoundtripKind, out var utc) ? utc.ToLocalTime() : DateTime.MinValue;

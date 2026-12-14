@@ -43,7 +43,7 @@ namespace TheHollowBelow.UI
             "Konon, di bawah bukit-bukit tua itu ada sebuah penjara yang tidak pernah tercatat di peta mana pun.",
             "Para penjaga membangunnya untuk mengurung The Unremembered — makhluk yang sentuhannya menghapus nama, wajah, dan kenangan.",
             "Mereka bersumpah berjaga selamanya. Namun abad demi abad segel itu melemah, dan ingatan para penjaga ikut terkikis.",
-            "Malam itu, Ethan Cole — dua puluh tiga tahun, bukan pahlawan, bukan penjaga — berteduh di mulut sebuah gua. Tanah di bawah kakinya runtuh.",
+            "Ethan Cole bukan pahlawan, bukan penjaga. Ia hanya orang dari dunia atas yang jatuh terlalu dalam — dan kini terbangun di antara yang terlupa.",
             "Ia masih ingat namanya sendiri. Di Hollow, hanya itu yang membuatnya berbeda dari semua yang tinggal di sana.",
         };
         private const string StorySoFar = "Kisah Sejauh Ini";
@@ -86,7 +86,7 @@ namespace TheHollowBelow.UI
             wakeCamera.SetView(prologueYaw + Mathf.Lerp(-128f, -100f, k), Mathf.Lerp(44f, 34f, k));
         }
         private float PrologueTime => Time.unscaledTime - prologueStart + prologueSkip;
-        private float PrologueLength => PrologueTitleSeconds + PrologueCards.Length * PrologueCardSeconds;
+        private float PrologueLength => ModernSeconds + PrologueTitleSeconds + PrologueCards.Length * PrologueCardSeconds;
 
         // Returns true while the prologue owns input.
         private bool UpdatePrologue()
@@ -97,7 +97,8 @@ namespace TheHollowBelow.UI
             else if (input.Pressed("UI/Submit"))
             {
                 float t = PrologueTime;
-                prologueSkip += t < PrologueTitleSeconds ? PrologueTitleSeconds - t : PrologueCardSeconds - ((t - PrologueTitleSeconds) % PrologueCardSeconds);
+                if (t < ModernSeconds) { foreach (float beat in ModernBeats) if (beat > t + .05f) { prologueSkip += beat - t; break; } }
+                else { t -= ModernSeconds; prologueSkip += t < PrologueTitleSeconds ? PrologueTitleSeconds - t : PrologueCardSeconds - ((t - PrologueTitleSeconds) % PrologueCardSeconds); }
             }
             if (PrologueTime < PrologueLength) return true;
             EndPrologue(); return false;
@@ -151,6 +152,14 @@ namespace TheHollowBelow.UI
         private void DrawPrologue(float w, float h)
         {
             float t = PrologueTime;
+            var hintStyle = K.Style(K.Text, 14, K.Bone, TextAnchor.MiddleCenter, false);
+            if (t < ModernSeconds)
+            {
+                DrawModernIntro(w, h, t);
+                K.Shadowed(new Rect(0, h - 46, w, 20), "[" + Hint("Enter", "Cross", "South") + "]  lanjutkan     [" + Hint("Escape", "Circle", "East") + "]  lewati", hintStyle, new Color(.6f, .58f, .52f, .45f));
+                return;
+            }
+            t -= ModernSeconds;
             // The title sits on black; the cards let the frozen scene show faintly beneath them.
             float veil = t < PrologueTitleSeconds ? 1 : Mathf.Lerp(1, PrologueVeil, Mathf.Clamp01((t - PrologueTitleSeconds) / 2.5f));
             K.Fill(new Rect(0, 0, w, h), new Color(0, 0, 0, veil));

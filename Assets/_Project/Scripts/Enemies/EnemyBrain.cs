@@ -47,8 +47,12 @@ namespace TheHollowBelow.Enemies
         // Readable pacing floor: melee tells last long enough to read, and no foe swings again the instant it recovers.
         // Readable but not sluggish: authored values are clamped into a band so no foe spends most of a fight
         // standing in anticipation or recovery (melee tells .55-.8 s, ranged draws .6-1 s, recovery .5-.8 s).
-        private float Windup => kind == EnemyKind.ArcaneWisp ? Mathf.Clamp(windup, .6f, 1f) : Mathf.Clamp(windup, .55f, .8f);
-        private float Recovery => Mathf.Clamp(recovery, .5f, kind == EnemyKind.ArcaneWisp ? 1f : .8f);
+        // Difficulty pass (2026-12): foes are ~20% sturdier and hit ~20% harder, tell their swings a touch faster
+        // and hesitate less between exchanges. Telegraphs stay readable (melee never under .5 s).
+        public const float HealthScale = 1.2f, PowerScale = 1.2f;
+        private int Power => Mathf.RoundToInt(attackPower * PowerScale);
+        private float Windup => kind == EnemyKind.ArcaneWisp ? Mathf.Clamp(windup, .55f, .9f) : Mathf.Clamp(windup * .9f, .5f, .72f);
+        private float Recovery => Mathf.Clamp(recovery * .9f, .45f, kind == EnemyKind.ArcaneWisp ? .9f : .72f);
         // Ranged foes notice the player from beyond their own shot range, so an archer never idles just out of reach.
         private float Detection => Ranged ? Mathf.Max(detectionRadius, attackRange + 4) : detectionRadius;
         private float LoseRange => Mathf.Max(loseDistance, Detection + 3);
@@ -110,6 +114,7 @@ namespace TheHollowBelow.Enemies
         private void Awake()
         {
             health = GetComponent<Health>(); agent = GetComponent<NavMeshAgent>(); stagger = GetComponent<StaggerSystem>();
+            health.SetMaxHP(Mathf.RoundToInt(health.MaxHP * HealthScale)); health.ResetHealth();
             colliders = GetComponentsInChildren<Collider>(); spawn = transform.position; spawnRotation = transform.rotation;
         }
         private void OnEnable() { if (posture == null) posture = GetComponent<PostureSystem>(); health.OnDied += Die; stagger.OnStaggered += Interrupt; health.OnDamaged += Flinch; all.Add(this); }
@@ -141,8 +146,8 @@ namespace TheHollowBelow.Enemies
             if (state == EnemyState.Chase && seconds == 0)
             {
                 // Hesitate a beat after every exchange; sometimes give ground first, like a wary duelist.
-                nextAttackReady = Time.time + UnityEngine.Random.Range(.4f, 1f);
-                if (UnityEngine.Random.value < .35f) backstepUntil = Time.time + UnityEngine.Random.Range(.35f, .6f);
+                nextAttackReady = Time.time + UnityEngine.Random.Range(.25f, .7f);
+                if (UnityEngine.Random.value < .3f) backstepUntil = Time.time + UnityEngine.Random.Range(.35f, .6f);
                 if (UnityEngine.Random.value < .5f) circleDir = -circleDir;
             }
         }
@@ -251,7 +256,7 @@ namespace TheHollowBelow.Enemies
         private void Interrupt()
         {
             if (health.IsDead) return;
-            Stop(); attack = null; Perilous = false; SetState(EnemyState.Staggered);
+            Stop(); attack = null; Perilous = false; comboLeft = 0; lunging = false; SetState(EnemyState.Staggered);
         }
         private void Die()
         {
@@ -262,11 +267,13 @@ namespace TheHollowBelow.Enemies
         }
         // Perilous attacks (see Chase→Windup): telegraphed by a red warning glyph on the HUD.
         public bool Perilous { get; private set; }
+        private int comboLeft; private bool lunging, volley; private float nextLungeAt;
+        public bool Lunging => lunging;
         public static event System.Action<Health> OnPerilous;
         private int swings, nextPerilous = 4;
         public void ResetEnemy()
         {
-            Perilous = false; swings = 0; flinchUntil = flinchReadyAt = 0;
+            Perilous = false; swings = 0; flinchUntil = flinchReadyAt = 0; comboLeft = 0; lunging = false; nextLungeAt = 0;
             MagicProjectile.ClearOwner(health);
             if (!gameObject.activeSelf) gameObject.SetActive(true);
             agent.enabled = false; transform.SetPositionAndRotation(spawn, spawnRotation);
@@ -329,9 +336,21 @@ namespace TheHollowBelow.Enemies
                     EndCircling();
                     // Close the gap at a run, settle to a stalking walk near the player.
                     desiredSpeed = distance > 6.5f ? speed * 1.35f : distance > attackRange + 1.5f ? speed : speed * .8f;
+                    // Gap closer: a skeleton-type foe at mid range sometimes commits to a lunging slash instead of walking in.
+                    if (!closeEnough && kind == EnemyKind.LostSkeleton && visible && distance > attackRange + .8f && distance < attackRange + 3.6f
+                        && Time.time >= nextAttackReady && Time.time >= nextLungeAt && UnityEngine.Random.value < .012f && TryTakeToken())
+                    {
+                        Plant(); lockedDirection = Vector3.ProjectOnPlane(target.transform.position - transform.position, Vector3.up).normalized;
+                        lunging = true; nextLungeAt = Time.time + UnityEngine.Random.Range(5f, 9f); Perilous = false; comboLeft = 0;
+                        SetState(EnemyState.Windup, Windup + .1f); break;
+                    }
                     if (closeEnough)
                     {
                         Plant(); lockedDirection = Vector3.ProjectOnPlane(target.transform.position - transform.position, Vector3.up).normalized;
+                        lunging = false;
+                        // Melee foes sometimes chain a second (rarely a third) quicker swing; ranged foes may loose a volley.
+                        comboLeft = kind == EnemyKind.LostSkeleton ? (UnityEngine.Random.value < .4f ? (UnityEngine.Random.value < .25f ? 2 : 1) : 0) : 0;
+                        volley = Ranged && UnityEngine.Random.value < .3f;
                         // Every few melee swings becomes a Perilous attack: longer telegraph, harder hit, cannot be parried or guarded.
                         Perilous = kind != EnemyKind.ArcaneWisp && ++swings >= nextPerilous;
                         if (Perilous) { swings = 0; nextPerilous = UnityEngine.Random.Range(3, 6); OnPerilous?.Invoke(health); }
@@ -345,12 +364,21 @@ namespace TheHollowBelow.Enemies
                     // Facing eases toward lockedDirection in Face(); hit tests use lockedDirection, not transform.forward.
                     if (Time.time >= until)
                     {
-                        attack = Perilous ? new IncomingHit(health, Mathf.RoundToInt(attackPower * 1.45f), false) : new IncomingHit(health, attackPower, kind != EnemyKind.ArcaneWisp);
-                        SetState(EnemyState.Attack, kind == EnemyKind.MireCrawler ? LungeDuration : StrikeDuration);
+                        attack = Perilous ? new IncomingHit(health, Mathf.RoundToInt(Power * 1.45f), false) : new IncomingHit(health, Power, kind != EnemyKind.ArcaneWisp);
+                        SetState(EnemyState.Attack, kind == EnemyKind.MireCrawler || lunging ? LungeDuration : StrikeDuration);
                         if (kind == EnemyKind.ArcaneWisp && projectilePrefab != null)
                         {
                             var projectile = Instantiate(projectilePrefab, transform.position + Vector3.up * 0.9f + lockedDirection * 0.6f, Quaternion.identity);
                             projectile.Launch(attack, lockedDirection);
+                            // Volley: two extra bolts fanned 14° either side, each its own (weaker) hit.
+                            if (volley)
+                                foreach (float yaw in new[] { -14f, 14f })
+                                {
+                                    var dir = Quaternion.Euler(0, yaw, 0) * lockedDirection;
+                                    var extra = Instantiate(projectilePrefab, transform.position + Vector3.up * 0.9f + dir * 0.6f, Quaternion.identity);
+                                    extra.Launch(new IncomingHit(health, Mathf.RoundToInt(Power * .7f), false), dir);
+                                }
+                            volley = false;
                         }
                     }
                     break;
@@ -361,7 +389,7 @@ namespace TheHollowBelow.Enemies
                         float swing = Time.time - stateStarted;
                         if (swing >= StrikeContact && swing <= StrikeContactEnd) MeleeHit();
                     }
-                    if (kind == EnemyKind.MireCrawler)
+                    if (kind == EnemyKind.MireCrawler || lunging)
                     {
                         if (agent.enabled && agent.isOnNavMesh)
                         {
@@ -374,7 +402,17 @@ namespace TheHollowBelow.Enemies
                         }
                         MeleeHit();
                     }
-                    if (State == EnemyState.Attack && Time.time >= until) { attack = null; SetState(EnemyState.Recovery, Perilous ? Recovery * 1.3f : Recovery); Perilous = false; }
+                    if (State == EnemyState.Attack && Time.time >= until)
+                    {
+                        attack = null; lunging = false;
+                        // Chained swing: re-aim and tell a shorter follow-up (still readable at .38 s).
+                        if (comboLeft > 0 && !Perilous && target != null && distance <= attackRange + .9f)
+                        {
+                            comboLeft--; lockedDirection = Vector3.ProjectOnPlane(target.transform.position - transform.position, Vector3.up).normalized;
+                            SetState(EnemyState.Windup, .38f); break;
+                        }
+                        comboLeft = 0; SetState(EnemyState.Recovery, Perilous ? Recovery * 1.3f : Recovery); Perilous = false;
+                    }
                     break;
                 case EnemyState.Recovery:
                     if (Time.time >= until && !Flinching) SetState(EnemyState.Chase);
@@ -401,7 +439,7 @@ namespace TheHollowBelow.Enemies
         {
             if (attack == null || attack.Consumed || target.IsDead) return;
             Vector3 delta = Vector3.ProjectOnPlane(target.transform.position - transform.position, Vector3.up);
-            float range = kind == EnemyKind.MireCrawler ? 1.3f : attackRange;
+            float range = kind == EnemyKind.MireCrawler || lunging ? Mathf.Max(1.3f, attackRange) : attackRange;
             if (delta.magnitude > range + 0.15f || Vector3.Angle(lockedDirection, delta) > 65) return;
             IncomingHitResolver.Resolve(attack, target, transform.position + Vector3.up * 0.9f);
         }

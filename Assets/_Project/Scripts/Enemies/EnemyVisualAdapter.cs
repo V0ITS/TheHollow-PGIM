@@ -53,6 +53,14 @@ namespace TheHollowBelow.Enemies
             health = GetComponent<Health>(); agent = GetComponent<NavMeshAgent>();
             restPosition = pivot.localPosition; restRotation = pivot.localRotation;
             modelPosition = animator.transform.localPosition; modelRotation = animator.transform.localRotation;
+            // Humanoid (UAL-retargeted) poses come out facing -Z, so these foes walked and struck with their backs to
+            // Ethan. Turn the visual model half round about its own centre; the actor root (AI, hit tests) is unchanged.
+            if (animator.isHuman && FacesBackward())
+            {
+                modelRotation = Quaternion.Euler(0, 180, 0) * modelRotation;
+                modelPosition = new Vector3(-modelPosition.x, modelPosition.y, -modelPosition.z);
+                animator.transform.localPosition = modelPosition; animator.transform.localRotation = modelRotation;
+            }
             bodyRenderers = animator.GetComponentsInChildren<Renderer>(true);
         }
 
@@ -60,6 +68,24 @@ namespace TheHollowBelow.Enemies
         // five regions used to compute a full skinned pose each frame. The pose is now only sampled when the foe is
         // drawn (any camera, shadows included) or close to the camera; the clocks and weights keep running, so the
         // pose is correct again on the first frame it is seen.
+        // Measured from the idle pose: hips line left→right crossed with up gives the body's forward in actor space.
+        private bool FacesBackward()
+        {
+            var clip = idle != null ? idle : locomotion; if (clip == null) return false;
+            var l = animator.GetBoneTransform(HumanBodyBones.LeftUpperLeg); var r = animator.GetBoneTransform(HumanBodyBones.RightUpperLeg);
+            if (l == null || r == null) return false;
+            var probe = PlayableGraph.Create("facing probe");
+            try
+            {
+                var p = AnimationClipPlayable.Create(probe, clip); p.SetTime(clip.length * .3f);
+                AnimationPlayableOutput.Create(probe, "probe", animator).SetSourcePlayable(p);
+                probe.Evaluate(0);
+                var right = Vector3.ProjectOnPlane(r.position - l.position, transform.up);
+                var forward = transform.InverseTransformDirection(Vector3.Cross(right, transform.up));
+                return forward.z < -.3f * forward.magnitude;
+            }
+            finally { probe.Destroy(); }
+        }
         private Renderer[] bodyRenderers;
         private const float AlwaysPoseDistance = 14f;
         private bool PoseNeeded()

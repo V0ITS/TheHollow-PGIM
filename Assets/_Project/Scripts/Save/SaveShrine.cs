@@ -39,10 +39,12 @@ namespace TheHollowBelow.Save
             { SaveSystem.Notify("API BERKEDIP", "Musuh bergerak di dekat sini atau jalannya belum stabil. Coba lagi sebentar lagi.", false); return; }
             RestCount++; flare = 1; TheHollowBelow.Stage.ResolveLedger.ShrineRests++; ShrineNetwork.Attune(Region.Id, CheckpointId);
             var restClip = TheHollowBelow.UI.HollowAudioKit.Pick("rest"); if (restClip != null) AudioSource.PlayClipAtPoint(restClip, transform.position + Vector3.up, .6f * TheHollowBelow.UI.PresentationSettings.Sfx);
-            if (SaveSystem.Write(SaveSystem.ActiveSlot, session.CaptureSave(), out string error))
-                SaveSystem.Notify("PROGRES TERSIMPAN", "Slot " + (SaveSystem.ActiveSlot + 1) + "  ·  " + where + "  ·  Nyawa dan ramuan dipulihkan", true);
+            // The save result is shown inside the shrine panel itself (no separate toast stacked over it).
+            bool saved = SaveSystem.Write(SaveSystem.ActiveSlot, session.CaptureSave(), out string error);
+            var hud = Object.FindAnyObjectByType<TheHollowBelow.UI.Stage01HUD>();
+            if (hud != null) hud.OpenShrineMenu(this, saved, error);
+            else if (saved) SaveSystem.Notify("PROGRES TERSIMPAN", "Slot " + (SaveSystem.ActiveSlot + 1) + "  ·  " + where, true);
             else SaveSystem.Notify("CHECKPOINT DIPASANG — GAGAL MENYIMPAN", error, false, 5);
-            Object.FindAnyObjectByType<TheHollowBelow.UI.Stage01HUD>()?.OpenShrineMenu(this);
         }
 
         private void Update()

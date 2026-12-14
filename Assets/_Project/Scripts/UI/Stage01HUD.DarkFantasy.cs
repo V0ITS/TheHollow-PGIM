@@ -145,13 +145,15 @@ namespace TheHollowBelow.UI
                 // The pause menu owns the whole screen; gameplay panels stay hidden beneath it.
                 if(PrologueActive){DrawPrologue(w,h);return;}
                 DrawPrologueFade(w,h);
+                // Memory page and shrine own the whole screen: no HUD, cards or toasts beneath them.
+                if(EchoPageOpen){DrawEchoPage(w,h);return;}
+                if(ShrineMenuOpen){DrawShrineMenu(w,h);return;}
                 if(IsPaused&&!InventoryOpen&&!health.IsDead&&(worldMode||!Status.IsComplete)){DrawPauseMenu(w,h);return;}
                 DrawPolishUnder(w,h);
                 if(stage is Stage05Progress ending&&EpiloguePlaying(ending)){DrawEpilogue(w,h,ending);return;}
-                DrawSoulsHud(w,h);
+                DrawSoulsHud(w,h);DrawAutosave(w,h);
                 if(!InventoryOpen&&!health.IsDead)DrawCombatOverlays(w,h);
                 DrawPolishOver(w,h);
-                if(ShrineMenuOpen){DrawShrineMenu(w,h);DrawSaveNotice(w,h);return;}
                 if(InventoryOpen)DrawDarkInventory(w,h);
                 else DrawDarkModal(w,h);
                 DrawSaveNotice(w,h);

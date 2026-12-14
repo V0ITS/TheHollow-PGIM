@@ -53,7 +53,7 @@ namespace TheHollowBelow.UI
         public bool IsPaused { get; private set; }
         private bool worldMode;
         // True while an IMGUI menu needs the mouse cursor (pause, inventory, death, completion or the final choice).
-        public bool MenuVisible => IsPaused || InventoryOpen || ShrineMenuOpen || (health != null && health.IsDead) ||
+        public bool MenuVisible => IsPaused || InventoryOpen || ShrineMenuOpen || EchoPageOpen || (health != null && health.IsDead) ||
             (stage is Stage05Progress finale && finale.ChoicePending) || (stage != null && Status.IsComplete && (!worldMode || stage is Stage05Progress));
         public void BindWorld(IStageStatus status)
         {
@@ -82,6 +82,7 @@ namespace TheHollowBelow.UI
             ObserveBossIntro();
             if (UpdatePrologue()) return;
             UpdateWake();
+            if (UpdateEchoVision()) return;
             if (stage is Stage05Progress finale && finale.ChoicePending)
             {
                 var submit = player.GetComponent<UnityEngine.InputSystem.PlayerInput>().actions.FindAction("UI/Submit",true);

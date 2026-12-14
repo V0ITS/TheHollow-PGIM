@@ -64,6 +64,11 @@ namespace TheHollowBelow.Enemies
             if(!health.IsDead && Engaged)ResetEncounter();
             else {Stop();hit=null;if(telegraph!=null)telegraph.enabled=false;}
         }
+        public const float HealthScale = 1.25f, PowerScale = 1.15f;
+        // Last Stand additions: a leaping Heavy Judgment that closes distance, and a quick follow-up slash after a
+        // Guardian Slash. Both reuse the authored strikes (and their clips/telegraphs), so readability is unchanged.
+        private bool leaping, followUp; private float nextLeapAt;
+        public bool Leaping => leaping;
         private readonly Vector3[] outline = new Vector3[27];
         private static readonly int[] Trial = { 0,1,2 }, LastStand = { 0,1,0,2 };
         public Health Health => health;
@@ -84,6 +89,9 @@ namespace TheHollowBelow.Enemies
         private void Awake()
         {
             health = GetComponent<Health>(); stagger = GetComponent<StaggerSystem>(); agent = GetComponent<NavMeshAgent>();
+            // Difficulty pass (2026-12): bosses are sturdier and hit harder than the authored scene data.
+            health.SetMaxHP(Mathf.RoundToInt(health.MaxHP * HealthScale)); health.ResetHealth();
+            foreach (var s in strikes) s.power = Mathf.RoundToInt(s.power * PowerScale);
             if (!TryGetComponent(out posture)) posture = gameObject.AddComponent<PostureSystem>(); posture.Configure(Mathf.Clamp(health.MaxHP * .5f, 120, 420), true);
             colliders = GetComponentsInChildren<Collider>(); spawn = transform.position; rotation = transform.rotation;
             if (weapon != null) weaponRotation = weapon.localRotation;
@@ -110,7 +118,7 @@ namespace TheHollowBelow.Enemies
             Stop(); agent.enabled = false; transform.SetPositionAndRotation(spawn,rotation);
             foreach (var c in colliders) c.enabled = true;
             hit = null; stagger.ResetStagger(); health.ResetHealth(); health.GrantInvulnerability(float.MaxValue);
-            Engaged = transitioning = false; Phase = 1; TransitionCount = patternIndex = StrikeIndex = 0;
+            Engaged = transitioning = false; Phase = 1; TransitionCount = patternIndex = StrikeIndex = 0; leaping = followUp = false; nextLeapAt = 0;
             // No blow (a heavy Deathblow at high level) may skip the second phase: phase one stops at the threshold.
             health.DamageFloor = Mathf.Max(1, Mathf.FloorToInt(health.MaxHP * phaseThreshold));
             agent.enabled = true; agent.speed = speed; agent.angularSpeed = 240; agent.acceleration = 10;
@@ -119,7 +127,7 @@ namespace TheHollowBelow.Enemies
         private void Interrupt()
         {
             if (!Engaged || health.IsDead || transitioning) return;
-            Stop(); hit = null; SetState(EnemyState.Staggered);
+            Stop(); hit = null; leaping = followUp = false; SetState(EnemyState.Staggered);
         }
         private void Die()
         {
@@ -155,6 +163,12 @@ namespace TheHollowBelow.Enemies
                 case EnemyState.Chase:
                     var pattern = Phase == 1 ? Trial : LastStand; StrikeIndex = pattern[patternIndex % pattern.Length];
                     Vector3 delta = Vector3.ProjectOnPlane(target.transform.position-transform.position,Vector3.up);
+                    if (Phase == 2 && Time.time >= nextLeapAt && delta.magnitude > 5.5f && delta.magnitude < 11f &&
+                        IncomingHitResolver.HasLineOfSight(transform.position+Vector3.up,target.transform.position+Vector3.up,health,target))
+                    {
+                        Stop(); lockedDirection = delta.normalized; StrikeIndex = 2; leaping = true; nextLeapAt = Time.time + 9f;
+                        SetState(EnemyState.Windup, CurrentStrike.windup * .85f); break;
+                    }
                     if (delta.magnitude <= CurrentStrike.range-.15f && IncomingHitResolver.HasLineOfSight(transform.position+Vector3.up,target.transform.position+Vector3.up,health,target))
                     {
                         Stop(); lockedDirection = delta.sqrMagnitude > .001f ? delta.normalized : transform.forward;
@@ -166,11 +180,31 @@ namespace TheHollowBelow.Enemies
                     break;
                 case EnemyState.Windup:
                     transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(lockedDirection), 1 - Mathf.Exp(-6f * Time.deltaTime));
-                    if (Time.time >= until) { hit = new IncomingHit(health,CurrentStrike.power,CurrentStrike.parryable); SetState(EnemyState.Attack,StrikeDuration); }
+                    if (Time.time >= until) { hit = new IncomingHit(health,CurrentStrike.power,CurrentStrike.parryable); SetState(EnemyState.Attack,leaping ? StrikeDuration + .2f : StrikeDuration); }
                     break;
                 case EnemyState.Attack:
-                    { float swing = Time.time - stateStarted; if (swing >= StrikeContact && swing <= StrikeContactEnd) MeleeHit(); }
-                    if (State == EnemyState.Attack && Time.time >= until) { hit = null; SetState(EnemyState.Recovery,Phase == 1 ? CurrentStrike.recovery : CurrentStrike.lastStandRecovery); }
+                    if (leaping && agent.enabled && agent.isOnNavMesh)
+                    {
+                        // The leap covers the gap during the first part of the strike, stopping short of Ethan.
+                        float gap = Vector3.ProjectOnPlane(target.transform.position-transform.position,Vector3.up).magnitude;
+                        float step = Mathf.Min(14f * Time.deltaTime, Mathf.Max(0, gap - 1.6f));
+                        Vector3 end = transform.position + lockedDirection * step;
+                        if (Inside(end) && !agent.Raycast(end, out _)) agent.Move(lockedDirection * step);
+                    }
+                    { float swing = Time.time - stateStarted, contact = leaping ? StrikeContact + .2f : StrikeContact, contactEnd = leaping ? StrikeContactEnd + .2f : StrikeContactEnd;
+                      if (swing >= contact && swing <= contactEnd) MeleeHit(); }
+                    if (State == EnemyState.Attack && Time.time >= until)
+                    {
+                        hit = null; bool wasLeap = leaping; leaping = false;
+                        if (Phase == 2 && !wasLeap && !followUp && StrikeIndex == 0 && UnityEngine.Random.value < .55f)
+                        {
+                            followUp = true; lockedDirection = Vector3.ProjectOnPlane(target.transform.position-transform.position,Vector3.up).normalized;
+                            if (lockedDirection.sqrMagnitude < .001f) lockedDirection = transform.forward;
+                            SetState(EnemyState.Windup, .45f); break;
+                        }
+                        followUp = false;
+                        SetState(EnemyState.Recovery,Phase == 1 ? CurrentStrike.recovery : CurrentStrike.lastStandRecovery * .85f);
+                    }
                     break;
             }
         }

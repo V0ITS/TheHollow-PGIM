@@ -49,13 +49,16 @@ namespace TheHollowBelow.World
             Ready=true;Loading=false;RegionRenderCull.Ensure(gameObject);
             if(pendingSave!=null)
             {
-                bool restored=Session.ApplySave(pendingSave,out string error);
+                bool restored=Session.ApplySave(pendingSave,out string error);RegionGate.SnapUntil=Time.unscaledTime+1.5f;
                 SaveSystem.Restoring=false;Time.timeScale=1;GetComponent<SaveRestoreVeil>()?.Finish();
-                if(restored)SaveSystem.Notify("PERJALANAN DIPULIHKAN","Slot "+(SaveSystem.ActiveSlot+1)+"  ·  "+pendingSave.locationTitle+" — "+pendingSave.checkpointLabel,true);
+                if(restored){Session.AutosaveArmed=true;SaveSystem.Notify("PERJALANAN DIPULIHKAN","Slot "+(SaveSystem.ActiveSlot+1)+"  ·  "+pendingSave.locationTitle+" — "+pendingSave.checkpointLabel,true);}
                 else SaveSystem.Notify("DATA SIMPAN TIDAK DAPAT DIPULIHKAN",error+" Perjalanan baru dimulai sebagai gantinya.",false,6);
             }
             else if(newJourney&&SaveSystem.Write(SaveSystem.ActiveSlot,Session.CaptureSave(),out _))
-                SaveSystem.Notify("PERJALANAN BARU","Slot "+(SaveSystem.ActiveSlot+1)+" dibuat. Beristirahatlah di Ember Shrine untuk menyimpan progres.",true,5);
+            {
+                Session.AutosaveArmed=true;
+                SaveSystem.Notify("PERJALANAN BARU","Slot "+(SaveSystem.ActiveSlot+1)+" dibuat. Progres tersimpan otomatis di setiap api checkpoint; beristirahatlah di Ember Shrine untuk memulihkan diri.",true,5);
+            }
         }
         private void Record(int i,float start){LoadMilliseconds[i]=(Time.realtimeSinceStartup-start)*1000;AllocatedAfterLoad[i]=UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong();}
         private IEnumerator Load(string path)
@@ -79,7 +82,10 @@ namespace TheHollowBelow.World
         }
         // Seal state is applied only when it changes (was a GetComponentsInChildren allocation per seal every frame).
         private readonly System.Collections.Generic.Dictionary<Collider,bool> sealOpen=new System.Collections.Generic.Dictionary<Collider,bool>();
-        private void Seal(Collider seal,bool open){if(sealOpen.TryGetValue(seal,out var was)&&was==open&&seal.enabled==!open)return;sealOpen[seal]=open;seal.enabled=!open;foreach(var renderer in seal.GetComponentsInChildren<Renderer>())renderer.enabled=!open;}
+        private void Seal(Collider seal,bool open){if(sealOpen.TryGetValue(seal,out var was)&&was==open&&seal.enabled==!open)return;sealOpen[seal]=open;seal.enabled=!open;
+            // A dressed seal (arch, portcullis, veil) animates; an undressed one simply hides.
+            if(seal.TryGetComponent<RegionGate>(out var gate)){gate.SetOpen(open);return;}
+            foreach(var renderer in seal.GetComponentsInChildren<Renderer>())renderer.enabled=!open;}
         private void Update()
         {
             if(First==null)return;

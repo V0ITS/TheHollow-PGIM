@@ -31,7 +31,7 @@ namespace TheHollowBelow.Save
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void Clear()
-        { ActiveSlot = 0; Restoring = SceneLoading = false; pendingLoad = null; pendingNewGame = false; noticeUntil = 0; NoticeTitle = NoticeBody = ""; }
+        { ActiveSlot = 0; Restoring = SceneLoading = false; pendingLoad = null; pendingNewGame = false; noticeUntil = 0; NoticeTitle = NoticeBody = ""; LastAutosaveAt = -99; LastAutosaveFailed = false; }
 
         public static string PathFor(int slot) => Path.Combine(Directory, "slot" + (slot + 1) + ".json");
         public static bool Exists(int slot) => slot >= 0 && slot < SlotCount && File.Exists(PathFor(slot));
@@ -64,6 +64,19 @@ namespace TheHollowBelow.Save
                 return true;
             }
             catch (Exception e) { error = e.Message; Debug.LogWarning("Save failed: " + e.Message); return false; }
+        }
+
+        // Autosave: the committed checkpoint timeline is written to the active slot whenever it advances.
+        public static float LastAutosaveAt { get; private set; } = -99;
+        public static bool LastAutosaveFailed { get; private set; }
+        public static bool Autosave(SaveData data)
+        {
+            if (data == null) return false;
+            data.autosave = true;
+            bool ok = Write(ActiveSlot, data, out string error);
+            LastAutosaveAt = Time.unscaledTime; LastAutosaveFailed = !ok;
+            if (!ok) Debug.LogWarning("Autosave failed: " + error);
+            return ok;
         }
 
         public static bool Delete(int slot)

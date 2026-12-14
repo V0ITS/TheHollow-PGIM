@@ -17,7 +17,7 @@ namespace TheHollowBelow.UI
             "Kembali ke Hollow.",
             "Lihat perlengkapan, item, dan memori yang telah dipulihkan.",
             "Kembali ke api checkpoint terakhir yang kamu sentuh. Progres sejak saat itu akan hilang.",
-            "Muat ulang simpanan Ember Shrine terakhir di slot ini.",
+            "Muat ulang simpanan terakhir di slot ini (Ember Shrine atau simpan otomatis).",
             "Atur volume utama, musik, dan efek.",
             "Tombol keyboard, mouse, dan kontroler.",
             "Tinggalkan perjalanan dan kembali ke layar judul.",
@@ -159,8 +159,8 @@ namespace TheHollowBelow.UI
                         var data = pauseSave;
                         return "Muat slot " + (SaveSystem.ActiveSlot + 1) + (data != null ? " — " + data.locationTitle + ", " + data.checkpointLabel + "\nDisimpan " + data.SavedAtLocal.ToString("dd MMM yyyy HH:mm", TheHollowBelow.UI.Lokal.Id) : "") +
                             "?\n\nProgres sejak simpanan itu akan hilang.";
-                    case PauseAction.Title: return "Kembali ke layar judul?\n\nProgres sejak terakhir menyimpan di Ember Shrine akan hilang.";
-                    default: return "Keluar dari game?\n\nProgres sejak terakhir menyimpan di Ember Shrine akan hilang.";
+                    case PauseAction.Title: return "Kembali ke layar judul?\n\nProgres sejak simpanan terakhir (api checkpoint atau Ember Shrine) akan hilang.";
+                    default: return "Keluar dari game?\n\nProgres sejak simpanan terakhir (api checkpoint atau Ember Shrine) akan hilang.";
                 }
             }
         }
@@ -190,24 +190,22 @@ namespace TheHollowBelow.UI
             style.normal.textColor = color; GUI.Label(rect, text, style); style.normal.textColor = old;
         }
 
-        private Rect PauseItemRect(int i, float h) { float y = 132 + i * 60; return new Rect(ArcX(y + 22, h) + 34 - i * 4, y, 372, 44); }
+        private Rect PauseItemRect(int i, float h) { float y = 150 + i * 50; return new Rect(64, y, 360, 42); }
 
+        // Left: the choices as a clean column. Right: a journey card (chapter, place, checkpoint, Ethan's state, last save).
         private void DrawPauseMenu(float w, float h)
         {
             PauseStyles();
             var e = Event.current; var mouse = e.mousePosition; bool mouseMoved = (mouse - pauseMouse).sqrMagnitude > 1; pauseMouse = mouse;
-            // Backdrop: dimmed world, heavy left vignette, ember haze along the bottom.
-            Fill(new Rect(0, 0, w, h), new Color(.02f, .015f, .01f, .45f));
-            for (int i = 0; i < 28; i++) Fill(new Rect(i * 24, 0, 24, h), new Color(0, 0, 0, .62f * (1 - i / 28f)));
-            for (int i = 0; i < 12; i++) Fill(new Rect(0, h - 120 + i * 10, w, 10), new Color(.45f, .16f, .04f, .02f * i));
-            // Arc: solid ember line plus a dashed inner echo.
-            for (float y = -10; y < h + 10; y += 2.5f) Fill(new Rect(ArcX(y, h) - 1.2f, y, 2.4f, 2.6f), new Color(Ember.r, Ember.g, Ember.b, .85f));
-            for (float y = 90; y < h - 60; y += 11) Fill(new Rect(ArcX(y, h, ArcRadius - 46) - 1, y, 2, 6), new Color(1, .85f, .6f, .55f));
-            Dot(new Vector2(ArcX(102, h, ArcRadius - 46), 102), 16, new Color(1, .85f, .6f, .9f));
-            // Header.
-            ShadowText(new Rect(44, 34, 300, 44), "MENU", titleStyle, Parchment);
-            Fill(new Rect(0, 82, ArcX(82, h) + 40, 2), new Color(Ember.r, Ember.g, Ember.b, .9f));
-            Fill(new Rect(44, 76, 46, 2), Gold);
+            HollowUIKit.Fill(new Rect(0, 0, w, h), new Color(.012f, .01f, .008f, .74f));
+            EdgeVignette(w, h, new Color(0, 0, 0, 1), .65f);
+            HollowUIKit.Draw(new Rect(-260, h * .5f - 420, 900, 840), HollowUIKit.Glow, new Color(1, .45f, .12f, .07f));
+            HollowUIKit.Fill(new Rect(0, 0, 480, h), new Color(.03f, .022f, .016f, .55f));
+            HollowUIKit.Fill(new Rect(480, 0, 1, h), new Color(Ember.r, Ember.g, Ember.b, .35f));
+
+            HollowUIKit.Shadowed(new Rect(64, 46, 400, 20), "THE HOLLOW BELOW", HollowUIKit.Style(HollowUIKit.DisplayBold, 14, HollowUIKit.Ember, TextAnchor.MiddleLeft, false), new Color(Ember.r, Ember.g, Ember.b, .85f));
+            HollowUIKit.Shadowed(new Rect(62, 66, 400, 52), "JEDA", HollowUIKit.Style(HollowUIKit.DisplayBold, 42, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), Parchment);
+            HollowUIKit.Draw(new Rect(64, 124, 220, 1), HollowUIKit.Strip, new Color(Ember.r, Ember.g, Ember.b, .7f));
 
             if (CurrentPausePage == PausePage.Main)
             {
@@ -219,47 +217,73 @@ namespace TheHollowBelow.UI
                         if (mouseMoved && PauseIndex != i) { PauseIndex = i; Sound("ui_hover"); }
                         if (e.type == EventType.MouseDown && e.button == 0) { PauseIndex = i; e.Use(); ActivatePause(); return; }
                     }
-                    var node = new Vector2(ArcX(rect.center.y, h), rect.center.y);
-                    Fill(new Rect(node.x, node.y - 1, rect.x - node.x, 2), new Color(Ember.r, Ember.g, Ember.b, selected ? .9f : .4f));
-                    if (selected) Dot(node, 34, new Color(1, .55f, .2f, .75f));
-                    Dot(node, selected ? 14 : 9, selected ? Color.white : new Color(1, .8f, .55f, enabled ? .9f : .35f));
+                    // Group break before the leave-the-journey actions.
+                    if (i == 6) HollowUIKit.Fill(new Rect(rect.x + 24, rect.y - 5, 200, 1), new Color(.75f, .6f, .45f, .25f));
                     if (selected)
                     {
-                        Fill(rect, new Color(.55f, .22f, .06f, .55f));
-                        for (int g = 0; g < 10; g++) Fill(new Rect(rect.x + rect.width * g / 10f, rect.y, rect.width / 10f + 1, rect.height), new Color(1, .5f, .15f, .18f * (1 - g / 10f)));
-                        Fill(new Rect(rect.x, rect.y, rect.width, 2), Ember); Fill(new Rect(rect.x, rect.yMax - 2, rect.width, 2), Ember);
-                        Fill(new Rect(rect.xMax - 2, rect.y, 2, rect.height), Ember);
+                        HollowUIKit.TextStrip(rect, 1);
+                        HollowUIKit.Draw(new Rect(rect.x + 2, rect.center.y - 6, 12, 12), HollowUIKit.Diamond, HollowUIKit.Ember);
+                        Dot(new Vector2(rect.x + 8, rect.center.y), 34, new Color(1, .55f, .2f, .45f));
                     }
-                    else
-                    {
-                        Fill(rect, new Color(.06f, .05f, .045f, .72f));
-                        Fill(new Rect(rect.x, rect.y, rect.width, 1), new Color(.75f, .6f, .45f, .35f)); Fill(new Rect(rect.x, rect.yMax - 1, rect.width, 1), new Color(.75f, .6f, .45f, .35f));
-                        Fill(new Rect(rect.xMax - 1, rect.y, 1, rect.height), new Color(.75f, .6f, .45f, .35f));
-                    }
-                    ShadowText(rect, PauseLabels[i], menuItemStyle, !enabled ? new Color(.5f, .48f, .45f) : selected ? new Color(1, .96f, .88f) : Parchment);
+                    var style = HollowUIKit.Style(selected ? HollowUIKit.DisplayBold : HollowUIKit.Display, 20, HollowUIKit.Bone, TextAnchor.MiddleLeft, false);
+                    Color c = !enabled ? new Color(.45f, .43f, .4f, .8f) : selected ? new Color(1, .95f, .86f) : new Color(.8f, .76f, .68f, .9f);
+                    HollowUIKit.Shadowed(new Rect(rect.x + 26, rect.y, rect.width - 30, rect.height), PauseLabels[i], style, c);
                 }
+                string description = PauseDescriptions[PauseIndex];
+                var ds = HollowUIKit.Style(HollowUIKit.Italic, 17, HollowUIKit.Bone, TextAnchor.UpperLeft); ds.wordWrap = true;
+                float top = PauseItemRect(PauseLabels.Length - 1, h).yMax + 22;
+                HollowUIKit.Shadowed(new Rect(64, top, 380, 60), description, ds, new Color(.86f, .82f, .74f, .9f));
             }
             else DrawPausePage(w, h, mouse, mouseMoved, e);
 
-            // Location + journey summary (right).
+            if (CurrentPausePage == PausePage.Main) DrawJourneyCard(w, h);
+            ShadowText(new Rect(64, h - 42, 900, 24), Hint("W/S atau Panah  pilih     Enter  konfirmasi     Esc  kembali", "D-pad  pilih     Cross  konfirmasi     Circle  kembali", "D-pad  pilih     A  konfirmasi     B  kembali"), smallStyle, new Color(.72f, .69f, .63f));
+        }
+
+        private void DrawJourneyCard(float w, float h)
+        {
             var session = WorldSession.Instance;
-            string checkpoint = session != null && session.CheckpointId != null ? SaveSystem.Pretty(session.CheckpointId) : "Jalan tanpa nama";
-            if (CurrentPausePage != PausePage.Controls) ShadowText(new Rect(w - 520, h - 206, 490, 70), Status.Title + ":\n" + checkpoint, locationStyle, new Color(1, .7f, .4f));
-            var summary = new GUIStyle(smallStyle) { alignment = TextAnchor.UpperRight };
+            var card = new Rect(w - 560, 120, 500, 400);
+            HollowUIKit.Fill(card, new Color(.05f, .04f, .032f, .9f));
+            HollowUIKit.Fill(new Rect(card.x, card.y, card.width, 2), new Color(Ember.r, Ember.g, Ember.b, .9f));
+            HollowUIKit.Fill(new Rect(card.x, card.yMax - 1, card.width, 1), new Color(Ember.r, Ember.g, Ember.b, .4f));
+            foreach (var c in new[] { new Vector2(card.x, card.y), new Vector2(card.xMax, card.y) })
+                HollowUIKit.Draw(new Rect(c.x - 7, c.y - 6, 14, 14), HollowUIKit.Diamond, HollowUIKit.Ember);
+            float x = card.x + 34, y = card.y + 26, cw = card.width - 68;
+            int chapter = ChapterOf(Status);
+            HollowUIKit.Shadowed(new Rect(x, y, cw, 20), chapter >= 0 ? ChapterNumber[chapter] : "PERJALANAN", HollowUIKit.Style(HollowUIKit.DisplayBold, 15, HollowUIKit.Ember, TextAnchor.MiddleLeft, false), HollowUIKit.Ember);
+            HollowUIKit.Shadowed(new Rect(x, y + 22, cw, 40), Status.Title, HollowUIKit.Style(HollowUIKit.Display, 30, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), Parchment);
+            string objective = Status.ObjectiveText;
+            if (!string.IsNullOrEmpty(objective))
+                HollowUIKit.Shadowed(new Rect(x, y + 64, cw, 24), "Tujuan:  " + objective, HollowUIKit.Style(HollowUIKit.Italic, 18, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), new Color(.9f, .85f, .76f, .95f));
+            string checkpoint = session != null && session.CheckpointId != null ? SaveSystem.Pretty(session.CheckpointId) : "—";
+            HollowUIKit.Shadowed(new Rect(x, y + 90, cw, 22), "Api checkpoint terakhir:  " + checkpoint, HollowUIKit.Style(HollowUIKit.Text, 16, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), new Color(.78f, .74f, .66f, .9f));
+            Divider(x, y + 128, cw, .8f);
+
+            // Ethan's state as four small columns.
             string played = session != null ? SaveData.FormatPlaytime(session.Playtime) : "--:--:--";
+            var stats = new (string label, string value)[]
+            {
+                ("LEVEL", rpg.Level.ToString()), ("NYAWA", health.CurrentHP + " / " + health.MaxHP),
+                ("MEMORI", (memory != null ? memory.Count : 0).ToString()), ("WAKTU", played),
+            };
+            float colW = cw / stats.Length;
+            for (int i = 0; i < stats.Length; i++)
+            {
+                var r = new Rect(x + i * colW, y + 146, colW, 54);
+                HollowUIKit.Shadowed(new Rect(r.x, r.y, r.width, 18), stats[i].label, HollowUIKit.Style(HollowUIKit.DisplayBold, 12, HollowUIKit.Ember, TextAnchor.MiddleLeft, false), new Color(Ember.r, Ember.g, Ember.b, .85f));
+                HollowUIKit.Shadowed(new Rect(r.x, r.y + 20, r.width, 30), stats[i].value, HollowUIKit.Style(HollowUIKit.Display, 21, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), Parchment);
+            }
+            HollowUIKit.Shadowed(new Rect(x, y + 206, cw, 22), "Senjata:  " + WeaponText + "     ·     Nilai karakter:  " + ValueCount(), HollowUIKit.Style(HollowUIKit.Text, 16, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), new Color(.8f, .76f, .68f, .9f));
+            Divider(x, y + 244, cw, .8f);
+
             var save = pauseSave;
-            ShadowText(new Rect(w - 520, 30, 490, 22), "ETHAN  ·  LEVEL " + rpg.Level + "  ·  " + (memory != null ? memory.Count : 0) + " MEMORI  ·  " + ValueCount() + " NILAI  ·  " + played, summary, new Color(.85f, .82f, .74f));
-            ShadowText(new Rect(w - 520, 52, 490, 22), "SLOT " + (SaveSystem.ActiveSlot + 1) + "  ·  " + (save != null ? "Terakhir disimpan " + save.SavedAtLocal.ToString("dd MMM HH:mm", TheHollowBelow.UI.Lokal.Id) + " di " + save.checkpointLabel : "Belum ada simpanan di shrine"), summary, new Color(.7f, .68f, .62f));
-            // Description strip (bottom right) with angled ember rule.
-            var strip = new Rect(w - 700, h - 96, 700, 70);
-            for (int i = 0; i < 40; i++) Fill(new Rect(strip.x + i * 4 - 40, strip.y - i * .9f + 36, 6, 2), new Color(Ember.r, Ember.g, Ember.b, .8f));
-            Fill(new Rect(strip.x, strip.y, strip.width, 1.6f), new Color(Ember.r, Ember.g, Ember.b, .9f));
-            Fill(new Rect(strip.x, strip.y + 2, strip.width, strip.height), new Color(0, 0, 0, .55f));
-            string description = CurrentPausePage == PausePage.Main ? PauseDescriptions[PauseIndex] :
-                CurrentPausePage == PausePage.Settings ? "Kiri / Kanan mengatur volume terpilih. Tersimpan otomatis." :
-                CurrentPausePage == PausePage.Controls ? "Pilih atau Kembali untuk ke menu." : "Pilihlah dengan cermat.";
-            ShadowText(new Rect(strip.x + 40, strip.y + 14, strip.width - 70, 44), description, bodyStyle, Parchment);
-            ShadowText(new Rect(44, h - 40, 600, 24), Hint("Panah / Mouse  Pilih     Enter  Konfirmasi     Esc  Kembali", "D-pad  Pilih     Cross  Konfirmasi     Circle  Kembali", "D-pad  Pilih     South  Konfirmasi     East  Kembali"), smallStyle, new Color(.75f, .72f, .66f));
+            HollowUIKit.Shadowed(new Rect(x, y + 260, cw, 18), "SLOT " + (SaveSystem.ActiveSlot + 1), HollowUIKit.Style(HollowUIKit.DisplayBold, 12, HollowUIKit.Ember, TextAnchor.MiddleLeft, false), new Color(Ember.r, Ember.g, Ember.b, .85f));
+            string saveLine = save == null ? "Belum ada simpanan di slot ini." :
+                (save.autosave ? "Simpan otomatis  " : "Disimpan  ") + save.SavedAtLocal.ToString("dd MMM, HH:mm", TheHollowBelow.UI.Lokal.Id) + "\n" + save.locationTitle + " — " + save.checkpointLabel;
+            var sl = HollowUIKit.Style(HollowUIKit.Text, 16, HollowUIKit.Bone, TextAnchor.UpperLeft); sl.wordWrap = true;
+            HollowUIKit.Shadowed(new Rect(x, y + 280, cw, 46), saveLine, sl, new Color(.86f, .82f, .74f, .95f));
+            HollowUIKit.Shadowed(new Rect(x, y + 330, cw, 20), "Progres tersimpan otomatis setiap kali menyentuh api checkpoint.", HollowUIKit.Style(HollowUIKit.Italic, 14, HollowUIKit.Bone, TextAnchor.MiddleLeft, false), new Color(.7f, .67f, .6f, .8f));
         }
 
         private void DrawPausePage(float w, float h, Vector2 mouse, bool mouseMoved, Event e)
@@ -326,6 +350,21 @@ namespace TheHollowBelow.UI
             int n = 0; var seen = new System.Collections.Generic.HashSet<string>();
             for (int i = 0; memory != null && i < memory.Count; i++) { var e = memory.GetEcho(i); if (e != null && !string.IsNullOrEmpty(e.CharacterValue) && seen.Add(e.CharacterValue)) n++; }
             return n;
+        }
+        // Autosave indicator: a small turning ember and a word in the lower right, never over the play area.
+        private void DrawAutosave(float w, float h)
+        {
+            float t = Time.unscaledTime - SaveSystem.LastAutosaveAt; if (t < 0 || t > 2.6f) return;
+            float a = Mathf.Clamp01(t / .25f) * Mathf.Clamp01((2.6f - t) / .6f);
+            bool failed = SaveSystem.LastAutosaveFailed;
+            var c = new Vector2(w - 46, h - 44);
+            for (int i = 0; i < 8; i++)
+            {
+                float ang = Time.unscaledTime * 5f + i * Mathf.PI / 4; float k = (i + 1) / 8f;
+                Dot(c + new Vector2(Mathf.Cos(ang), Mathf.Sin(ang)) * 11, 7 * k + 2, new Color(1, failed ? .3f : .6f, .25f, a * k));
+            }
+            var style = new GUIStyle(smallStyle) { alignment = TextAnchor.MiddleRight, fontSize = 15 };
+            ShadowText(new Rect(w - 300, h - 56, 230, 24), failed ? "Simpan otomatis gagal" : "Menyimpan otomatis…", style, new Color(.92f, .86f, .74f, a));
         }
         private void DrawSaveNotice(float w, float h)
         {

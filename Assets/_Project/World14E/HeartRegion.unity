@@ -11283,6 +11283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &328437898
 GameObject:
   m_ObjectHideFlags: 0
@@ -13800,6 +13801,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &486059221
 GameObject:
   m_ObjectHideFlags: 0
@@ -18717,6 +18719,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &691713092
 GameObject:
   m_ObjectHideFlags: 0
@@ -23158,6 +23161,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1001 &897558240
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34089,6 +34093,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &1335573536
 GameObject:
   m_ObjectHideFlags: 0
@@ -37448,6 +37453,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &1505391220
 GameObject:
   m_ObjectHideFlags: 0
@@ -39927,6 +39933,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Stage.WorldLabel
   showDistance: 5
+  faceCamera: 1
 --- !u!1 &1628426217
 GameObject:
   m_ObjectHideFlags: 0
@@ -52458,6 +52465,7 @@ GameObject:
   - component: {fileID: 2035136228}
   - component: {fileID: 2035136233}
   - component: {fileID: 2035136234}
+  - component: {fileID: 2035136235}
   m_Layer: 0
   m_Name: TheUnremembered
   m_TagString: Untagged
@@ -52666,6 +52674,23 @@ MonoBehaviour:
   runeMaterial: {fileID: 2100000, guid: 29207589c51d3af42b3ff895a8c11125, type: 2}
   sparkMaterial: {fileID: 2100000, guid: 4336640640cfafc4bbbec201919bb07f, type: 2}
   accent: {r: 0.6, g: 0.35, b: 0.95, a: 1}
+--- !u!114 &2035136235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2035136225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eee21b2932a9c2645a76df017ed5aabc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Enemies.BossAura
+  style: 1
+  auraColor: {r: 0.55, g: 0.3, b: 1, a: 1}
+  lastStandColor: {r: 0.45, g: 0.75, b: 1, a: 1}
+  eyeColor: {r: 0.75, g: 0.55, b: 1, a: 1}
+  particleMaterial: {fileID: 2100000, guid: e90328041ec39984699310d2fc447757, type: 2}
 --- !u!1001 &2041718610
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56076,8 +56101,8 @@ SkinnedMeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ecad8c01c0fd443428757ec640b0b2cb, type: 2}
-  - {fileID: 2100000, guid: ecad8c01c0fd443428757ec640b0b2cb, type: 2}
+  - {fileID: 2100000, guid: f680436da164473479df1933dbbff014, type: 2}
+  - {fileID: 2100000, guid: f680436da164473479df1933dbbff014, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
