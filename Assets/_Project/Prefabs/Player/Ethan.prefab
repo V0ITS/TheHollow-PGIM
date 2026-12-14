@@ -4973,6 +4973,7 @@ GameObject:
   - component: {fileID: 264602951530022409}
   - component: {fileID: 4235247047327172895}
   - component: {fileID: 6942289887047634086}
+  - component: {fileID: 7809746576677657233}
   m_Layer: 0
   m_Name: Ethan
   m_TagString: Untagged
@@ -5261,6 +5262,21 @@ MonoBehaviour:
   pickupClip: {fileID: 7400000, guid: 6b0485b2872c47b45a938cb1d1e17219, type: 2}
   chestClip: {fileID: 7400000, guid: 9e03664d7218b4b4692b26232f283921, type: 2}
   consumeClip: {fileID: 7400000, guid: 688837b735ba27045a25ce1bf06caa6a, type: 2}
+--- !u!114 &7809746576677657233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5141943101020359487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c745024d1c82979409dc921fb4bb9017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TheHollowBelow.Player.EquipmentVisuals
+  flaskModel: {fileID: 919132149155446097, guid: 7493e3d034d0e134bac6a22073f07682, type: 3}
+  flaskGlass: {fileID: 0}
+  maxFlasks: 3
 --- !u!1 &5160266953880590577
 GameObject:
   m_ObjectHideFlags: 0
